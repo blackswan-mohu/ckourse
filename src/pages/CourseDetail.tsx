@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback, useRef, useContext } from "react";
 import { useParams, useNavigate, useSearchParams, useLocation, Link } from "react-router-dom";
 import { ActivePathContext } from "@/hooks/usePageVisible";
 import { toast } from "sonner";
+import { Dialog } from "radix-ui";
 import {
   CheckCircleIcon as CheckCircle,
   CircleIcon as Circle,
@@ -13,6 +14,7 @@ import {
   HeartIcon as Heart,
   GoogleDriveLogoIcon as GoogleDriveLogo,
   HardDrivesIcon as HardDrives,
+  XIcon as X,
 } from "@phosphor-icons/react";
 import { cn } from "@/lib/utils";
 import { reportError } from "@/lib/posthog";
@@ -31,6 +33,7 @@ import { EASE_OUT, SPRING_SMOOTH } from "@/lib/constants";
 import { formatDuration } from "@/lib/format";
 import type { Note, Course, CourseDetail as CourseDetailData, Lesson, Resource, Subtitle } from "@/types";
 import { useSettings } from "@/hooks/useSettings";
+import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { routeTitles } from "@/components/app-shell/constants";
 import {
   getCourse,
@@ -263,6 +266,14 @@ function CourseDetailInner({
   const [showEditor, setShowEditor] = useState(false);
   const [autoPlay, setAutoPlay] = useState(false);
   const [curriculumOpen, setCurriculumOpen] = useState(true);
+  const [curriculumDrawerOpen, setCurriculumDrawerOpen] = useState(false);
+  const isCurriculumDocked = useMediaQuery("(min-width: 1280px)");
+  const curriculumToggleRef = useRef<HTMLButtonElement>(null);
+  const curriculumId = `course-curriculum-${course.id}`;
+  const curriculumVisible = isCurriculumDocked ? curriculumOpen : curriculumDrawerOpen;
+  useEffect(() => {
+    if (isCurriculumDocked || !isVisible) setCurriculumDrawerOpen(false);
+  }, [isCurriculumDocked, isVisible]);
   const [videoTime, setVideoTime] = useState(0);
   const videoTimeRef = useRef(0);
   const videoPlayerRef = useRef<VideoPlayerHandle>(null);
@@ -647,11 +658,59 @@ function CourseDetailInner({
   const isDrive = course.folderPath.startsWith("gdrive:");
   const isServer = course.folderPath.startsWith("srv:");
 
+  const curriculumContent = (
+    <div className="flex h-full min-w-0 flex-col overflow-hidden">
+      <div className="flex items-center gap-3 px-5 pt-10 pb-4">
+        <ProgressRing value={percentage} size={36} stroke={3.5} label="Course progress">
+          <span className="font-sans text-[10px] font-semibold tabular-nums text-foreground">{percentage}</span>
+        </ProgressRing>
+        <div className="min-w-0 flex-1">
+          {isCurriculumDocked ? (
+            <h2 className="font-heading text-[15px] font-semibold text-foreground">Course content</h2>
+          ) : (
+            <Dialog.Title className="font-heading text-[15px] font-semibold text-foreground">Course content</Dialog.Title>
+          )}
+          <p className="font-sans text-xs text-muted-foreground tabular-nums">
+            {course.completedLessons} of {course.totalLessons} lessons
+            {courseData.totalDuration > 0 && <> · {formatDuration(courseData.totalDuration)}</>}
+          </p>
+        </div>
+        {!isCurriculumDocked && (
+          <Dialog.Close asChild>
+            <Button
+              data-testid="course-detail__CourseDetail__closeCurriculumBtn"
+              variant="ghost" size="icon-sm" aria-label="Close course content" title="Close course content"
+            >
+              <X className="size-4" />
+            </Button>
+          </Dialog.Close>
+        )}
+      </div>
+      <div data-testid="course-detail__CourseDetail__curriculumList" className="min-h-0 flex-1 overflow-y-auto px-2 pb-6">
+        {courseData.sections.map((section) => (
+          <div key={section.id} data-testid={`course-detail__CourseDetail__sectionItem__${section.id}`}>
+          <SectionAccordion
+            section={section}
+            activeLessonId={activeLesson?.id}
+            onSelectLesson={(lesson) => {
+              handleSelectLesson(lesson);
+              if (!isCurriculumDocked) setCurriculumDrawerOpen(false);
+            }}
+            onToggleComplete={handleToggleComplete}
+            onToggleFavorite={handleToggleFavorite}
+          />
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+
   return (
+    <Dialog.Root open={!isCurriculumDocked && isVisible && curriculumDrawerOpen} onOpenChange={setCurriculumDrawerOpen}>
     <div className={cn("min-h-full", className)}>
-      <div className="flex min-h-full flex-col lg:flex-row">
+      <div className="flex min-h-full">
         <div
-          className="mx-auto flex w-full min-w-0 max-w-[1200px] flex-1 flex-col px-6 pt-10 pb-20 lg:px-10"
+          className="@container/lesson mx-auto flex w-full min-w-0 max-w-[1200px] flex-1 flex-col px-4 pt-10 pb-20 sm:px-6 xl:px-10"
           style={{
             opacity: mounted ? 1 : 0,
             transform: mounted ? "translateY(0)" : "translateY(12px)",
@@ -661,6 +720,7 @@ function CourseDetailInner({
           {/* Toolbar: where you came from, what you're watching, and three quiet tools */}
           <div className="mb-4 flex items-center gap-3">
             <Link
+              data-testid="course-detail__CourseDetail__backBtn"
               to={backTo}
               aria-label={`Back to ${routeTitles[backTo.split("?")[0]] ?? "previous page"}`}
               title={`Back to ${routeTitles[backTo.split("?")[0]] ?? "previous page"}`}
@@ -686,6 +746,7 @@ function CourseDetailInner({
 
             <div className="flex shrink-0 items-center gap-0.5">
               <Button
+                data-testid="course-detail__CourseDetail__saveCourseBtn"
                 variant="ghost"
                 size="icon-sm"
                 onClick={onToggleBookmark}
@@ -696,20 +757,25 @@ function CourseDetailInner({
               >
                 <BookmarkSimple className="size-[18px]" weight={course.bookmarked ? "fill" : "regular"} />
               </Button>
-              <Button variant="ghost" size="icon-sm" onClick={onEdit} aria-label="Edit course" title="Edit course">
+              <Button data-testid="course-detail__CourseDetail__editCourseBtn" variant="ghost" size="icon-sm" onClick={onEdit} aria-label="Edit course" title="Edit course">
                 <PencilSimple className="size-[18px]" />
               </Button>
               <Button
+                data-testid="course-detail__CourseDetail__toggleCurriculumBtn"
+                ref={curriculumToggleRef}
                 variant="ghost"
                 size="icon-sm"
-                onClick={() => setCurriculumOpen((o) => !o)}
-                aria-expanded={curriculumOpen}
-                aria-controls="course-curriculum"
-                aria-label={curriculumOpen ? "Hide course content" : "Show course content"}
-                title={curriculumOpen ? "Hide course content" : "Show course content"}
-                className={cn("hidden lg:inline-flex", !curriculumOpen && "bg-secondary text-foreground")}
+                onClick={() => isCurriculumDocked
+                  ? setCurriculumOpen((o) => !o)
+                  : setCurriculumDrawerOpen((o) => !o)}
+                aria-expanded={curriculumVisible}
+                aria-controls={curriculumId}
+                aria-haspopup={isCurriculumDocked ? undefined : "dialog"}
+                aria-label={curriculumVisible ? "Hide course content" : "Show course content"}
+                title={curriculumVisible ? "Hide course content" : "Show course content"}
+                className={cn(!curriculumVisible && "bg-secondary text-foreground")}
               >
-                <SidebarSimple className="size-[18px] -scale-x-100" weight={curriculumOpen ? "regular" : "fill"} />
+                <SidebarSimple className="size-[18px] -scale-x-100" weight={curriculumVisible ? "regular" : "fill"} />
               </Button>
             </div>
           </div>
@@ -735,20 +801,21 @@ function CourseDetailInner({
           />
 
           {activeLesson && (
-            <div className="mt-6 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
-              <div className="min-w-0">
+            <div className="mt-6 flex flex-col gap-4 @[720px]/lesson:flex-row @[720px]/lesson:items-end @[720px]/lesson:justify-between">
+              <div className="min-w-0 flex-1">
                 <p className="truncate font-sans text-[13px] text-muted-foreground tabular-nums">
                   {activeSection && <>{activeSection.title} · </>}
                   Lesson {activeIndex + 1} of {allLessons.length}
                   {activeLesson.duration > 0 && <> · {formatDuration(activeLesson.duration)}</>}
                 </p>
-                <h2 className="mt-1 font-heading text-2xl leading-tight font-semibold text-balance text-foreground">
+                <h2 className="mt-1 font-heading text-2xl leading-tight font-semibold text-balance text-foreground [overflow-wrap:anywhere]">
                   {activeLesson.title}
                 </h2>
               </div>
 
-              <div className="flex shrink-0 items-center gap-2">
+              <div className="flex shrink-0 flex-wrap items-center gap-2">
                 <Button
+                  data-testid="course-detail__CourseDetail__favoriteLessonBtn"
                   variant="ghost"
                   size="icon"
                   onClick={() => handleToggleFavorite(activeLesson.id)}
@@ -760,6 +827,7 @@ function CourseDetailInner({
                   <Heart className="size-[18px]" weight={activeLesson.favorited ? "fill" : "regular"} />
                 </Button>
                 <Button
+                  data-testid="course-detail__CourseDetail__completeLessonBtn"
                   variant={activeLesson.completed ? "secondary" : "outline"}
                   onClick={() => handleToggleComplete(activeLesson.id)}
                   aria-pressed={activeLesson.completed}
@@ -774,6 +842,7 @@ function CourseDetailInner({
                 </Button>
                 {upcoming && (
                   <Button
+                    data-testid="course-detail__CourseDetail__nextLessonBtn"
                     onClick={handleNextLesson}
                     title={`Next: ${upcoming.title}`}
                     className="max-w-64"
@@ -852,44 +921,40 @@ function CourseDetailInner({
           </div>
         </div>
 
-        <div
-          id="course-curriculum"
+        {isCurriculumDocked && <div
+          id={curriculumId}
           inert={!curriculumOpen}
-          className="overflow-clip lg:sticky lg:top-0 lg:h-[calc(100vh-1rem)] lg:shrink-0 lg:self-start"
+          className="sticky top-0 h-[calc(100vh-1rem)] shrink-0 self-start overflow-clip"
           style={{
             width: curriculumOpen ? 368 : 0,
             opacity: mounted ? 1 : 0,
             transition: `width ${SPRING_SMOOTH}, opacity 600ms ${EASE_OUT} 160ms`,
           }}
         >
-          <div className="flex h-[70vh] w-[368px] flex-col overflow-hidden border-l border-border bg-sidebar/40 lg:h-full">
-            <div className="flex items-center gap-3 px-5 pt-10 pb-4">
-              <ProgressRing value={percentage} size={36} stroke={3.5} label="Course progress">
-                <span className="font-sans text-[10px] font-semibold tabular-nums text-foreground">{percentage}</span>
-              </ProgressRing>
-              <div className="min-w-0">
-                <h2 className="font-heading text-[15px] font-semibold text-foreground">Course content</h2>
-                <p className="font-sans text-xs text-muted-foreground tabular-nums">
-                  {course.completedLessons} of {course.totalLessons} lessons
-                  {courseData.totalDuration > 0 && <> · {formatDuration(courseData.totalDuration)}</>}
-                </p>
-              </div>
-            </div>
-            <div className="flex-1 overflow-y-auto px-2 pb-6">
-              {courseData.sections.map((section) => (
-                <SectionAccordion
-                  key={section.id}
-                  section={section}
-                  activeLessonId={activeLesson?.id}
-                  onSelectLesson={handleSelectLesson}
-                  onToggleComplete={handleToggleComplete}
-                  onToggleFavorite={handleToggleFavorite}
-                />
-              ))}
-            </div>
+          <div className="h-full w-[368px] border-l border-border bg-sidebar/40">
+            {curriculumContent}
           </div>
-        </div>
+        </div>}
       </div>
+
+      {!isCurriculumDocked && isVisible && (
+        <Dialog.Portal>
+          <Dialog.Overlay className="fixed inset-0 z-40 bg-black/35 data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 duration-150 motion-reduce:animate-none" />
+          <Dialog.Content
+            id={curriculumId}
+            data-testid="course-detail__CourseDetail__curriculumDialog"
+            aria-describedby={undefined}
+            onKeyDown={(e) => e.stopPropagation()}
+            onCloseAutoFocus={(e) => {
+              e.preventDefault();
+              curriculumToggleRef.current?.focus();
+            }}
+            className="fixed top-2 right-2 bottom-2 z-50 w-[368px] max-w-[calc(100vw-1rem)] overflow-hidden rounded-[14px] border border-border bg-sidebar text-foreground shadow-pop outline-none data-[state=open]:animate-in data-[state=open]:fade-in-0 data-[state=open]:slide-in-from-right-4 data-[state=closed]:animate-out data-[state=closed]:fade-out-0 data-[state=closed]:slide-out-to-right-4 duration-200 motion-reduce:animate-none"
+          >
+            {curriculumContent}
+          </Dialog.Content>
+        </Dialog.Portal>
+      )}
 
       {openPdf && (
         <PdfViewer
@@ -960,5 +1025,6 @@ function CourseDetailInner({
         </div>
       )}
     </div>
+    </Dialog.Root>
   );
 }

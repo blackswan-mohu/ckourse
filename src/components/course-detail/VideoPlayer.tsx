@@ -57,6 +57,8 @@ interface VideoPlayerProps {
 
 const SPEED_OPTIONS = [0.5, 0.75, 1, 1.25, 1.5, 1.75, 2];
 const AUTO_SKIP_SECONDS = 5;
+const CONTROLS_HIDE_DELAY_MS = 1500;
+const CONTROLS_LEAVE_DELAY_MS = 300;
 // Tick interval (ms) for the auto-skip countdown.
 const AUTO_SKIP_TICK_MS = 50;
 
@@ -232,6 +234,8 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   const videoRef = useRef<HTMLVideoElement>(null);
   const hideTimeoutRef = useRef<ReturnType<typeof setTimeout>>(null);
   const seekBarRef = useRef<HTMLDivElement>(null);
+  const seekTrackRef = useRef<HTMLDivElement>(null);
+  const controlsRef = useRef<HTMLDivElement>(null);
   const pendingSeekRef = useRef<number | null>(null);
   // Track whether we've applied initial setup for the current lesson
   const initialSeekAppliedRef = useRef<number | null>(null);
@@ -267,6 +271,8 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   const [isMuted, setIsMuted] = useState(false);
   const [volume, setVolume] = useState(defaultVolume / 100);
   const [showControls, setShowControls] = useState(true);
+  const [controlsInset, setControlsInset] = useState(54);
+  const [videoInset, setVideoInset] = useState(0);
   const [showVolumeSlider, setShowVolumeSlider] = useState(false);
   const [showSpeedMenu, setShowSpeedMenu] = useState(false);
   const [showSubtitleMenu, setShowSubtitleMenu] = useState(false);
@@ -485,35 +491,67 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
       ? getActiveCue(parsedTracks.get(activeSubtitleIdx), videoTime)
       : null;
 
-  // Auto-hide controls
+  // Keep menus, scrubbing and keyboard-focused controls available while in use.
+  const scheduleControlsHide = useCallback((delay: number) => {
+    if (hideTimeoutRef.current) clearTimeout(hideTimeoutRef.current);
+    if (showSpeedMenu || showSubtitleMenu || isSeekingRef.current) return;
+    hideTimeoutRef.current = setTimeout(() => {
+      const focused = document.activeElement;
+      if (
+        isSeekingRef.current ||
+        (focused instanceof HTMLElement &&
+          controlsRef.current?.contains(focused) &&
+          focused.matches(":focus-visible"))
+      ) return;
+      setShowControls(false);
+      setShowVolumeSlider(false);
+    }, delay);
+  }, [showSpeedMenu, showSubtitleMenu]);
+
   const resetHideTimer = useCallback(() => {
     setShowControls(true);
-    if (hideTimeoutRef.current) clearTimeout(hideTimeoutRef.current);
-    hideTimeoutRef.current = setTimeout(() => {
-      if (videoRef.current && !videoRef.current.paused) {
-        setShowControls(false);
-        setShowSpeedMenu(false);
-        setShowSubtitleMenu(false);
-        setShowVolumeSlider(false);
-      }
-    }, 3000);
-  }, []);
+    scheduleControlsHide(CONTROLS_HIDE_DELAY_MS);
+  }, [scheduleControlsHide]);
 
   const handleMouseMove = useCallback(() => {
     resetHideTimer();
   }, [resetHideTimer]);
 
   const handleMouseLeave = useCallback(() => {
-    if (videoRef.current && !videoRef.current.paused) {
+    scheduleControlsHide(CONTROLS_LEAVE_DELAY_MS);
+  }, [scheduleControlsHide]);
+
+  useEffect(() => {
+    resetHideTimer();
+    return () => {
       if (hideTimeoutRef.current) clearTimeout(hideTimeoutRef.current);
-      hideTimeoutRef.current = setTimeout(() => {
-        setShowControls(false);
-        setShowSpeedMenu(false);
-        setShowSubtitleMenu(false);
-        setShowVolumeSlider(false);
-      }, 800);
-    }
-  }, []);
+    };
+  }, [resetHideTimer, isSeeking, lesson?.id]);
+
+  // Measure from the seek bar rather than including the decorative gradient.
+  useEffect(() => {
+    const controls = controlsRef.current;
+    const seekTrack = seekTrackRef.current;
+    const container = containerRef.current;
+    const video = videoRef.current;
+    if (!controls || !seekTrack || !container || !video) return;
+    const measure = () => {
+      setControlsInset(Math.max(0, controls.getBoundingClientRect().bottom - seekTrack.getBoundingClientRect().top));
+      const pictureHeight = video.videoWidth > 0
+        ? Math.min(container.clientHeight, container.clientWidth * video.videoHeight / video.videoWidth)
+        : container.clientHeight;
+      setVideoInset(isFullscreen ? Math.max(0, (container.clientHeight - pictureHeight) / 2) : 0);
+    };
+    measure();
+    video.addEventListener("loadedmetadata", measure);
+    const observer = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
+    observer?.observe(controls);
+    observer?.observe(container);
+    return () => {
+      observer?.disconnect();
+      video.removeEventListener("loadedmetadata", measure);
+    };
+  }, [lesson?.id, isFullscreen]);
 
   useEffect(() => {
     function handleKeyDown(e: KeyboardEvent) {
@@ -963,12 +1001,13 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   const getSeekRatio = (e: ReactMouseEvent | MouseEvent) => {
     if (!seekBarRef.current) return 0;
     const rect = seekBarRef.current.getBoundingClientRect();
+    if (rect.width <= 0) return 0;
     return Math.max(0, Math.min(1, (e.clientX - rect.left) / rect.width));
   };
 
   const handleSeekMouseDown = useCallback(
     (e: ReactMouseEvent<HTMLDivElement>) => {
-      if (!videoRef.current || !videoDuration) return;
+      if (e.button !== 0 || !videoRef.current || !videoDuration) return;
       e.preventDefault();
       setIsSeeking(true);
       isSeekingRef.current = true;
@@ -1007,12 +1046,13 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
     (e: ReactMouseEvent<HTMLDivElement>) => {
       if (!seekBarRef.current || !videoDuration) return;
       const rect = seekBarRef.current.getBoundingClientRect();
+      if (rect.width <= 0) return;
       const ratio = Math.max(
         0,
         Math.min(1, (e.clientX - rect.left) / rect.width),
       );
       setSeekPreviewTime(ratio * videoDuration);
-      setSeekPreviewX(e.clientX - rect.left);
+      setSeekPreviewX(ratio * rect.width);
     },
     [videoDuration],
   );
@@ -1040,6 +1080,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
 
   const VolumeIcon = isMuted || volume === 0 ? SpeakerSlash : volume < 0.5 ? SpeakerLow : SpeakerHigh;
   const progress = videoDuration > 0 ? (videoTime / videoDuration) * 100 : 0;
+  const controlsVisible = showControls || isSeeking || showSpeedMenu || showSubtitleMenu;
 
   if (!lesson) {
     return (
@@ -1056,15 +1097,22 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   return (
     <div
       ref={containerRef}
-      className="group/player relative overflow-hidden rounded-2xl border border-border bg-black shadow-card"
+      data-testid="course-detail__VideoPlayer__container"
+      role="region"
+      aria-label="Video player"
+      tabIndex={0}
+      className="group/player relative aspect-video overflow-hidden rounded-2xl border border-border bg-black shadow-card"
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
-      style={{ cursor: showControls ? "default" : "none" }}
+      onFocus={resetHideTimer}
+      onBlur={resetHideTimer}
+      style={{ cursor: controlsVisible || !isPlaying ? "default" : "none" }}
     >
       <video
         ref={videoRef}
+        data-testid="course-detail__VideoPlayer__video"
         key={lesson?.id}
-        className="aspect-video w-full bg-black"
+        className="absolute inset-0 h-full w-full bg-black object-contain"
         src={videoSrc}
         muted={isMuted}
         onTimeUpdate={handleTimeUpdate}
@@ -1120,11 +1168,16 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
 
       {activeCueText && (
         <div
-          className="pointer-events-none absolute inset-x-0 flex justify-center px-8"
-          style={{ bottom: `${subStyle.bottomPct}%` }}
+          data-testid="course-detail__VideoPlayer__subtitle"
+          className="pointer-events-none absolute inset-x-0 flex justify-center px-4 transition-[bottom,transform] duration-300 motion-reduce:transition-none"
+          style={{
+            bottom: `max(${subStyle.bottomPct}%, ${videoInset + 12}px)`,
+            transform: `translateY(-${controlsVisible ? controlsInset : 0}px)`,
+            transitionTimingFunction: EASE_OUT,
+          }}
         >
           <span
-            className="inline-block max-w-[80%] rounded px-3 py-1.5 text-center font-sans leading-relaxed"
+            className="inline-block max-w-[92%] rounded px-3 py-1.5 text-center font-sans leading-relaxed [overflow-wrap:anywhere]"
             style={{
               fontSize: isFullscreen
                 ? subStyle.fontSize * 1.5
@@ -1154,6 +1207,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
             </p>
             <div className="flex items-center gap-3">
               <button
+                data-testid="course-detail__VideoPlayer__replayBtn"
                 onClick={handleReplay}
                 className="flex items-center gap-2 rounded-lg border border-white/20 bg-white/10 px-4 py-2.5 font-sans text-sm font-medium text-white backdrop-blur-sm transition-colors hover:bg-white/20"
               >
@@ -1196,6 +1250,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                     </svg>
                   )}
                   <button
+                    data-testid="course-detail__VideoPlayer__nextLessonBtn"
                     onClick={onNext}
                     className="relative flex items-center gap-2 rounded-lg bg-white px-4 py-2.5 font-sans text-sm font-medium text-black transition-opacity hover:opacity-90"
                   >
@@ -1209,6 +1264,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                   </button>
                   {autoSkipEnabled && !autoSkipCancelled && (
                     <button
+                      data-testid="course-detail__VideoPlayer__cancelAutoSkipBtn"
                       onClick={(e) => {
                         e.stopPropagation();
                         setAutoSkipCancelled(true);
@@ -1245,6 +1301,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
             <p role="alert" className="font-sans text-sm text-white select-text">{loadError}</p>
             {needsSetup ? (
               <button
+                data-testid="course-detail__VideoPlayer__settingsBtn"
                 onClick={() => navigate("/settings")}
                 className="flex items-center gap-2 rounded-full bg-white px-4 py-2.5 font-sans text-sm font-medium text-black transition-opacity hover:opacity-90"
               >
@@ -1253,6 +1310,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
               </button>
             ) : needsReconnect ? (
               <button
+                data-testid="course-detail__VideoPlayer__reconnectBtn"
                 onClick={handleReconnect}
                 className="flex items-center gap-2 rounded-full bg-white px-4 py-2.5 font-sans text-sm font-medium text-black transition-opacity hover:opacity-90"
               >
@@ -1261,6 +1319,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
               </button>
             ) : (
               <button
+                data-testid="course-detail__VideoPlayer__retryBtn"
                 onClick={handleRetry}
                 className="flex items-center gap-2 rounded-full bg-white px-4 py-2.5 font-sans text-sm font-medium text-black transition-opacity hover:opacity-90"
               >
@@ -1274,6 +1333,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
 
       {!isPlaying && !hasEnded && !isBuffering && !loadError && videoDuration > 0 && (
         <button
+          data-testid="course-detail__VideoPlayer__playOverlayBtn"
           onClick={togglePlay}
           aria-label="Play"
           className="absolute inset-0 flex items-center justify-center"
@@ -1296,15 +1356,19 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
       )}
 
       <div
+        ref={controlsRef}
+        data-testid="course-detail__VideoPlayer__controls"
+        inert={!controlsVisible}
         className={cn(
-          "absolute inset-x-0 bottom-0 flex flex-col bg-linear-to-t from-black/80 via-black/40 to-transparent px-3 pb-2.5 pt-10 transition-opacity duration-300",
-          showControls || isSeeking ? "opacity-100" : "opacity-0 pointer-events-none",
+          "absolute inset-x-0 bottom-0 flex flex-col bg-linear-to-t from-black/80 via-black/40 to-transparent px-3 pb-2.5 pt-10 transition-[bottom,opacity,transform] duration-300 motion-reduce:transition-none",
+          controlsVisible ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0 pointer-events-none",
         )}
-        onFocus={resetHideTimer}
+        style={{ bottom: videoInset, transitionTimingFunction: EASE_OUT }}
       >
         <div
           ref={seekBarRef}
-          className="group/seek relative mb-2 h-1 cursor-pointer rounded-full bg-white/25"
+          data-testid="course-detail__VideoPlayer__seekSlider"
+          className="group/seek relative h-6 cursor-pointer"
           role="slider"
           aria-label="Seek"
           aria-valuemin={0}
@@ -1312,26 +1376,34 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
           aria-valuenow={Math.round(videoTime)}
           aria-valuetext={`${formatVideoTime(videoTime)} of ${formatVideoTime(videoDuration)}`}
           onMouseDown={handleSeekMouseDown}
+          onMouseEnter={handleSeekHover}
           onMouseMove={handleSeekHover}
           onMouseLeave={handleSeekLeave}
         >
           <div
-            className="absolute inset-y-0 left-0 rounded-full bg-white/25"
-            style={{ width: `${buffered * 100}%` }}
-          />
-          <div
-            className="absolute inset-y-0 left-0 rounded-full bg-primary transition-[width] duration-75"
-            style={{ width: `${progress}%` }}
-          />
-          <div
-            className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary opacity-0 shadow-md transition-opacity group-hover/seek:opacity-100"
-            style={{ left: `${progress}%` }}
-          />
-          <div className="absolute -inset-y-1 inset-x-0 group-hover/seek:-inset-y-0.5" />
+            ref={seekTrackRef}
+            className="pointer-events-none absolute inset-x-0 top-1/2 h-1 -translate-y-1/2 rounded-full bg-white/25"
+          >
+            <div
+              className="absolute inset-y-0 left-0 rounded-full bg-white/25"
+              style={{ width: `${buffered * 100}%` }}
+            />
+            <div
+              className={cn(
+                "absolute inset-y-0 left-0 rounded-full bg-primary",
+                !isSeeking && "transition-[width] duration-75",
+              )}
+              style={{ width: `${progress}%` }}
+            />
+            <div
+              className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-primary opacity-0 shadow-md transition-opacity group-hover/seek:opacity-100"
+              style={{ left: `${progress}%` }}
+            />
+          </div>
           {seekPreviewTime !== null && (
             <div
-              className="absolute -top-8 -translate-x-1/2 rounded bg-black/90 px-1.5 py-0.5 font-mono text-[10px] text-white"
-              style={{ left: `${seekPreviewX}px` }}
+              className="pointer-events-none absolute -top-6 -translate-x-1/2 rounded bg-black/90 px-1.5 py-0.5 font-mono text-[10px] text-white"
+              style={{ left: `clamp(32px, ${seekPreviewX}px, calc(100% - 32px))` }}
             >
               {formatVideoTime(seekPreviewTime)}
             </div>
@@ -1339,7 +1411,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
         </div>
 
         <div className="flex items-center gap-1">
-          <ControlButton onClick={togglePlay} tooltip={isPlaying ? "Pause (K)" : "Play (K)"}>
+          <ControlButton testId="course-detail__VideoPlayer__togglePlayBtn" onClick={togglePlay} tooltip={isPlaying ? "Pause (K)" : "Play (K)"}>
             {isPlaying ? (
               <Pause className="size-5" weight="fill" />
             ) : (
@@ -1347,16 +1419,16 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
             )}
           </ControlButton>
 
-          <ControlButton onClick={skipBackward} tooltip={`Back ${skipSeconds}s (J)`}>
+          <ControlButton testId="course-detail__VideoPlayer__skipBackwardBtn" onClick={skipBackward} tooltip={`Back ${skipSeconds}s (J)`}>
             <CounterClockwise className="size-4" weight="bold" />
           </ControlButton>
 
-          <ControlButton onClick={skipForward} tooltip={`Forward ${skipSeconds}s (L)`}>
+          <ControlButton testId="course-detail__VideoPlayer__skipForwardBtn" onClick={skipForward} tooltip={`Forward ${skipSeconds}s (L)`}>
             <Clockwise className="size-4" weight="bold" />
           </ControlButton>
 
           {hasNext && (
-            <ControlButton onClick={onNext} tooltip="Next lesson">
+            <ControlButton testId="course-detail__VideoPlayer__skipNextBtn" onClick={onNext} tooltip="Next lesson">
               <SkipForward className="size-4" weight="fill" />
             </ControlButton>
           )}
@@ -1370,7 +1442,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
               if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setShowVolumeSlider(false);
             }}
           >
-            <ControlButton onClick={toggleMute} tooltip={isMuted ? "Unmute (M)" : "Mute (M)"}>
+            <ControlButton testId="course-detail__VideoPlayer__toggleMuteBtn" onClick={toggleMute} tooltip={isMuted ? "Unmute (M)" : "Mute (M)"}>
               <VolumeIcon className="size-4" />
             </ControlButton>
             <div
@@ -1380,6 +1452,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
               )}
             >
               <input
+                data-testid="course-detail__VideoPlayer__volumeSlider"
                 type="range"
                 aria-label="Volume"
                 min={0}
@@ -1406,6 +1479,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
 
           <div className="relative">
             <ControlButton
+              testId="course-detail__VideoPlayer__speedMenuBtn"
               onClick={(e) => {
                 e.stopPropagation();
                 setShowSpeedMenu((s) => !s);
@@ -1422,13 +1496,14 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
               )}
             </ControlButton>
             {showSpeedMenu && (
-              <PopupMenu>
+              <PopupMenu testId="course-detail__VideoPlayer__speedMenu">
                 <p className="mb-1 px-2 font-sans text-[10px] font-semibold uppercase tracking-wider text-white/60">
                   Speed
                 </p>
                 {SPEED_OPTIONS.map((s) => (
                   <button
                     key={s}
+                    data-testid={`course-detail__VideoPlayer__speedOption__${s}`}
                     onClick={(e) => {
                       e.stopPropagation();
                       changeSpeed(s);
@@ -1454,6 +1529,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
           {subtitles.length > 0 && (
             <div className="relative">
               <ControlButton
+                testId="course-detail__VideoPlayer__subtitleMenuBtn"
                 onClick={(e) => {
                   e.stopPropagation();
                   setShowSubtitleMenu((s) => {
@@ -1469,7 +1545,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                 <Subtitles className="size-4" />
               </ControlButton>
               {showSubtitleMenu && (
-                <PopupMenu wide={subMenuView === "settings"}>
+                <PopupMenu testId="course-detail__VideoPlayer__subtitleMenu" wide={subMenuView === "settings"}>
                   {subMenuView === "tracks" ? (
                     <>
                       <div className="mb-1 flex items-center justify-between px-2">
@@ -1477,6 +1553,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                           Subtitles
                         </p>
                         <button
+                          data-testid="course-detail__VideoPlayer__subtitleStyleBtn"
                           onClick={(e) => {
                             e.stopPropagation();
                             setSubMenuView("settings");
@@ -1489,6 +1566,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                         </button>
                       </div>
                       <button
+                        data-testid="course-detail__VideoPlayer__subtitlesOffBtn"
                         onClick={(e) => {
                           e.stopPropagation();
                           selectSubtitle(-1);
@@ -1506,6 +1584,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                       {subtitles.map((sub, i) => (
                         <button
                           key={sub.id}
+                          data-testid={`course-detail__VideoPlayer__subtitleTrackOption__${sub.id}`}
                           onClick={(e) => {
                             e.stopPropagation();
                             selectSubtitle(i);
@@ -1526,6 +1605,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                     <>
                       <div className="mb-2 flex items-center gap-2 px-2">
                         <button
+                          data-testid="course-detail__VideoPlayer__subtitleTracksBtn"
                           onClick={(e) => {
                             e.stopPropagation();
                             setSubMenuView("tracks");
@@ -1545,6 +1625,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                         {SUB_SIZE_OPTIONS.map((opt) => (
                           <SubSettingChip
                             key={opt.value}
+                            testId={`course-detail__VideoPlayer__subtitleSizeOption__${opt.value}`}
                             label={opt.label}
                             active={subStyle.fontSize === opt.value}
                             onClick={(e) => {
@@ -1559,6 +1640,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                         {SUB_COLOR_OPTIONS.map((opt) => (
                           <button
                             key={opt.value}
+                            data-testid={`course-detail__VideoPlayer__subtitleColorOption__${opt.label.toLowerCase()}`}
                             onClick={(e) => {
                               e.stopPropagation();
                               setSubStyle((s) => ({ ...s, color: opt.value }));
@@ -1581,6 +1663,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                         {SUB_BG_OPTIONS.map((opt) => (
                           <SubSettingChip
                             key={opt.value}
+                            testId={`course-detail__VideoPlayer__subtitleBackgroundOption__${opt.value}`}
                             label={opt.label}
                             active={subStyle.bgOpacity === opt.value}
                             onClick={(e) => {
@@ -1595,6 +1678,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                         {SUB_BOTTOM_OPTIONS.map((opt) => (
                           <SubSettingChip
                             key={opt.value}
+                            testId={`course-detail__VideoPlayer__subtitlePositionOption__${opt.value}`}
                             label={opt.label}
                             active={subStyle.bottomPct === opt.value}
                             onClick={(e) => {
@@ -1611,11 +1695,11 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
             </div>
           )}
 
-          <ControlButton onClick={togglePiP} tooltip="Picture-in-Picture (P)">
+          <ControlButton testId="course-detail__VideoPlayer__pictureInPictureBtn" onClick={togglePiP} tooltip="Picture-in-Picture (P)">
             <PictureInPicture className="size-4" />
           </ControlButton>
 
-          <ControlButton onClick={toggleFullscreen} tooltip={isFullscreen ? "Exit fullscreen (Esc)" : "Fullscreen (F)"}>
+          <ControlButton testId="course-detail__VideoPlayer__fullscreenBtn" onClick={toggleFullscreen} tooltip={isFullscreen ? "Exit fullscreen (Esc)" : "Fullscreen (F)"}>
             {isFullscreen ? (
               <CornersIn className="size-4" />
             ) : (
@@ -1642,12 +1726,14 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
 });
 
 function ControlButton({
+  testId,
   onClick,
   tooltip,
   active,
   expanded,
   children,
 }: {
+  testId: string;
   onClick?: (e: ReactMouseEvent<HTMLButtonElement>) => void;
   tooltip?: string;
   active?: boolean;
@@ -1656,6 +1742,7 @@ function ControlButton({
 }) {
   return (
     <button
+      data-testid={testId}
       onClick={onClick}
       title={tooltip}
       aria-label={tooltip}
@@ -1671,14 +1758,17 @@ function ControlButton({
 }
 
 function PopupMenu({
+  testId,
   children,
   wide,
 }: {
+  testId: string;
   children: React.ReactNode;
   wide?: boolean;
 }) {
   return (
     <div
+      data-testid={testId}
       className={cn(
         "absolute bottom-full right-0 mb-2 rounded-lg border border-white/10 bg-black/90 p-1.5 shadow-xl backdrop-blur-md",
         wide ? "min-w-44" : "min-w-28",
@@ -1710,16 +1800,19 @@ function SubSettingRow({
 }
 
 function SubSettingChip({
+  testId,
   label,
   active,
   onClick,
 }: {
+  testId: string;
   label: string;
   active: boolean;
   onClick: (e: ReactMouseEvent<HTMLButtonElement>) => void;
 }) {
   return (
     <button
+      data-testid={testId}
       onClick={onClick}
       aria-pressed={active}
       className={cn(
@@ -1777,14 +1870,15 @@ function parseVttCues(
     const text = lines
       .slice(tsIdx + 1)
       .join("\n")
-      .trim();
+      .trim()
+      .replace(/([\u3400-\u9fff])\n(?=[\u3400-\u9fff])/g, "$1")
+      .replace(/\n/g, " ");
     if (text) {
-      // Convert newlines to <br> for HTML rendering, escape HTML
+      // Let the player wrap each cue to its available width; keep HTML escaped.
       const safe = text
         .replace(/&/g, "&amp;")
         .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/\n/g, "<br/>");
+        .replace(/>/g, "&gt;");
       cues.push({ start, end, text: safe });
     }
   }

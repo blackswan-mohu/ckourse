@@ -6,6 +6,7 @@ import {
 } from "@phosphor-icons/react";
 import { cn } from "@/lib/utils";
 import { useTheme } from "@/hooks/useTheme";
+import { useMediaQuery } from "@/hooks/useMediaQuery";
 import logoDark from "@/assets/icons/logo-dark.svg";
 import logoLight from "@/assets/icons/logo-light.svg";
 import { spring, navigationItems } from "./constants";
@@ -53,44 +54,46 @@ export function AppShell({ children }: AppShellProps) {
   const { theme } = useTheme();
   const logo = theme === "light" ? logoLight : logoDark;
   const [collapsed, setCollapsed] = useState(false);
-  const [isSmallScreen, setIsSmallScreen] = useState(false);
+  const [animateSidebar, setAnimateSidebar] = useState(false);
+  const isSmallScreen = useMediaQuery("(max-width: 1023px)");
+  const reduceMotion = useMediaQuery("(prefers-reduced-motion: reduce)");
   const { recent, stats } = useSidebarData();
 
   useEffect(() => {
-    const mq = window.matchMedia("(max-width: 768px)");
-    const onChange = (e: MediaQueryListEvent | MediaQueryList) => {
-      setIsSmallScreen(e.matches);
-      if (e.matches) setCollapsed(true);
-    };
-    onChange(mq);
-    mq.addEventListener("change", onChange);
-    return () => mq.removeEventListener("change", onChange);
-  }, []);
+    // Automatic adaptation is immediate; only a deliberate toggle uses the spring.
+    setAnimateSidebar(false);
+  }, [isSmallScreen]);
 
   // ⌘\ toggles the sidebar, as in Finder-style Mac apps
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key === "\\") {
         e.preventDefault();
+        if (isSmallScreen) return;
+        setAnimateSidebar(true);
         setCollapsed((c) => !c);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, []);
+  }, [isSmallScreen]);
 
   const effectiveCollapsed = isSmallScreen || collapsed;
   // Collapsed, the rail is exactly the traffic lights plus an equal 18pt margin either side
   // (they run 18–78pt), so they sit centred on the canvas instead of crowding the panel
   const sidebarWidth = effectiveCollapsed ? 96 : 236;
+  const sidebarTransition = animateSidebar && !isSmallScreen && !reduceMotion ? spring() : "0ms";
   // Collapsed, the gutter grows so every row narrows to a 32pt square instead of a wide pill
-  const gutter = { paddingInline: effectiveCollapsed ? 32 : 12, transition: `padding ${spring()}` };
+  const gutter = { paddingInline: effectiveCollapsed ? 32 : 12, transition: `padding ${sidebarTransition}` };
 
   return (
     <div className="flex h-screen bg-sidebar text-foreground">
       <aside
         className="flex shrink-0 flex-col will-change-[width]"
-        style={{ width: sidebarWidth, transition: `width ${spring()}` }}
+        style={{ width: sidebarWidth, transition: `width ${sidebarTransition}` }}
+        onTransitionEnd={(e) => {
+          if (e.target === e.currentTarget && e.propertyName === "width") setAnimateSidebar(false);
+        }}
       >
         {/* Toolbar band: the traffic lights hold the left end, our controls the right, on one
             centre line. Collapsed, the band is the lights alone; the logo becomes the toggle. */}
@@ -100,7 +103,11 @@ export function AppShell({ children }: AppShellProps) {
           style={{ height: TOOLBAR_H }}
         >
           {!effectiveCollapsed && !isSmallScreen && (
-            <button onClick={() => setCollapsed(true)} aria-label="Hide sidebar" title="Hide sidebar (⌘\)" className={toolbarButton}>
+            <button
+              data-testid="app-shell__AppShell__hideSidebarBtn"
+              onClick={() => { setAnimateSidebar(true); setCollapsed(true); }}
+              aria-label="Hide sidebar" title="Hide sidebar (⌘\)" className={toolbarButton}
+            >
               <SidebarSimple className="size-[18px]" />
             </button>
           )}
@@ -110,7 +117,8 @@ export function AppShell({ children }: AppShellProps) {
           {effectiveCollapsed && !isSmallScreen ? (
             // Collapsed, the logo doubles as the expand control: hovering swaps it for the sidebar icon
             <button
-              onClick={() => setCollapsed(false)}
+              data-testid="app-shell__AppShell__showSidebarBtn"
+              onClick={() => { setAnimateSidebar(true); setCollapsed(false); }}
               aria-label="Show sidebar"
               title="Show sidebar (⌘\)"
               className="group grid size-9 place-items-center rounded-lg text-muted-foreground transition-colors hover:bg-sidebar-accent hover:text-sidebar-foreground"
@@ -130,7 +138,7 @@ export function AppShell({ children }: AppShellProps) {
             style={{
               opacity: effectiveCollapsed ? 0 : 1,
               maxWidth: effectiveCollapsed ? 0 : 120,
-              transition: `opacity ${spring()}, max-width ${spring()}`,
+              transition: `opacity ${sidebarTransition}, max-width ${sidebarTransition}`,
             }}
           >
             ckourse
