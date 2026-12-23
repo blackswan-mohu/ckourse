@@ -35,6 +35,9 @@
 # 只导出/只导入（不碰 git）
 python3 scripts/learning_sync.py export
 python3 scripts/learning_sync.py import --in learning/progress.json --mode merge
+
+# 换机后按 key 重建字幕关联（pull 已自动执行）
+python3 scripts/learning_sync.py link-subs
 ```
 
 数据库默认自动探测：环境变量 `CKOURSE_DB`、工作区 `Ckourse数据/ckourse.db`、
@@ -54,9 +57,9 @@ python3 scripts/learning_sync.py import --in learning/progress.json --mode merge
 1. 安装 Ckourse、ffmpeg；`git clone git@github.com:blackswan-mohu/ckourse.git`。
 2. 把同一批视频放到本机任意目录（文件名保持一致，方方土保留 `[YouTubeID]`）。
 3. 在 Ckourse 里导入这些课程（生成对应的本地课时与路径）。
-4. 双击 `同步进度-从GitHub拉取.command`（等价于 `git pull` + 合并导入）。
-5. 打开 Ckourse：进度、收藏、笔记即对齐；字幕由 `../subtitles/index.json`
-   按 key 对应（App 内“字幕库目录”指向本仓库的 `subtitles/` 即可自动挂载）。
+4. 双击 `同步进度-从GitHub拉取.command`（等价于 `git pull` + 合并导入 + 按 key 重新关联字幕）。
+5. 打开 Ckourse：进度、收藏、笔记即对齐；字幕也已按 `subtitles/index.json`
+   自动重新挂到本机仓库路径，可直接在播放器里切换字幕。
 
 ## 文件
 

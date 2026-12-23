@@ -432,6 +432,61 @@ def cmd_index(args):
     print(f"[index] {len(entries)} 字幕 -> {out}（其中 yt 稳定键 {yt}）")
 
 
+# ---------------------------------------------------------------- link subtitles
+
+def cmd_link_subs(args):
+    """按 lesson_key 把仓库 subtitles/index.json 里的字幕挂到本机课时。
+
+    换机/换目录后，数据库里的绝对字幕路径会失效；本命令用稳定 key 重新解析到
+    本机仓库中的真实文件，并写入/校正 subtitles 表，当前安装版 App 即可直接使用。
+    """
+    db = resolve_db(args.db)
+    index_path = args.index or os.path.join(REPO, "subtitles", "index.json")
+    sub_root = os.path.abspath(args.sub_root or REPO)
+    idx = json.load(open(index_path, encoding="utf-8"))
+    key_to_rel = {e["key"]: e["path"] for e in idx.get("subtitles", [])}
+
+    conn = connect(db)
+    source_map = load_source_map()
+    lessons = fetch_lessons(conn, source_map)
+
+    inserted = updated = missing_file = no_key = 0
+    for l in lessons:
+        rel = key_to_rel.get(l["key"])
+        if not rel:
+            no_key += 1
+            continue
+        abs_sub = os.path.join(sub_root, rel)
+        if not os.path.exists(abs_sub):
+            missing_file += 1
+            continue
+        abs_sub = os.path.abspath(abs_sub)
+        row = conn.execute(
+            "SELECT id, path FROM subtitles WHERE lesson_id=? ORDER BY id LIMIT 1",
+            (l["id"],),
+        ).fetchone()
+        if row is None:
+            if not args.dry_run:
+                conn.execute(
+                    "INSERT INTO subtitles (lesson_id, path, language, is_positional_match) "
+                    "VALUES (?,?,?,1)",
+                    (l["id"], abs_sub, "zh-CN"),
+                )
+            inserted += 1
+        elif os.path.abspath(row["path"]) != abs_sub:
+            if not args.dry_run:
+                conn.execute("UPDATE subtitles SET path=? WHERE id=?", (abs_sub, row["id"]))
+            updated += 1
+    if not args.dry_run:
+        conn.commit()
+    conn.close()
+    tag = "[dry-run] " if args.dry_run else ""
+    print(f"[link-subs]{tag} 新增关联 {inserted}，校正路径 {updated}，"
+          f"索引无对应 {no_key}，文件缺失 {missing_file}")
+    if args.dry_run:
+        print("（预演未写库；去掉 --dry-run 正式执行）")
+
+
 # ---------------------------------------------------------------- roundtrip self-test
 
 def cmd_roundtrip(args):
@@ -469,6 +524,11 @@ def main():
 
     ix = sub.add_parser("index"); ix.add_argument("--db"); ix.add_argument("--out")
     ix.set_defaults(func=cmd_index)
+
+    lk = sub.add_parser("link-subs")
+    lk.add_argument("--db"); lk.add_argument("--index"); lk.add_argument("--sub-root")
+    lk.add_argument("--dry-run", action="store_true")
+    lk.set_defaults(func=cmd_link_subs)
 
     rt = sub.add_parser("roundtrip"); rt.add_argument("--db"); rt.add_argument("--db-copy")
     rt.set_defaults(func=cmd_roundtrip)

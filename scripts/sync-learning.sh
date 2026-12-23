@@ -45,6 +45,8 @@ case "$CMD" in
     git pull --rebase origin main
     echo "==> 合并导入本机数据库"
     "$PY" "$SYNC" import --in "$ROOT/learning/progress.json" --mode merge "$@"
+    echo "==> 按稳定 key 重新关联字幕到本机路径"
+    "$PY" "$SYNC" link-subs "$@"
     ;;
   *)
     cat <<EOF
