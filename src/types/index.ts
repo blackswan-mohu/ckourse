@@ -2,6 +2,7 @@ export type {
   CourseStatus,
   CourseCategory,
   Course,
+  Series,
   CourseDetail,
   Section,
   Lesson,

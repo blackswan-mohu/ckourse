@@ -35,6 +35,7 @@ import {
   type SelectOption,
 } from "@/components/settings/SettingsPrimitives";
 import { ServersSection } from "@/components/settings/ServersSection";
+import { SyncSection } from "@/components/settings/SyncSection";
 import { useUpdater } from "@/hooks/useUpdater";
 import { getVersion } from "@tauri-apps/api/app";
 import { revealItemInDir } from "@tauri-apps/plugin-opener";
@@ -608,6 +609,8 @@ export function Settings({ className }: SettingsProps) {
         <GoogleDriveSection />
 
         <ServersSection />
+
+        <SyncSection />
 
         <UpdatesSection />
 

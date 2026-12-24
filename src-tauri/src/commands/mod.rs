@@ -4,7 +4,9 @@ mod lessons;
 mod notes;
 mod resources;
 mod servers;
+mod series;
 mod settings;
+mod sync;
 
 pub use courses::*;
 pub use drive::*;
@@ -12,4 +14,6 @@ pub use lessons::*;
 pub use notes::*;
 pub use resources::*;
 pub use servers::*;
+pub use series::*;
 pub use settings::*;
+pub use sync::*;

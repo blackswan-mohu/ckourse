@@ -8,6 +8,8 @@ interface SearchInputProps {
   placeholder?: string;
   className?: string;
   autoFocus?: boolean;
+  inputTestId?: string;
+  clearTestId?: string;
 }
 
 export function SearchInput({
@@ -16,12 +18,15 @@ export function SearchInput({
   placeholder = "Search...",
   className,
   autoFocus,
+  inputTestId,
+  clearTestId,
 }: SearchInputProps) {
   return (
     <div className={cn("relative", className)}>
       <MagnifyingGlass className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />
       <Input
         type="search"
+        data-testid={inputTestId}
         aria-label={placeholder}
         placeholder={placeholder}
         value={value}
@@ -38,6 +43,7 @@ export function SearchInput({
       {value && (
         <button
           type="button"
+          data-testid={clearTestId}
           onClick={() => onChange("")}
           aria-label="Clear search"
           className="absolute top-1/2 right-2 flex size-6 -translate-y-1/2 items-center justify-center rounded-full text-muted-foreground transition-colors hover:bg-secondary hover:text-foreground"

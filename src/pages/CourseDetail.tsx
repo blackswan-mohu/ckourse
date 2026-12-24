@@ -257,7 +257,6 @@ function CourseDetailInner({
   const lessonResources = activeLesson
     ? courseData.resources.filter((r) => r.lessonId === activeLesson.id)
     : [];
-  const hasResources = courseData.resources.length > 0;
   const [notes, setNotes] = useState<Note[]>([]);
   const lessonNotes = activeLesson
     ? notes.filter((n) => n.lessonId === activeLesson.id)
@@ -862,45 +861,44 @@ function CourseDetailInner({
           )}
 
           <div className="mt-10">
-            {hasResources ? (
-              <SegmentedControl
-                aria-label="Lesson panels"
-                size="sm"
-                value={activeTab}
-                onChange={setActiveTab}
-                className="mb-4"
-                options={[
-                  {
-                    value: "notes",
-                    label: (
-                      <>
-                        Notes
-                        {lessonNotes.length > 0 && <span className="tabular-nums text-muted-foreground">{lessonNotes.length}</span>}
-                      </>
-                    ),
-                  },
-                  {
-                    value: "resources",
-                    label: (
-                      <>
-                        Resources
-                        {lessonResources.length > 0 && (
-                          <span className="tabular-nums text-muted-foreground">{lessonResources.length}</span>
-                        )}
-                      </>
-                    ),
-                  },
-                ]}
-              />
-            ) : (
-              <h3 className="mb-4 font-heading text-[17px] font-semibold text-foreground">Notes</h3>
-            )}
+            <SegmentedControl
+              aria-label="Lesson panels"
+              size="sm"
+              value={activeTab}
+              onChange={setActiveTab}
+              className="mb-4"
+              options={[
+                {
+                  value: "notes",
+                  testId: "course-detail__CourseDetail__notesTab",
+                  label: (
+                    <>
+                      Notes
+                      {lessonNotes.length > 0 && <span className="tabular-nums text-muted-foreground">{lessonNotes.length}</span>}
+                    </>
+                  ),
+                },
+                {
+                  value: "resources",
+                  testId: "course-detail__CourseDetail__resourcesTab",
+                  label: (
+                    <>
+                      Resources
+                      {lessonResources.length > 0 && (
+                        <span className="tabular-nums text-muted-foreground">{lessonResources.length}</span>
+                      )}
+                    </>
+                  ),
+                },
+              ]}
+            />
 
-            {activeTab === "resources" && hasResources && (
+            {activeTab === "resources" && (
               <ResourceList
                 courseData={courseData}
                 activeLesson={activeLesson ?? undefined}
                 onOpen={handleOpenResource}
+                onDataChange={onDataChange}
               />
             )}
 

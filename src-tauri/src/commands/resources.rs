@@ -1,12 +1,60 @@
 use tauri::ipc::Response;
+use tauri_plugin_dialog::DialogExt;
 use tauri_plugin_opener::OpenerExt;
 
 use crate::db::{self, DbState};
+use crate::parser::{classify_resource, ParsedResource};
 
 /// Resources larger than this are refused rather than loaded into memory.
 /// Course PDFs are typically a few MB; this only guards against a mislabelled
 /// multi-GB file freezing the app.
 const MAX_RESOURCE_BYTES: u64 = 256 * 1024 * 1024;
+
+/// Accept only files the user chose in the native dialog. Keep their original
+/// paths, just as folder import does.
+#[tauri::command]
+pub async fn pick_resource_files(
+    app: tauri::AppHandle,
+    state: tauri::State<'_, DbState>,
+    course_id: i64,
+    lesson_id: Option<i64>,
+) -> Result<Option<usize>, String> {
+    let selected = tauri::async_runtime::spawn_blocking(move || {
+        let title = if lesson_id.is_some() {
+            "Add files to this lesson"
+        } else {
+            "Add files to this course"
+        };
+        app.dialog().file().set_title(title).blocking_pick_files()
+    })
+    .await
+    .map_err(|e| e.to_string())?;
+    let Some(selected) = selected else {
+        return Ok(None);
+    };
+
+    let mut resources = Vec::with_capacity(selected.len());
+    for file in selected {
+        let path = file.into_path().map_err(|e| e.to_string())?;
+        if !path.is_absolute() || !path.is_file() {
+            return Err("The selected file is no longer available".into());
+        }
+        let title = path.file_name().and_then(|name| name.to_str()).ok_or(
+            "The selected file name is not supported",
+        )?;
+        let ext = path.extension().and_then(|ext| ext.to_str()).unwrap_or("");
+        resources.push(ParsedResource {
+            title: title.to_string(),
+            path: path.to_str().ok_or("The selected file path is not supported")?.to_string(),
+            resource_type: classify_resource(&ext.to_ascii_lowercase(), title),
+        });
+    }
+
+    let mut conn = state.conn.lock().map_err(|e| e.to_string())?;
+    db::add_resources(&mut conn, course_id, lesson_id, &resources)
+        .map(Some)
+        .map_err(|e| e.to_string())
+}
 
 /// Read a resource's bytes so the frontend can render it in-app (e.g. PDFs).
 ///

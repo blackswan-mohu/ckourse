@@ -1,6 +1,7 @@
 import { invoke } from "@tauri-apps/api/core";
 import type {
   Course,
+  Series,
   CourseDetail,
   Note,
   NoteWithCourse,
@@ -161,6 +162,10 @@ export async function getSubtitleVtt(path: string): Promise<string> {
   return invoke<string>("get_subtitle_vtt", { path });
 }
 
+export async function pickResourceFiles(courseId: number, lessonId: number | null): Promise<number | null> {
+  return invoke<number | null>("pick_resource_files", { courseId, lessonId });
+}
+
 /** Raw bytes of an imported resource, from whichever source the course lives on. */
 export async function readResource(resourceId: number): Promise<ArrayBuffer> {
   return invoke<ArrayBuffer>("read_resource", { resourceId });
@@ -202,4 +207,60 @@ export async function deleteCustomCategory(name: string): Promise<void> {
 
 export async function searchContent(query: string): Promise<SearchResult[]> {
   return invoke<SearchResult[]>("search_content", { query });
+}
+
+// --- Series grouping ---
+
+export async function getSeries(): Promise<Series[]> {
+  return invoke<Series[]>("get_series");
+}
+
+export async function createSeries(
+  name: string,
+  description?: string | null,
+  accentColor?: string,
+): Promise<number> {
+  return invoke<number>("create_series", {
+    name,
+    description: description ?? null,
+    accentColor: accentColor ?? "#61DAFB",
+  });
+}
+
+export async function updateSeries(
+  id: number,
+  name: string,
+  description?: string | null,
+  accentColor?: string,
+): Promise<void> {
+  return invoke("update_series", {
+    id,
+    name,
+    description: description ?? null,
+    accentColor: accentColor ?? "#61DAFB",
+  });
+}
+
+export async function deleteSeries(id: number): Promise<void> {
+  return invoke("delete_series", { id });
+}
+
+export async function assignCourseSeries(
+  courseId: number,
+  seriesId: number | null,
+): Promise<void> {
+  return invoke("assign_course_series", { courseId, seriesId });
+}
+
+// --- Git learning-data sync ---
+
+export async function syncDefaultRepo(): Promise<string> {
+  return invoke<string>("sync_default_repo");
+}
+
+export async function syncRun(
+  action: "push" | "pull",
+  repoPath: string,
+): Promise<string> {
+  return invoke<string>("sync_run", { action, repoPath });
 }

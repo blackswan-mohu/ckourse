@@ -77,6 +77,7 @@ pub fn run() {
             commands::update_lesson_duration,
             commands::get_lesson_subtitles,
             commands::get_subtitle_vtt,
+            commands::pick_resource_files,
             commands::read_resource,
             commands::open_resource,
             commands::toggle_bookmark,
@@ -109,6 +110,13 @@ pub fn run() {
             commands::test_server,
             commands::browse_server,
             commands::parse_server_folder,
+            commands::get_series,
+            commands::create_series,
+            commands::update_series,
+            commands::delete_series,
+            commands::assign_course_series,
+            commands::sync_default_repo,
+            commands::sync_run,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

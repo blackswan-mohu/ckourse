@@ -770,7 +770,7 @@ fn dir_is_empty(path: &Path) -> bool {
         .unwrap_or(true)
 }
 
-fn classify_resource(ext: &str, name: &str) -> ResourceType {
+pub(crate) fn classify_resource(ext: &str, name: &str) -> ResourceType {
     if ext == "pdf" {
         ResourceType::Pdf
     } else if DOCUMENT_EXTENSIONS.contains(&ext) {

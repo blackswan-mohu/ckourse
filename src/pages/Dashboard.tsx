@@ -5,6 +5,7 @@ import {
   MagnifyingGlassIcon as MagnifyingGlass,
   PlusIcon as Plus,
   CaretUpDownIcon as CaretUpDown,
+  CaretDownIcon as CaretDown,
 } from "@phosphor-icons/react";
 import { cn } from "@/lib/utils";
 import { CourseCard } from "@/components/dashboard/CourseCard";
@@ -13,8 +14,8 @@ import { EmptyLibrary } from "@/components/dashboard/EmptyLibrary";
 import { SearchInput } from "@/components/ui/search-input";
 import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
-import type { Course, DashboardStats, CourseCategory, CourseStatus } from "@/types";
-import { byLastWatched, getCourses, getDashboardStats } from "@/lib/store";
+import type { Course, DashboardStats, CourseCategory, CourseStatus, Series } from "@/types";
+import { byLastWatched, getCourses, getDashboardStats, getSeries } from "@/lib/store";
 import { SegmentedControl } from "@/components/ui/segmented-control";
 import { Menu, MenuContent, MenuLabel, MenuRadioGroup, MenuRadioItem, MenuSeparator, MenuTrigger } from "@/components/ui/menu";
 
@@ -76,9 +77,29 @@ export function Dashboard({ className }: DashboardProps) {
   const navigate = useNavigate();
   const [searchParams, setSearchParams] = useSearchParams();
   const [courses, setCourses] = useState<Course[]>([]);
+  const [series, setSeries] = useState<Series[]>([]);
   const [stats, setStats] = useState<DashboardStats | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
+  const [collapsed, setCollapsed] = useState<Record<string, boolean>>(() => {
+    try {
+      return JSON.parse(localStorage.getItem("ckourse:series-collapsed") ?? "{}");
+    } catch {
+      return {};
+    }
+  });
+
+  const toggleSeries = useCallback((key: string) => {
+    setCollapsed((prev) => {
+      const next = { ...prev, [key]: !prev[key] };
+      try {
+        localStorage.setItem("ckourse:series-collapsed", JSON.stringify(next));
+      } catch {
+        /* ignore */
+      }
+      return next;
+    });
+  }, []);
 
   // Derive filter state from URL search params
   const search = searchParams.get("q") ?? "";
@@ -109,10 +130,11 @@ export function Dashboard({ className }: DashboardProps) {
   const loadCourses = useCallback((showSpinner = false) => {
     if (showSpinner) setLoading(true);
     setLoadError(false);
-    Promise.all([getCourses(), getDashboardStats()])
-      .then(([c, s]) => {
+    Promise.all([getCourses(), getDashboardStats(), getSeries().catch(() => [])])
+      .then(([c, s, ser]) => {
         setCourses(c ?? []);
         setStats(s);
+        setSeries(ser ?? []);
       })
       .catch(() => setLoadError(true))
       .finally(() => setLoading(false));
@@ -179,6 +201,47 @@ export function Dashboard({ className }: DashboardProps) {
     const cats = new Set(courses.map((c) => c.category));
     return ["all" as const, ...Array.from(cats)] as (CourseCategory | "all")[];
   }, [courses]);
+
+  // Group the (filtered) courses by series, preserving the series ordering.
+  const seriesGroups = useMemo(() => {
+    const byId = new Map<number, Series>();
+    series.forEach((s) => byId.set(s.id, s));
+    const groups: { key: string; name: string; accent: string; courses: Course[]; total: number; done: number }[] = [];
+    const indexByKey = new Map<string, number>();
+
+    for (const c of filteredCourses) {
+      const s = c.seriesId != null ? byId.get(c.seriesId) : undefined;
+      const key = s ? `s-${s.id}` : "ungrouped";
+      let idx = indexByKey.get(key);
+      if (idx === undefined) {
+        idx = groups.length;
+        indexByKey.set(key, idx);
+        groups.push({
+          key,
+          name: s?.name ?? "未分组",
+          accent: s?.accentColor ?? "#8a8f98",
+          courses: [],
+          total: 0,
+          done: 0,
+        });
+      }
+      groups[idx].courses.push(c);
+      groups[idx].total += c.totalLessons;
+      groups[idx].done += c.completedLessons;
+    }
+
+    // Order named series by their stored sort order; ungrouped always last.
+    const orderOf = new Map(series.map((s, i) => [`s-${s.id}`, s.sortOrder ?? i]));
+    groups.sort((a, b) => {
+      if (a.key === "ungrouped") return 1;
+      if (b.key === "ungrouped") return -1;
+      return (orderOf.get(a.key) ?? 0) - (orderOf.get(b.key) ?? 0);
+    });
+    return groups;
+  }, [filteredCourses, series]);
+
+  // When a search/filter is active, always expand groups so matches are visible.
+  const filtering = Boolean(search) || category !== "all" || status !== "all";
 
   const featured = useMemo(() => pickFeatured(courses), [courses]);
 
@@ -305,12 +368,57 @@ export function Dashboard({ className }: DashboardProps) {
         </div>
 
         {filteredCourses.length > 0 ? (
-          <div className="grid grid-cols-[repeat(auto-fill,minmax(232px,1fr))] gap-x-6 gap-y-8">
-            {filteredCourses.map((course) => (
-              <div key={course.id}>
-                <CourseCard course={course} onBookmarkChange={loadCourses} />
-              </div>
-            ))}
+          <div className="flex flex-col gap-10">
+            {seriesGroups.map((group) => {
+              const isCollapsed = !filtering && collapsed[group.key];
+              const pct = group.total > 0 ? Math.round((group.done / group.total) * 100) : 0;
+              return (
+                <section key={group.key} className="flex flex-col gap-5">
+                  <button
+                    type="button"
+                    onClick={() => toggleSeries(group.key)}
+                    aria-expanded={!isCollapsed}
+                    className="group flex w-full items-center gap-3 text-left"
+                  >
+                    <span
+                      className="size-2.5 shrink-0 rounded-full"
+                      style={{ backgroundColor: group.accent }}
+                      aria-hidden
+                    />
+                    <h3 className="font-heading text-[17px] font-semibold text-foreground">
+                      {group.name}
+                    </h3>
+                    <span className="text-[13px] text-muted-foreground">
+                      {group.courses.length} 门 · {group.done}/{group.total} 课时
+                    </span>
+                    {pct > 0 && (
+                      <span className="hidden h-1.5 w-28 overflow-hidden rounded-full bg-secondary sm:block">
+                        <span
+                          className="block h-full rounded-full transition-[width] duration-500"
+                          style={{ width: `${pct}%`, backgroundColor: group.accent }}
+                        />
+                      </span>
+                    )}
+                    <CaretDown
+                      className={cn(
+                        "ml-auto size-4 text-muted-foreground transition-transform duration-300",
+                        isCollapsed && "-rotate-90",
+                      )}
+                    />
+                  </button>
+
+                  {!isCollapsed && (
+                    <div className="grid grid-cols-[repeat(auto-fill,minmax(232px,1fr))] gap-x-6 gap-y-8">
+                      {group.courses.map((course) => (
+                        <div key={course.id}>
+                          <CourseCard course={course} onBookmarkChange={loadCourses} />
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </section>
+              );
+            })}
           </div>
         ) : (
           <EmptyState

@@ -7,6 +7,7 @@ export interface SegmentedOption<T extends string> {
   label: ReactNode;
   /** Accessible name when `label` is an icon or includes a count */
   ariaLabel?: string;
+  testId?: string;
 }
 
 interface SegmentedControlProps<T extends string> {
@@ -87,6 +88,7 @@ export function SegmentedControl<T extends string>({
             aria-label={o.ariaLabel}
             tabIndex={active ? 0 : -1}
             data-value={o.value}
+            data-testid={o.testId}
             onClick={() => onChange(o.value)}
             className={cn(
               "relative z-10 flex items-center justify-center gap-1.5 rounded-full font-sans font-medium whitespace-nowrap transition-colors duration-150 [&_svg]:size-3.5",

@@ -15,6 +15,19 @@ export interface Course {
   description: string | null;
   thumbnailPath: string | null;
   bookmarked: boolean;
+  seriesId: number | null;
+  seriesName: string | null;
+  courseKey: string | null;
+}
+
+export interface Series {
+  id: number;
+  name: string;
+  description: string | null;
+  accentColor: string;
+  sortOrder: number;
+  courseCount: number;
+  completedCount: number;
 }
 
 export interface CourseDetail {

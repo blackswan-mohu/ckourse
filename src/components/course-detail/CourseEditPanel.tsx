@@ -12,8 +12,8 @@ import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { EASE_OUT, SNAPPY } from "@/lib/constants";
-import type { CourseCategory, Course } from "@/types";
-import { getCustomCategories, addCustomCategory, deleteCustomCategory } from "@/lib/store";
+import type { CourseCategory, Course, Series } from "@/types";
+import { getCustomCategories, addCustomCategory, deleteCustomCategory, getSeries, createSeries, assignCourseSeries } from "@/lib/store";
 import { CourseColorPicker } from "@/components/ui/course-color-picker";
 import { CourseCover } from "@/components/dashboard/CourseCover";
 
@@ -185,6 +185,8 @@ export function CourseEditPanel({
             customCategories={customCategories}
             onCustomCategoriesChange={setCustomCategories}
           />
+
+          <SeriesPicker courseId={course.id} currentSeriesId={course.seriesId} />
 
           <div className="flex flex-col gap-2">
             <span id="accent-color-label" className="flex items-center gap-1.5 font-sans text-xs font-medium text-muted-foreground">
@@ -457,6 +459,138 @@ function CategoryPicker({
           </button>
         )}
       </div>
+    </div>
+  );
+}
+
+function SeriesPicker({
+  courseId,
+  currentSeriesId,
+}: {
+  courseId: number;
+  currentSeriesId: number | null;
+}) {
+  const [series, setSeries] = useState<Series[]>([]);
+  const [value, setValue] = useState<number | null>(currentSeriesId);
+  const [adding, setAdding] = useState(false);
+  const [newName, setNewName] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [hint, setHint] = useState("");
+  const inputRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    getSeries().then(setSeries).catch(() => {});
+  }, []);
+  useEffect(() => {
+    if (adding) inputRef.current?.focus();
+  }, [adding]);
+
+  const apply = async (id: number | null) => {
+    setValue(id);
+    setBusy(true);
+    setHint("");
+    try {
+      await assignCourseSeries(courseId, id);
+      setHint("已归入系列");
+    } catch {
+      setHint("保存失败，请重试");
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleCreate = async () => {
+    const name = newName.trim();
+    if (!name || busy) return;
+    setBusy(true);
+    try {
+      const id = await createSeries(name);
+      const fresh = await getSeries();
+      setSeries(fresh);
+      await assignCourseSeries(courseId, id);
+      setValue(id);
+      setHint("已创建并归入");
+      setNewName("");
+      setAdding(false);
+    } catch {
+      setHint("创建失败");
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <div className="flex flex-col gap-2">
+      <span className="font-sans text-xs font-medium text-muted-foreground">
+        系列（在首页按系列分组）
+      </span>
+      <div className="flex flex-wrap items-center gap-1.5">
+        <button
+          type="button"
+          onClick={() => apply(null)}
+          aria-pressed={value === null}
+          className={cn(
+            "rounded-full border px-3 py-1.5 font-sans text-xs font-medium transition-colors",
+            value === null
+              ? "border-transparent bg-foreground text-background"
+              : "border-border bg-card text-muted-foreground hover:bg-secondary hover:text-foreground",
+          )}
+        >
+          未分组
+        </button>
+        {series.map((s) => (
+          <button
+            key={s.id}
+            type="button"
+            onClick={() => apply(s.id)}
+            disabled={busy}
+            aria-pressed={value === s.id}
+            className={cn(
+              "flex items-center gap-1.5 rounded-full border px-3 py-1.5 font-sans text-xs font-medium transition-colors disabled:opacity-60",
+              value === s.id
+                ? "border-transparent bg-foreground text-background"
+                : "border-border bg-card text-muted-foreground hover:bg-secondary hover:text-foreground",
+            )}
+          >
+            <span
+              className="size-2 rounded-full"
+              style={{ backgroundColor: s.accentColor }}
+              aria-hidden
+            />
+            {s.name}
+          </button>
+        ))}
+        {adding ? (
+          <span className="flex items-center gap-1 rounded-full border border-input bg-card py-1.5 pl-3 pr-1.5">
+            <input
+              ref={inputRef}
+              value={newName}
+              onChange={(e) => setNewName(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter") handleCreate();
+                if (e.key === "Escape") {
+                  setAdding(false);
+                  setNewName("");
+                }
+              }}
+              placeholder="系列名，如 方方土"
+              className="w-32 bg-transparent font-sans text-xs text-foreground placeholder:text-muted-foreground focus:outline-none"
+            />
+            <Button size="sm" variant="ghost" className="h-6 px-2 text-xs" onClick={handleCreate}>
+              创建
+            </Button>
+          </span>
+        ) : (
+          <button
+            type="button"
+            onClick={() => setAdding(true)}
+            className="rounded-full border border-dashed border-input px-3 py-1.5 font-sans text-xs font-medium text-muted-foreground transition-colors hover:text-foreground"
+          >
+            + 新系列
+          </button>
+        )}
+      </div>
+      {hint && <span className="font-sans text-[11px] text-muted-foreground">{hint}</span>}
     </div>
   );
 }
