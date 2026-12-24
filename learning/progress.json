@@ -1,17 +1,15 @@
 {
   "format": "ckourse-learning",
-  "version": 1,
-  "exportedAt": "2026-12-23T20:56:56",
+  "version": 2,
+  "exportedAt": "2026-12-24T12:50:28",
   "device": "K50Y90R2GK",
   "lessons": [
     {
-      "key": "file:交易基础/第一课计划你的交易tiabtc",
-      "courseKeys": [
-        "course:交易基础"
-      ],
-      "courseTitles": [
-        "交易基础"
-      ],
+      "lessonKey": "dir:tia/交易基础#L000-第一课计划你的交易tiabtc",
+      "key": "dir:tia/交易基础#L000-第一课计划你的交易tiabtc",
+      "resourceKey": "file:交易基础/第一课计划你的交易tiabtc",
+      "courseKey": "dir:tia/交易基础",
+      "courseTitle": "交易基础",
       "title": "第一课：计划你的交易 TiaBtc",
       "durationMin": 18,
       "completed": true,
@@ -20,28 +18,24 @@
       "lastWatched": false
     },
     {
-      "key": "file:交易基础/第三课日本蜡烛图技术tiabtc1",
-      "courseKeys": [
-        "course:交易基础"
-      ],
-      "courseTitles": [
-        "交易基础"
-      ],
+      "lessonKey": "dir:tia/交易基础#L002-第三课日本蜡烛图技术tiabtc1",
+      "key": "dir:tia/交易基础#L002-第三课日本蜡烛图技术tiabtc1",
+      "resourceKey": "file:交易基础/第三课日本蜡烛图技术tiabtc1",
+      "courseKey": "dir:tia/交易基础",
+      "courseTitle": "交易基础",
       "title": "第三课：日本蜡烛图技术 TiaBtc1",
       "durationMin": 34,
       "completed": false,
-      "positionSec": 456.62,
+      "positionSec": 556.07,
       "favorite": false,
       "lastWatched": true
     },
     {
-      "key": "file:交易基础/第二课风险优先的资金管理策略tiabtc",
-      "courseKeys": [
-        "course:交易基础"
-      ],
-      "courseTitles": [
-        "交易基础"
-      ],
+      "lessonKey": "dir:tia/交易基础#L001-第二课风险优先的资金管理策略tiabtc",
+      "key": "dir:tia/交易基础#L001-第二课风险优先的资金管理策略tiabtc",
+      "resourceKey": "file:交易基础/第二课风险优先的资金管理策略tiabtc",
+      "courseKey": "dir:tia/交易基础",
+      "courseTitle": "交易基础",
       "title": "第二课：风险优先的资金管理策略 TiaBtc",
       "durationMin": 30,
       "completed": true,
@@ -50,13 +44,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:交易基础/第四课看盘工具tradingview快速上手tiabtc1",
-      "courseKeys": [
-        "course:交易基础"
-      ],
-      "courseTitles": [
-        "交易基础"
-      ],
+      "lessonKey": "dir:tia/交易基础#L003-第四课看盘工具tradingview快速上手tiabtc1",
+      "key": "dir:tia/交易基础#L003-第四课看盘工具tradingview快速上手tiabtc1",
+      "resourceKey": "file:交易基础/第四课看盘工具tradingview快速上手tiabtc1",
+      "courseKey": "dir:tia/交易基础",
+      "courseTitle": "交易基础",
       "title": "第四课：看盘工具TradingView快速上手 TiaBtc1",
       "durationMin": 21,
       "completed": false,
@@ -65,13 +57,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/1假突破假跌破完美开仓点是tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L000-假突破假跌破完美开仓点是tiabtc",
+      "key": "dir:tia/价格行为#L000-假突破假跌破完美开仓点是tiabtc",
+      "resourceKey": "file:价格行为/1假突破假跌破完美开仓点是tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "假突破、假跌破，完美开仓点是？ TiaBtc",
       "durationMin": 3,
       "completed": false,
@@ -80,13 +70,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/2机构开仓做空时tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L001-机构开仓做空时tiabtc",
+      "key": "dir:tia/价格行为#L001-机构开仓做空时tiabtc",
+      "resourceKey": "file:价格行为/2机构开仓做空时tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "机构开仓做空时 TiaBtc",
       "durationMin": 7,
       "completed": false,
@@ -95,13 +83,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/3流动性真空为什么形态突破后有回踩tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L002-流动性真空为什么形态突破后有回踩tiabtc",
+      "key": "dir:tia/价格行为#L002-流动性真空为什么形态突破后有回踩tiabtc",
+      "resourceKey": "file:价格行为/3流动性真空为什么形态突破后有回踩tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "流动性真空：为什么形态突破后有回踩？ TiaBtc",
       "durationMin": 5,
       "completed": false,
@@ -110,13 +96,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/4反趋势交易法的止盈和再开仓tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L003-反趋势交易法的止盈和再开仓tiabtc",
+      "key": "dir:tia/价格行为#L003-反趋势交易法的止盈和再开仓tiabtc",
+      "resourceKey": "file:价格行为/4反趋势交易法的止盈和再开仓tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "反趋势交易法的止盈和再开仓 TiaBtc",
       "durationMin": 6,
       "completed": false,
@@ -125,13 +109,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/5priceactionbuysellstoptiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L004-priceactionbuysellstoptiabtc",
+      "key": "dir:tia/价格行为#L004-priceactionbuysellstoptiabtc",
+      "resourceKey": "file:价格行为/5priceactionbuysellstoptiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "Price Action Buy & Sell Stop TiaBtc",
       "durationMin": 13,
       "completed": false,
@@ -140,13 +122,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/6短线交易中的流动性获取和真空区填补tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L005-短线交易中的流动性获取和真空区填补tiabtc",
+      "key": "dir:tia/价格行为#L005-短线交易中的流动性获取和真空区填补tiabtc",
+      "resourceKey": "file:价格行为/6短线交易中的流动性获取和真空区填补tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "短线交易中的流动性获取和真空区填补 TiaBtc",
       "durationMin": 13,
       "completed": false,
@@ -155,13 +135,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/7短期走势中价格通常只往两个方向走tiabtc1",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L006-短期走势中价格通常只往两个方向走tiabtc1",
+      "key": "dir:tia/价格行为#L006-短期走势中价格通常只往两个方向走tiabtc1",
+      "resourceKey": "file:价格行为/7短期走势中价格通常只往两个方向走tiabtc1",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "短期走势中，价格通常只往两个方向走 TiaBtc1",
       "durationMin": 13,
       "completed": false,
@@ -170,13 +148,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/8华尔街八点半tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L007-华尔街八点半tiabtc",
+      "key": "dir:tia/价格行为#L007-华尔街八点半tiabtc",
+      "resourceKey": "file:价格行为/8华尔街八点半tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "华尔街八点半 TiaBtc",
       "durationMin": 4,
       "completed": false,
@@ -185,13 +161,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/9流动性之所在六种常见的假动作tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L008-流动性之所在六种常见的假动作tiabtc",
+      "key": "dir:tia/价格行为#L008-流动性之所在六种常见的假动作tiabtc",
+      "resourceKey": "file:价格行为/9流动性之所在六种常见的假动作tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "流动性之所在：六种常见的假动作 TiaBtc",
       "durationMin": 10,
       "completed": false,
@@ -200,13 +174,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/10华尔街时间的猎杀止损tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L009-华尔街时间的猎杀止损tiabtc",
+      "key": "dir:tia/价格行为#L009-华尔街时间的猎杀止损tiabtc",
+      "resourceKey": "file:价格行为/10华尔街时间的猎杀止损tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "华尔街时间的猎杀止损 TiaBtc",
       "durationMin": 4,
       "completed": false,
@@ -215,13 +187,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/11美元指數dxy宏觀分析tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L010-美元指數dxy宏觀分析tiabtc",
+      "key": "dir:tia/价格行为#L010-美元指數dxy宏觀分析tiabtc",
+      "resourceKey": "file:价格行为/11美元指數dxy宏觀分析tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "美元指數DXY宏觀分析 TiaBtc",
       "durationMin": 19,
       "completed": false,
@@ -230,13 +200,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/12市場框架轉變vs獵殺止損獲取流動性tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L011-市場框架轉變vs獵殺止損獲取流動性tiabtc",
+      "key": "dir:tia/价格行为#L011-市場框架轉變vs獵殺止損獲取流動性tiabtc",
+      "resourceKey": "file:价格行为/12市場框架轉變vs獵殺止損獲取流動性tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "市場框架轉變 VS 獵殺止損獲取流動性 TiaBtc",
       "durationMin": 12,
       "completed": false,
@@ -245,13 +213,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/13畫門行情你研究過嗎tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L012-畫門行情你研究過嗎tiabtc",
+      "key": "dir:tia/价格行为#L012-畫門行情你研究過嗎tiabtc",
+      "resourceKey": "file:价格行为/13畫門行情你研究過嗎tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "畫門行情，你研究過嗎？ TiaBtc",
       "durationMin": 15,
       "completed": false,
@@ -260,13 +226,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/14價格行為的交易邏輯tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L013-價格行為的交易邏輯tiabtc",
+      "key": "dir:tia/价格行为#L013-價格行為的交易邏輯tiabtc",
+      "resourceKey": "file:价格行为/14價格行為的交易邏輯tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "價格行為的交易邏輯 TiaBtc",
       "durationMin": 6,
       "completed": false,
@@ -275,13 +239,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/15shbmsrto最佳入場策略01tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L014-shbmsrto最佳入場策略01tiabtc",
+      "key": "dir:tia/价格行为#L014-shbmsrto最佳入場策略01tiabtc",
+      "resourceKey": "file:价格行为/15shbmsrto最佳入場策略01tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "Sh+bms+rto 最佳入場策略 01 TiaBtc",
       "durationMin": 6,
       "completed": false,
@@ -290,13 +252,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/16shbmsrto02tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L015-shbmsrto02tiabtc",
+      "key": "dir:tia/价格行为#L015-shbmsrto02tiabtc",
+      "resourceKey": "file:价格行为/16shbmsrto02tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "Sh+bms+rto 02 TiaBtc",
       "durationMin": 3,
       "completed": false,
@@ -305,13 +265,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/17價格行為學之市場框架理論略講tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L016-價格行為學之市場框架理論略講tiabtc",
+      "key": "dir:tia/价格行为#L016-價格行為學之市場框架理論略講tiabtc",
+      "resourceKey": "file:价格行为/17價格行為學之市場框架理論略講tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "價格行為學之市場框架理論略講 TiaBtc",
       "durationMin": 38,
       "completed": false,
@@ -320,13 +278,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/18cpi日華爾街八點半美股期貨es完美呈現tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L017-cpi日華爾街八點半美股期貨es完美呈現tiabtc",
+      "key": "dir:tia/价格行为#L017-cpi日華爾街八點半美股期貨es完美呈現tiabtc",
+      "resourceKey": "file:价格行为/18cpi日華爾街八點半美股期貨es完美呈現tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "CPI日，華爾街八點半，美股期貨ES，完美呈現！ TiaBtc",
       "durationMin": 8,
       "completed": false,
@@ -335,13 +291,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:价格行为/19cpi日的價格行為tiabtc",
-      "courseKeys": [
-        "course:价格行为"
-      ],
-      "courseTitles": [
-        "价格行为"
-      ],
+      "lessonKey": "dir:tia/价格行为#L018-cpi日的價格行為tiabtc",
+      "key": "dir:tia/价格行为#L018-cpi日的價格行為tiabtc",
+      "resourceKey": "file:价格行为/19cpi日的價格行為tiabtc",
+      "courseKey": "dir:tia/价格行为",
+      "courseTitle": "价格行为",
       "title": "CPI日的價格行為 TiaBtc",
       "durationMin": 43,
       "completed": false,
@@ -350,13 +304,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:波浪理论/艾略特波浪理论一导论tiabtc",
-      "courseKeys": [
-        "course:波浪理论"
-      ],
-      "courseTitles": [
-        "波浪理论"
-      ],
+      "lessonKey": "dir:tia/波浪理论#L000-艾略特波浪理论一导论tiabtc",
+      "key": "dir:tia/波浪理论#L000-艾略特波浪理论一导论tiabtc",
+      "resourceKey": "file:波浪理论/艾略特波浪理论一导论tiabtc",
+      "courseKey": "dir:tia/波浪理论",
+      "courseTitle": "波浪理论",
       "title": "艾略特波浪理论（一）：导论 TiaBtc",
       "durationMin": 27,
       "completed": false,
@@ -365,13 +317,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:波浪理论/艾略特波浪理论三次浪tiabtc",
-      "courseKeys": [
-        "course:波浪理论"
-      ],
-      "courseTitles": [
-        "波浪理论"
-      ],
+      "lessonKey": "dir:tia/波浪理论#L001-艾略特波浪理论三次浪tiabtc",
+      "key": "dir:tia/波浪理论#L001-艾略特波浪理论三次浪tiabtc",
+      "resourceKey": "file:波浪理论/艾略特波浪理论三次浪tiabtc",
+      "courseKey": "dir:tia/波浪理论",
+      "courseTitle": "波浪理论",
       "title": "艾略特波浪理论（三）：次浪 TiaBtc",
       "durationMin": 36,
       "completed": false,
@@ -380,13 +330,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:波浪理论/艾略特波浪理论二主浪tiabtc",
-      "courseKeys": [
-        "course:波浪理论"
-      ],
-      "courseTitles": [
-        "波浪理论"
-      ],
+      "lessonKey": "dir:tia/波浪理论#L002-艾略特波浪理论二主浪tiabtc",
+      "key": "dir:tia/波浪理论#L002-艾略特波浪理论二主浪tiabtc",
+      "resourceKey": "file:波浪理论/艾略特波浪理论二主浪tiabtc",
+      "courseKey": "dir:tia/波浪理论",
+      "courseTitle": "波浪理论",
       "title": "艾略特波浪理论（二）：主浪 TiaBtc",
       "durationMin": 24,
       "completed": false,
@@ -395,13 +343,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:波浪理论/艾略特波浪理论四数理规则tiabtc",
-      "courseKeys": [
-        "course:波浪理论"
-      ],
-      "courseTitles": [
-        "波浪理论"
-      ],
+      "lessonKey": "dir:tia/波浪理论#L003-艾略特波浪理论四数理规则tiabtc",
+      "key": "dir:tia/波浪理论#L003-艾略特波浪理论四数理规则tiabtc",
+      "resourceKey": "file:波浪理论/艾略特波浪理论四数理规则tiabtc",
+      "courseKey": "dir:tia/波浪理论",
+      "courseTitle": "波浪理论",
       "title": "艾略特波浪理论（四）：数理规则 TiaBtc",
       "durationMin": 25,
       "completed": false,
@@ -410,13 +356,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:盘口足迹/盘口足迹一exocharts概述tiabtc",
-      "courseKeys": [
-        "course:盘口足迹"
-      ],
-      "courseTitles": [
-        "盘口足迹"
-      ],
+      "lessonKey": "dir:tia/盘口足迹#L000-盘口足迹一exocharts概述tiabtc",
+      "key": "dir:tia/盘口足迹#L000-盘口足迹一exocharts概述tiabtc",
+      "resourceKey": "file:盘口足迹/盘口足迹一exocharts概述tiabtc",
+      "courseKey": "dir:tia/盘口足迹",
+      "courseTitle": "盘口足迹",
       "title": "盘口足迹（一）：ExoCharts 概述 TiaBtc",
       "durationMin": 44,
       "completed": false,
@@ -425,13 +369,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:盘口足迹/盘口足迹三delta持仓变量tiabtc",
-      "courseKeys": [
-        "course:盘口足迹"
-      ],
-      "courseTitles": [
-        "盘口足迹"
-      ],
+      "lessonKey": "dir:tia/盘口足迹#L001-盘口足迹三delta持仓变量tiabtc",
+      "key": "dir:tia/盘口足迹#L001-盘口足迹三delta持仓变量tiabtc",
+      "resourceKey": "file:盘口足迹/盘口足迹三delta持仓变量tiabtc",
+      "courseKey": "dir:tia/盘口足迹",
+      "courseTitle": "盘口足迹",
       "title": "盘口足迹（三）：Delta 持仓变量 TiaBtc",
       "durationMin": 45,
       "completed": false,
@@ -440,13 +382,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:盘口足迹/盘口足迹二volume成交量tiabtc",
-      "courseKeys": [
-        "course:盘口足迹"
-      ],
-      "courseTitles": [
-        "盘口足迹"
-      ],
+      "lessonKey": "dir:tia/盘口足迹#L002-盘口足迹二volume成交量tiabtc",
+      "key": "dir:tia/盘口足迹#L002-盘口足迹二volume成交量tiabtc",
+      "resourceKey": "file:盘口足迹/盘口足迹二volume成交量tiabtc",
+      "courseKey": "dir:tia/盘口足迹",
+      "courseTitle": "盘口足迹",
       "title": "盘口足迹（二）：Volume 成交量 TiaBtc",
       "durationMin": 39,
       "completed": false,
@@ -455,13 +395,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:盘口足迹/盘口足迹五imbalancerebalancetiabtc",
-      "courseKeys": [
-        "course:盘口足迹"
-      ],
-      "courseTitles": [
-        "盘口足迹"
-      ],
+      "lessonKey": "dir:tia/盘口足迹#L003-盘口足迹五imbalancerebalancetiabtc",
+      "key": "dir:tia/盘口足迹#L003-盘口足迹五imbalancerebalancetiabtc",
+      "resourceKey": "file:盘口足迹/盘口足迹五imbalancerebalancetiabtc",
+      "courseKey": "dir:tia/盘口足迹",
+      "courseTitle": "盘口足迹",
       "title": "盘口足迹（五）：Imbalance & Rebalance TiaBtc",
       "durationMin": 27,
       "completed": false,
@@ -470,13 +408,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:盘口足迹/盘口足迹五imbalancerebalancetiabtc1",
-      "courseKeys": [
-        "course:盘口足迹"
-      ],
-      "courseTitles": [
-        "盘口足迹"
-      ],
+      "lessonKey": "dir:tia/盘口足迹#L004-盘口足迹五imbalancerebalancetiabtc1",
+      "key": "dir:tia/盘口足迹#L004-盘口足迹五imbalancerebalancetiabtc1",
+      "resourceKey": "file:盘口足迹/盘口足迹五imbalancerebalancetiabtc1",
+      "courseKey": "dir:tia/盘口足迹",
+      "courseTitle": "盘口足迹",
       "title": "盘口足迹（五）：Imbalance & Rebalance TiaBtc1",
       "durationMin": 0,
       "completed": false,
@@ -485,13 +421,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:盘口足迹/盘口足迹六imbalance实例tiabtc",
-      "courseKeys": [
-        "course:盘口足迹"
-      ],
-      "courseTitles": [
-        "盘口足迹"
-      ],
+      "lessonKey": "dir:tia/盘口足迹#L005-盘口足迹六imbalance实例tiabtc",
+      "key": "dir:tia/盘口足迹#L005-盘口足迹六imbalance实例tiabtc",
+      "resourceKey": "file:盘口足迹/盘口足迹六imbalance实例tiabtc",
+      "courseKey": "dir:tia/盘口足迹",
+      "courseTitle": "盘口足迹",
       "title": "盘口足迹（六）：Imbalance 实例 TiaBtc",
       "durationMin": 12,
       "completed": false,
@@ -500,13 +434,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:盘口足迹/盘口足迹四cvd累积持仓变量tiabtc",
-      "courseKeys": [
-        "course:盘口足迹"
-      ],
-      "courseTitles": [
-        "盘口足迹"
-      ],
+      "lessonKey": "dir:tia/盘口足迹#L006-盘口足迹四cvd累积持仓变量tiabtc",
+      "key": "dir:tia/盘口足迹#L006-盘口足迹四cvd累积持仓变量tiabtc",
+      "resourceKey": "file:盘口足迹/盘口足迹四cvd累积持仓变量tiabtc",
+      "courseKey": "dir:tia/盘口足迹",
+      "courseTitle": "盘口足迹",
       "title": "盘口足迹（四）：CVD累积持仓变量 TiaBtc",
       "durationMin": 21,
       "completed": false,
@@ -515,13 +447,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:自然交易法则/1threedrivespattern三重推动浪tiabtc",
-      "courseKeys": [
-        "course:自然交易法则"
-      ],
-      "courseTitles": [
-        "自然交易法则"
-      ],
+      "lessonKey": "dir:tia/自然交易法则#L000-threedrivespattern三重推动浪tiabtc",
+      "key": "dir:tia/自然交易法则#L000-threedrivespattern三重推动浪tiabtc",
+      "resourceKey": "file:自然交易法则/1threedrivespattern三重推动浪tiabtc",
+      "courseKey": "dir:tia/自然交易法则",
+      "courseTitle": "自然交易法则",
       "title": "Three Drives Pattern 三重推动浪 TiaBtc",
       "durationMin": 14,
       "completed": false,
@@ -530,13 +460,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:自然交易法则/2wolfewaves沃尔夫浪tiabtc",
-      "courseKeys": [
-        "course:自然交易法则"
-      ],
-      "courseTitles": [
-        "自然交易法则"
-      ],
+      "lessonKey": "dir:tia/自然交易法则#L001-wolfewaves沃尔夫浪tiabtc",
+      "key": "dir:tia/自然交易法则#L001-wolfewaves沃尔夫浪tiabtc",
+      "resourceKey": "file:自然交易法则/2wolfewaves沃尔夫浪tiabtc",
+      "courseKey": "dir:tia/自然交易法则",
+      "courseTitle": "自然交易法则",
       "title": "Wolfe Waves 沃尔夫浪 TiaBtc",
       "durationMin": 23,
       "completed": false,
@@ -545,13 +473,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:自然交易法则/3最实用的时间周期告诉你何时止盈",
-      "courseKeys": [
-        "course:自然交易法则"
-      ],
-      "courseTitles": [
-        "自然交易法则"
-      ],
+      "lessonKey": "dir:tia/自然交易法则#L002-最实用的时间周期告诉你何时止盈",
+      "key": "dir:tia/自然交易法则#L002-最实用的时间周期告诉你何时止盈",
+      "resourceKey": "file:自然交易法则/3最实用的时间周期告诉你何时止盈",
+      "courseKey": "dir:tia/自然交易法则",
+      "courseTitle": "自然交易法则",
       "title": "最实用的时间周期，告诉你何时止盈！",
       "durationMin": 21,
       "completed": false,
@@ -560,13 +486,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:自然交易法则/4trendbasedfibtime基于趋势的斐波拉契时间tiabtc",
-      "courseKeys": [
-        "course:自然交易法则"
-      ],
-      "courseTitles": [
-        "自然交易法则"
-      ],
+      "lessonKey": "dir:tia/自然交易法则#L003-trendbasedfibtime基于趋势的斐波拉契时间tiabtc",
+      "key": "dir:tia/自然交易法则#L003-trendbasedfibtime基于趋势的斐波拉契时间tiabtc",
+      "resourceKey": "file:自然交易法则/4trendbasedfibtime基于趋势的斐波拉契时间tiabtc",
+      "courseKey": "dir:tia/自然交易法则",
+      "courseTitle": "自然交易法则",
       "title": "Trend Based Fib Time 基于趋势的斐波拉契时间 TiaBtc",
       "durationMin": 14,
       "completed": false,
@@ -575,13 +499,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/1和谐形态概述加特利蝙蝠蝴蝶鲨鱼tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L000-和谐形态概述加特利蝙蝠蝴蝶鲨鱼tiabtc",
+      "key": "dir:tia/谐波形态#L000-和谐形态概述加特利蝙蝠蝴蝶鲨鱼tiabtc",
+      "resourceKey": "file:谐波形态/1和谐形态概述加特利蝙蝠蝴蝶鲨鱼tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐形态概述：加特利、蝙蝠、蝴蝶、鲨鱼 TiaBtc",
       "durationMin": 31,
       "completed": false,
@@ -590,13 +512,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/2和谐形态的基础abcd两个胜率最高的比例tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L001-和谐形态的基础abcd两个胜率最高的比例tiabtc",
+      "key": "dir:tia/谐波形态#L001-和谐形态的基础abcd两个胜率最高的比例tiabtc",
+      "resourceKey": "file:谐波形态/2和谐形态的基础abcd两个胜率最高的比例tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐形态的基础，AB=CD，两个胜率最高的比例 TiaBtc",
       "durationMin": 13,
       "completed": false,
@@ -605,13 +525,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/3和谐交易法一序论tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L002-和谐交易法一序论tiabtc",
+      "key": "dir:tia/谐波形态#L002-和谐交易法一序论tiabtc",
+      "resourceKey": "file:谐波形态/3和谐交易法一序论tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐交易法（一）：序论 TiaBtc",
       "durationMin": 13,
       "completed": false,
@@ -620,13 +538,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/4和谐交易法二蝙蝠tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L003-和谐交易法二蝙蝠tiabtc",
+      "key": "dir:tia/谐波形态#L003-和谐交易法二蝙蝠tiabtc",
+      "resourceKey": "file:谐波形态/4和谐交易法二蝙蝠tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐交易法（二）：蝙蝠 TiaBtc",
       "durationMin": 25,
       "completed": false,
@@ -635,13 +551,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/5和谐交易法三加特利tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L004-和谐交易法三加特利tiabtc",
+      "key": "dir:tia/谐波形态#L004-和谐交易法三加特利tiabtc",
+      "resourceKey": "file:谐波形态/5和谐交易法三加特利tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐交易法（三）：加特利 TiaBtc",
       "durationMin": 11,
       "completed": false,
@@ -650,13 +564,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/6和谐交易法四蝴蝶tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L005-和谐交易法四蝴蝶tiabtc",
+      "key": "dir:tia/谐波形态#L005-和谐交易法四蝴蝶tiabtc",
+      "resourceKey": "file:谐波形态/6和谐交易法四蝴蝶tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐交易法（四）：蝴蝶 TiaBtc",
       "durationMin": 12,
       "completed": false,
@@ -665,13 +577,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/7和谐交易法五螃蟹tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L006-和谐交易法五螃蟹tiabtc",
+      "key": "dir:tia/谐波形态#L006-和谐交易法五螃蟹tiabtc",
+      "resourceKey": "file:谐波形态/7和谐交易法五螃蟹tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐交易法（五）：螃蟹 TiaBtc",
       "durationMin": 6,
       "completed": false,
@@ -680,13 +590,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:谐波形态/8和谐交易法六鲨鱼tiabtc",
-      "courseKeys": [
-        "course:谐波形态"
-      ],
-      "courseTitles": [
-        "谐波形态"
-      ],
+      "lessonKey": "dir:tia/谐波形态#L007-和谐交易法六鲨鱼tiabtc",
+      "key": "dir:tia/谐波形态#L007-和谐交易法六鲨鱼tiabtc",
+      "resourceKey": "file:谐波形态/8和谐交易法六鲨鱼tiabtc",
+      "courseKey": "dir:tia/谐波形态",
+      "courseTitle": "谐波形态",
       "title": "和谐交易法（六）：鲨鱼 TiaBtc",
       "durationMin": 13,
       "completed": false,
@@ -695,13 +603,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:道氏理论/道氏理论一导论tiabtc",
-      "courseKeys": [
-        "course:道氏理论"
-      ],
-      "courseTitles": [
-        "道氏理论"
-      ],
+      "lessonKey": "dir:tia/道氏理论#L000-道氏理论一导论tiabtc",
+      "key": "dir:tia/道氏理论#L000-道氏理论一导论tiabtc",
+      "resourceKey": "file:道氏理论/道氏理论一导论tiabtc",
+      "courseKey": "dir:tia/道氏理论",
+      "courseTitle": "道氏理论",
       "title": "道氏理论（一）：导论 TiaBtc",
       "durationMin": 29,
       "completed": false,
@@ -710,13 +616,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:道氏理论/道氏理论三趋势线tiabtc",
-      "courseKeys": [
-        "course:道氏理论"
-      ],
-      "courseTitles": [
-        "道氏理论"
-      ],
+      "lessonKey": "dir:tia/道氏理论#L001-道氏理论三趋势线tiabtc",
+      "key": "dir:tia/道氏理论#L001-道氏理论三趋势线tiabtc",
+      "resourceKey": "file:道氏理论/道氏理论三趋势线tiabtc",
+      "courseKey": "dir:tia/道氏理论",
+      "courseTitle": "道氏理论",
       "title": "道氏理论（三）：趋势线 TiaBtc",
       "durationMin": 33,
       "completed": false,
@@ -725,13 +629,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:道氏理论/道氏理论二支撑与阻力tiabtc",
-      "courseKeys": [
-        "course:道氏理论"
-      ],
-      "courseTitles": [
-        "道氏理论"
-      ],
+      "lessonKey": "dir:tia/道氏理论#L002-道氏理论二支撑与阻力tiabtc",
+      "key": "dir:tia/道氏理论#L002-道氏理论二支撑与阻力tiabtc",
+      "resourceKey": "file:道氏理论/道氏理论二支撑与阻力tiabtc",
+      "courseKey": "dir:tia/道氏理论",
+      "courseTitle": "道氏理论",
       "title": "道氏理论（二）：支撑与阻力 TiaBtc",
       "durationMin": 24,
       "completed": false,
@@ -740,13 +642,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:道氏理论/道氏理论五持续形态一tiabtc",
-      "courseKeys": [
-        "course:道氏理论"
-      ],
-      "courseTitles": [
-        "道氏理论"
-      ],
+      "lessonKey": "dir:tia/道氏理论#L003-道氏理论五持续形态一tiabtc",
+      "key": "dir:tia/道氏理论#L003-道氏理论五持续形态一tiabtc",
+      "resourceKey": "file:道氏理论/道氏理论五持续形态一tiabtc",
+      "courseKey": "dir:tia/道氏理论",
+      "courseTitle": "道氏理论",
       "title": "道氏理论（五）：持续形态一 TiaBtc",
       "durationMin": 31,
       "completed": false,
@@ -755,13 +655,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:道氏理论/道氏理论六持续形态二tiabtc",
-      "courseKeys": [
-        "course:道氏理论"
-      ],
-      "courseTitles": [
-        "道氏理论"
-      ],
+      "lessonKey": "dir:tia/道氏理论#L004-道氏理论六持续形态二tiabtc",
+      "key": "dir:tia/道氏理论#L004-道氏理论六持续形态二tiabtc",
+      "resourceKey": "file:道氏理论/道氏理论六持续形态二tiabtc",
+      "courseKey": "dir:tia/道氏理论",
+      "courseTitle": "道氏理论",
       "title": "道氏理论（六）：持续形态二 TiaBtc",
       "durationMin": 15,
       "completed": false,
@@ -770,13 +668,11 @@
       "lastWatched": false
     },
     {
-      "key": "file:道氏理论/道氏理论四反转形态tiabtc",
-      "courseKeys": [
-        "course:道氏理论"
-      ],
-      "courseTitles": [
-        "道氏理论"
-      ],
+      "lessonKey": "dir:tia/道氏理论#L005-道氏理论四反转形态tiabtc",
+      "key": "dir:tia/道氏理论#L005-道氏理论四反转形态tiabtc",
+      "resourceKey": "file:道氏理论/道氏理论四反转形态tiabtc",
+      "courseKey": "dir:tia/道氏理论",
+      "courseTitle": "道氏理论",
       "title": "道氏理论（四）：反转形态 TiaBtc",
       "durationMin": 28,
       "completed": false,
@@ -785,13 +681,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:pfR1t11tj2w",
-      "courseKeys": [
-        "course:es复盘补充课"
-      ],
-      "courseTitles": [
-        "ES复盘补充课"
-      ],
+      "lessonKey": "dir:方方土视频课/es复盘补充课#L000-价格行为学10月20日es复盘pfr1t11tj2w",
+      "key": "dir:方方土视频课/es复盘补充课#L000-价格行为学10月20日es复盘pfr1t11tj2w",
+      "resourceKey": "yt:pfR1t11tj2w",
+      "courseKey": "dir:方方土视频课/es复盘补充课",
+      "courseTitle": "ES复盘补充课",
       "title": "【价格行为学】10月20日ES复盘 [pfR1t11tj2w]",
       "durationMin": 47,
       "completed": false,
@@ -800,13 +694,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:qoCDHL80ogI",
-      "courseKeys": [
-        "course:es复盘补充课"
-      ],
-      "courseTitles": [
-        "ES复盘补充课"
-      ],
+      "lessonKey": "dir:方方土视频课/es复盘补充课#L001-价格行为学10月23日es复盘qocdhl80ogi",
+      "key": "dir:方方土视频课/es复盘补充课#L001-价格行为学10月23日es复盘qocdhl80ogi",
+      "resourceKey": "yt:qoCDHL80ogI",
+      "courseKey": "dir:方方土视频课/es复盘补充课",
+      "courseTitle": "ES复盘补充课",
       "title": "【价格行为学】10月23日ES复盘 [qoCDHL80ogI]",
       "durationMin": 54,
       "completed": false,
@@ -815,13 +707,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:NDbIHZBzp6o",
-      "courseKeys": [
-        "course:es复盘补充课"
-      ],
-      "courseTitles": [
-        "ES复盘补充课"
-      ],
+      "lessonKey": "dir:方方土视频课/es复盘补充课#L002-价格行为学10月24日es复盘ndbihzbzp6o",
+      "key": "dir:方方土视频课/es复盘补充课#L002-价格行为学10月24日es复盘ndbihzbzp6o",
+      "resourceKey": "yt:NDbIHZBzp6o",
+      "courseKey": "dir:方方土视频课/es复盘补充课",
+      "courseTitle": "ES复盘补充课",
       "title": "【价格行为学】10月24日ES复盘 [NDbIHZBzp6o]",
       "durationMin": 63,
       "completed": false,
@@ -830,13 +720,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:K2dLXP5nYao",
-      "courseKeys": [
-        "course:es复盘补充课"
-      ],
-      "courseTitles": [
-        "ES复盘补充课"
-      ],
+      "lessonKey": "dir:方方土视频课/es复盘补充课#L003-价格行为学10月25日es复盘k2dlxp5nyao",
+      "key": "dir:方方土视频课/es复盘补充课#L003-价格行为学10月25日es复盘k2dlxp5nyao",
+      "resourceKey": "yt:K2dLXP5nYao",
+      "courseKey": "dir:方方土视频课/es复盘补充课",
+      "courseTitle": "ES复盘补充课",
       "title": "【价格行为学】10月25日ES复盘 [K2dLXP5nYao]",
       "durationMin": 46,
       "completed": false,
@@ -845,13 +733,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:jLpmSOigar8",
-      "courseKeys": [
-        "course:es复盘补充课"
-      ],
-      "courseTitles": [
-        "ES复盘补充课"
-      ],
+      "lessonKey": "dir:方方土视频课/es复盘补充课#L004-价格行为学关于品种和时间周期10月26日es复盘jlpmsoigar8",
+      "key": "dir:方方土视频课/es复盘补充课#L004-价格行为学关于品种和时间周期10月26日es复盘jlpmsoigar8",
+      "resourceKey": "yt:jLpmSOigar8",
+      "courseKey": "dir:方方土视频课/es复盘补充课",
+      "courseTitle": "ES复盘补充课",
       "title": "【价格行为学】关于品种和时间周期&10月26日ES复盘 [jLpmSOigar8]",
       "durationMin": 57,
       "completed": false,
@@ -860,13 +746,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:yZAk2_LzU_0",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L000-价格行为学10月27日30日es复盘yzak2lzu0",
+      "key": "dir:方方土视频课/es每日复盘#L000-价格行为学10月27日30日es复盘yzak2lzu0",
+      "resourceKey": "yt:yZAk2_LzU_0",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】10月27日&30日ES复盘 [yZAk2 LzU 0]",
       "durationMin": 34,
       "completed": false,
@@ -875,13 +759,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:SGigbLRdGyU",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L001-价格行为学11月2号es复盘实盘分析sgigblrdgyu",
+      "key": "dir:方方土视频课/es每日复盘#L001-价格行为学11月2号es复盘实盘分析sgigblrdgyu",
+      "resourceKey": "yt:SGigbLRdGyU",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月2号ES复盘&实盘分析 [SGigbLRdGyU]",
       "durationMin": 21,
       "completed": false,
@@ -890,13 +772,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:_6e520WhyA8",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L002-价格行为学11月3号6号es复盘6e520whya8",
+      "key": "dir:方方土视频课/es每日复盘#L002-价格行为学11月3号6号es复盘6e520whya8",
+      "resourceKey": "yt:_6e520WhyA8",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月3号&6号ES复盘 [ 6e520WhyA8]",
       "durationMin": 38,
       "completed": false,
@@ -905,13 +785,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:AgoFtveMXaQ",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L003-价格行为学11月7号es复盘agoftvemxaq",
+      "key": "dir:方方土视频课/es每日复盘#L003-价格行为学11月7号es复盘agoftvemxaq",
+      "resourceKey": "yt:AgoFtveMXaQ",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月7号ES复盘 [AgoFtveMXaQ]",
       "durationMin": 34,
       "completed": false,
@@ -920,13 +798,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:GrE7kaVB244",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L004-价格行为学11月8号es实盘复盘分析gre7kavb244",
+      "key": "dir:方方土视频课/es每日复盘#L004-价格行为学11月8号es实盘复盘分析gre7kavb244",
+      "resourceKey": "yt:GrE7kaVB244",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月8号ES实盘&复盘分析 [GrE7kaVB244]",
       "durationMin": 32,
       "completed": false,
@@ -935,13 +811,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:JmTNsch0kIM",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L005-价格行为学11月9号es实盘复盘分析jmtnsch0kim",
+      "key": "dir:方方土视频课/es每日复盘#L005-价格行为学11月9号es实盘复盘分析jmtnsch0kim",
+      "resourceKey": "yt:JmTNsch0kIM",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月9号ES实盘&复盘分析 [JmTNsch0kIM]",
       "durationMin": 37,
       "completed": false,
@@ -950,13 +824,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:iac7Y3jxhSc",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L006-价格行为学11月13号es实盘复盘分析iac7y3jxhsc",
+      "key": "dir:方方土视频课/es每日复盘#L006-价格行为学11月13号es实盘复盘分析iac7y3jxhsc",
+      "resourceKey": "yt:iac7Y3jxhSc",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月13号ES实盘&复盘分析 [iac7Y3jxhSc]",
       "durationMin": 30,
       "completed": false,
@@ -965,13 +837,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:i0u_I3VQKKc",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L007-价格行为学11月15号es实盘复盘分析i0ui3vqkkc",
+      "key": "dir:方方土视频课/es每日复盘#L007-价格行为学11月15号es实盘复盘分析i0ui3vqkkc",
+      "resourceKey": "yt:i0u_I3VQKKc",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月15号ES实盘&复盘分析 [i0u I3VQKKc]",
       "durationMin": 38,
       "completed": false,
@@ -980,13 +850,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:I5idDKCbr7M",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L008-价格行为学11月16号标普实盘复盘分析i5iddkcbr7m",
+      "key": "dir:方方土视频课/es每日复盘#L008-价格行为学11月16号标普实盘复盘分析i5iddkcbr7m",
+      "resourceKey": "yt:I5idDKCbr7M",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月16号标普实盘&复盘分析 [I5idDKCbr7M]",
       "durationMin": 39,
       "completed": false,
@@ -995,13 +863,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:JGzuN1_KM78",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L009-价格行为学11月20号标普实盘复盘分析jgzun1km78",
+      "key": "dir:方方土视频课/es每日复盘#L009-价格行为学11月20号标普实盘复盘分析jgzun1km78",
+      "resourceKey": "yt:JGzuN1_KM78",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月20号标普实盘&复盘分析 [JGzuN1 Km78]",
       "durationMin": 25,
       "completed": false,
@@ -1010,13 +876,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:9r7Ctw-8k6M",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L010-价格行为学11月21号标普实盘复盘分析9r7ctw8k6m",
+      "key": "dir:方方土视频课/es每日复盘#L010-价格行为学11月21号标普实盘复盘分析9r7ctw8k6m",
+      "resourceKey": "yt:9r7Ctw-8k6M",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月21号标普实盘&复盘分析 [9r7Ctw 8k6M]",
       "durationMin": 31,
       "completed": false,
@@ -1025,13 +889,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:y9D9bVJE0iQ",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L011-价格行为学11月22号实盘复盘分析闲聊y9d9bvje0iq",
+      "key": "dir:方方土视频课/es每日复盘#L011-价格行为学11月22号实盘复盘分析闲聊y9d9bvje0iq",
+      "resourceKey": "yt:y9D9bVJE0iQ",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月22号实盘复盘分析&闲聊 [y9D9bVJE0iQ]",
       "durationMin": 18,
       "completed": false,
@@ -1040,13 +902,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:2NqjzoHNTks",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L012-价格行为学11月27日标普实盘复盘2nqjzohntks",
+      "key": "dir:方方土视频课/es每日复盘#L012-价格行为学11月27日标普实盘复盘2nqjzohntks",
+      "resourceKey": "yt:2NqjzoHNTks",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月27日标普实盘&复盘 [2NqjzoHNTks]",
       "durationMin": 36,
       "completed": false,
@@ -1055,13 +915,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:WUQhJ4dzhRM",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L013-价格行为学11月28号标普实盘复盘分析wuqhj4dzhrm",
+      "key": "dir:方方土视频课/es每日复盘#L013-价格行为学11月28号标普实盘复盘分析wuqhj4dzhrm",
+      "resourceKey": "yt:WUQhJ4dzhRM",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月28号标普实盘&复盘分析 [WUQhJ4dzhRM]",
       "durationMin": 30,
       "completed": false,
@@ -1070,13 +928,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:GM7vJZPBnmY",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L014-价格行为学11月29号标普实盘复盘分析gm7vjzpbnmy",
+      "key": "dir:方方土视频课/es每日复盘#L014-价格行为学11月29号标普实盘复盘分析gm7vjzpbnmy",
+      "resourceKey": "yt:GM7vJZPBnmY",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月29号标普实盘&复盘分析 [GM7vJZPBnmY]",
       "durationMin": 24,
       "completed": false,
@@ -1085,13 +941,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:elKu7albHuc",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L015-价格行为学11月30号标普实盘复盘elku7albhuc",
+      "key": "dir:方方土视频课/es每日复盘#L015-价格行为学11月30号标普实盘复盘elku7albhuc",
+      "resourceKey": "yt:elKu7albHuc",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】11月30号标普实盘&复盘 [elKu7albHuc]",
       "durationMin": 17,
       "completed": false,
@@ -1100,13 +954,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:UZRqGnq48o8",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L016-价格行为学12月4号标普实盘复盘分析uzrqgnq48o8",
+      "key": "dir:方方土视频课/es每日复盘#L016-价格行为学12月4号标普实盘复盘分析uzrqgnq48o8",
+      "resourceKey": "yt:UZRqGnq48o8",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】12月4号标普实盘&复盘分析 [UZRqGnq48o8]",
       "durationMin": 26,
       "completed": false,
@@ -1115,13 +967,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Vgy5ZLufvZg",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L017-价格行为学12月5号标普实盘复盘分析vgy5zlufvzg",
+      "key": "dir:方方土视频课/es每日复盘#L017-价格行为学12月5号标普实盘复盘分析vgy5zlufvzg",
+      "resourceKey": "yt:Vgy5ZLufvZg",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】12月5号标普实盘&复盘分析 [Vgy5ZLufvZg]",
       "durationMin": 21,
       "completed": false,
@@ -1130,13 +980,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:XqiGALT3epw",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L018-价格行为学12月6号标普实盘复盘xqigalt3epw",
+      "key": "dir:方方土视频课/es每日复盘#L018-价格行为学12月6号标普实盘复盘xqigalt3epw",
+      "resourceKey": "yt:XqiGALT3epw",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】12月6号标普实盘&复盘 [XqiGALT3epw]",
       "durationMin": 30,
       "completed": false,
@@ -1145,13 +993,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:X-IU7pOCgD4",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L019-价格行为学突破12月8号标普实盘复盘分析xiu7pocgd4",
+      "key": "dir:方方土视频课/es每日复盘#L019-价格行为学突破12月8号标普实盘复盘分析xiu7pocgd4",
+      "resourceKey": "yt:X-IU7pOCgD4",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】突破？！12月8号标普实盘&复盘分析 [x IU7pOCgD4]",
       "durationMin": 47,
       "completed": false,
@@ -1160,13 +1006,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:zmtplHw8whs",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L020-价格行为学机构押注cpi12月11号标普实盘复盘分析zmtplhw8whs",
+      "key": "dir:方方土视频课/es每日复盘#L020-价格行为学机构押注cpi12月11号标普实盘复盘分析zmtplhw8whs",
+      "resourceKey": "yt:zmtplHw8whs",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】机构押注CPI！12月11号标普实盘&复盘分析 [zmtplHw8whs]",
       "durationMin": 25,
       "completed": false,
@@ -1175,13 +1019,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:uYm7_1DILdY",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L021-价格行为学机构继续押注12月12号标普实盘复盘分析uym71dildy",
+      "key": "dir:方方土视频课/es每日复盘#L021-价格行为学机构继续押注12月12号标普实盘复盘分析uym71dildy",
+      "resourceKey": "yt:uYm7_1DILdY",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】机构继续押注！12月12号标普实盘&复盘分析 [uYm7 1DILdY]",
       "durationMin": 23,
       "completed": false,
@@ -1190,13 +1032,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:-dH_gEw6Q4Q",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L022-价格行为学太疯狂啦12月13号标普分析dhgew6q4q",
+      "key": "dir:方方土视频课/es每日复盘#L022-价格行为学太疯狂啦12月13号标普分析dhgew6q4q",
+      "resourceKey": "yt:-dH_gEw6Q4Q",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】太疯狂啦！12月13号标普分析 [ dH gEw6Q4Q]",
       "durationMin": 11,
       "completed": false,
@@ -1205,13 +1045,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:CsJUqQYzPEU",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L023-价格行为学如何盈利加仓12月14号标普实盘复盘分析csjuqqyzpeu",
+      "key": "dir:方方土视频课/es每日复盘#L023-价格行为学如何盈利加仓12月14号标普实盘复盘分析csjuqqyzpeu",
+      "resourceKey": "yt:CsJUqQYzPEU",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】如何盈利加仓？12月14号标普实盘&复盘分析 [CsJUqQYzPEU]",
       "durationMin": 36,
       "completed": false,
@@ -1220,13 +1058,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:_yMNCwUQCPI",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L024-价格行为学帮观众分析成交记录12月15号标普纳指ymncwuqcpi",
+      "key": "dir:方方土视频课/es每日复盘#L024-价格行为学帮观众分析成交记录12月15号标普纳指ymncwuqcpi",
+      "resourceKey": "yt:_yMNCwUQCPI",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】帮观众分析成交记录，12月15号标普&纳指 [ yMNCwUQCPI]",
       "durationMin": 22,
       "completed": false,
@@ -1235,13 +1071,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:ANt0qe9ZDb4",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L025-价格行为学波段交易盈利加仓12月19号标普实盘复盘分析ant0qe9zdb4",
+      "key": "dir:方方土视频课/es每日复盘#L025-价格行为学波段交易盈利加仓12月19号标普实盘复盘分析ant0qe9zdb4",
+      "resourceKey": "yt:ANt0qe9ZDb4",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】波段交易，盈利加仓。12月19号标普实盘&复盘分析 [ANt0qe9ZDb4]",
       "durationMin": 30,
       "completed": false,
@@ -1250,13 +1084,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:7ZGpUTlbagU",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L026-价格行为学不希望观众亏钱12月20号标普复盘7zgputlbagu",
+      "key": "dir:方方土视频课/es每日复盘#L026-价格行为学不希望观众亏钱12月20号标普复盘7zgputlbagu",
+      "resourceKey": "yt:7ZGpUTlbagU",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】不希望观众亏钱。12月20号标普复盘 [7ZGpUTlbagU]",
       "durationMin": 29,
       "completed": false,
@@ -1265,13 +1097,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Oz-sO6Zqp3I",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L027-价格行为学分析观众的成交记录台股标普12月21号ozso6zqp3i",
+      "key": "dir:方方土视频课/es每日复盘#L027-价格行为学分析观众的成交记录台股标普12月21号ozso6zqp3i",
+      "resourceKey": "yt:Oz-sO6Zqp3I",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】分析观众的成交记录，台股&标普（12月21号） [Oz sO6Zqp3I]",
       "durationMin": 38,
       "completed": false,
@@ -1280,15 +1110,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:gUZurpF77dA",
-      "courseKeys": [
-        "course:es每日复盘",
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "ES每日复盘",
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L028-价格行为学进阶训练tradingview回放功能12月28号es复盘guzurpf77da",
+      "key": "dir:方方土视频课/es每日复盘#L028-价格行为学进阶训练tradingview回放功能12月28号es复盘guzurpf77da",
+      "resourceKey": "yt:gUZurpF77dA",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】进阶训练： Trading View回放功能12月28号ES复盘 [gUZurpF77dA]",
       "durationMin": 53,
       "completed": false,
@@ -1297,13 +1123,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:7waNRwzOoN4",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L029-价格行为学新年开门红1月2号标普实盘复盘7wanrwzoon4",
+      "key": "dir:方方土视频课/es每日复盘#L029-价格行为学新年开门红1月2号标普实盘复盘7wanrwzoon4",
+      "resourceKey": "yt:7waNRwzOoN4",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】新年开门红。1月2号标普实盘&复盘 [7waNRwzOoN4]",
       "durationMin": 23,
       "completed": false,
@@ -1312,13 +1136,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:e7OI6QBguic",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L030-价格行为学突破需要跟随1月3号标普实盘复盘分析e7oi6qbguic",
+      "key": "dir:方方土视频课/es每日复盘#L030-价格行为学突破需要跟随1月3号标普实盘复盘分析e7oi6qbguic",
+      "resourceKey": "yt:e7OI6QBguic",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】突破需要跟随。1月3号标普实盘&复盘分析 [e7OI6QBguic]",
       "durationMin": 32,
       "completed": false,
@@ -1327,13 +1149,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:t11TuHjeUgg",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L031-价格行为学什么时候需要提前离场1月5号标普实盘复盘分析t11tuhjeugg",
+      "key": "dir:方方土视频课/es每日复盘#L031-价格行为学什么时候需要提前离场1月5号标普实盘复盘分析t11tuhjeugg",
+      "resourceKey": "yt:t11TuHjeUgg",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】什么时候需要提前离场。1月5号标普实盘&复盘分析 [t11TuHjeUgg]",
       "durationMin": 33,
       "completed": false,
@@ -1342,13 +1162,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:0VRzQu7arJ0",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L032-价格行为学大涨1月8号标普实盘复盘0vrzqu7arj0",
+      "key": "dir:方方土视频课/es每日复盘#L032-价格行为学大涨1月8号标普实盘复盘0vrzqu7arj0",
+      "resourceKey": "yt:0VRzQu7arJ0",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】大涨。1月8号标普实盘&复盘 [0VRzQu7arJ0]",
       "durationMin": 16,
       "completed": false,
@@ -1357,15 +1175,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:dBjexqSPPbg",
-      "courseKeys": [
-        "course:es每日复盘",
-        "course:早盘交易策略"
-      ],
-      "courseTitles": [
-        "ES每日复盘",
-        "早盘交易策略"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L033-价格行为学关于早盘追涨1月9号10号标普实盘分析dbjexqsppbg",
+      "key": "dir:方方土视频课/es每日复盘#L033-价格行为学关于早盘追涨1月9号10号标普实盘分析dbjexqsppbg",
+      "resourceKey": "yt:dBjexqSPPbg",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】关于早盘追涨。1月9号&10号标普实盘分析 [dBjexqSPPbg]",
       "durationMin": 27,
       "completed": false,
@@ -1374,13 +1188,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:lHiURUj6cR4",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L034-价格行为学1月16日标普实盘复盘lhiuruj6cr4",
+      "key": "dir:方方土视频课/es每日复盘#L034-价格行为学1月16日标普实盘复盘lhiuruj6cr4",
+      "resourceKey": "yt:lHiURUj6cR4",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】1月16日标普实盘&复盘 [lHiURUj6cR4]",
       "durationMin": 32,
       "completed": false,
@@ -1389,13 +1201,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:YFAEAw7hmWw",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L035-价格行为学1月17号标普实盘复盘yfaeaw7hmww",
+      "key": "dir:方方土视频课/es每日复盘#L035-价格行为学1月17号标普实盘复盘yfaeaw7hmww",
+      "resourceKey": "yt:YFAEAw7hmWw",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】1月17号标普实盘&复盘 [YFAEAw7hmWw]",
       "durationMin": 32,
       "completed": false,
@@ -1404,13 +1214,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:P0zeAjl0oL4",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L036-价格行为学1月18号标普实盘复盘p0zeajl0ol4",
+      "key": "dir:方方土视频课/es每日复盘#L036-价格行为学1月18号标普实盘复盘p0zeajl0ol4",
+      "resourceKey": "yt:P0zeAjl0oL4",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】1月18号标普实盘&复盘 [P0zeAjl0oL4]",
       "durationMin": 22,
       "completed": false,
@@ -1419,13 +1227,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:ZXl6WkkX2mg",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L037-价格行为学关于追涨追在最高点1月22号标普实盘复盘zxl6wkkx2mg",
+      "key": "dir:方方土视频课/es每日复盘#L037-价格行为学关于追涨追在最高点1月22号标普实盘复盘zxl6wkkx2mg",
+      "resourceKey": "yt:ZXl6WkkX2mg",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】关于追涨追在最高点。1月22号标普实盘&复盘 [ZXl6WkkX2mg]",
       "durationMin": 29,
       "completed": false,
@@ -1434,15 +1240,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:QiF-MDbtBVo",
-      "courseKeys": [
-        "course:es每日复盘",
-        "course:缺口专题"
-      ],
-      "courseTitles": [
-        "ES每日复盘",
-        "缺口专题"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L038-价格行为学缺口跳空实体判断趋势强弱1月24号标普实盘复盘qifmdbtbvo",
+      "key": "dir:方方土视频课/es每日复盘#L038-价格行为学缺口跳空实体判断趋势强弱1月24号标普实盘复盘qifmdbtbvo",
+      "resourceKey": "yt:QiF-MDbtBVo",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】缺口(跳空、实体)，判断趋势强弱。1月24号标普实盘&复盘 [QiF MDbtBVo]",
       "durationMin": 23,
       "completed": false,
@@ -1451,15 +1253,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:R_lPEMBoTEU",
-      "courseKeys": [
-        "course:es每日复盘",
-        "course:缺口专题"
-      ],
-      "courseTitles": [
-        "ES每日复盘",
-        "缺口专题"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L039-价格行为学缺口的应用2月5号标普实盘复盘rlpemboteu",
+      "key": "dir:方方土视频课/es每日复盘#L039-价格行为学缺口的应用2月5号标普实盘复盘rlpemboteu",
+      "resourceKey": "yt:R_lPEMBoTEU",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】缺口的应用。2月5号标普实盘&复盘 [r lPEMBoTEU]",
       "durationMin": 34,
       "completed": false,
@@ -1468,13 +1266,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:D_3yBKCrxP8",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L040-价格行为学价格行为到底是什么2月7号标普实盘复盘d3ybkcrxp8",
+      "key": "dir:方方土视频课/es每日复盘#L040-价格行为学价格行为到底是什么2月7号标普实盘复盘d3ybkcrxp8",
+      "resourceKey": "yt:D_3yBKCrxP8",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】价格行为到底是什么？2月7号标普实盘&复盘 [d 3yBKCrxP8]",
       "durationMin": 43,
       "completed": false,
@@ -1483,13 +1279,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:KvdhwmnQ0y8",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L041-价格行为学如何保持交易的一致性2月13号标普实盘复盘kvdhwmnq0y8",
+      "key": "dir:方方土视频课/es每日复盘#L041-价格行为学如何保持交易的一致性2月13号标普实盘复盘kvdhwmnq0y8",
+      "resourceKey": "yt:KvdhwmnQ0y8",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】如何保持交易的一致性。2月13号标普实盘&复盘 [KvdhwmnQ0y8]",
       "durationMin": 44,
       "completed": false,
@@ -1498,13 +1292,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:ZrZCwcblqQ8",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L042-价格行为学仓位管理三推楔形反转feb1416标普复盘zrzcwcblqq8",
+      "key": "dir:方方土视频课/es每日复盘#L042-价格行为学仓位管理三推楔形反转feb1416标普复盘zrzcwcblqq8",
+      "resourceKey": "yt:ZrZCwcblqQ8",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】仓位管理，三推楔形反转。Feb14~16标普复盘 [ZrZCwcblqQ8]",
       "durationMin": 48,
       "completed": false,
@@ -1513,13 +1305,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:cbN_OFrgRGw",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L043-价格行为学简单的行情2月20号标普实盘复盘cbnofrgrgw",
+      "key": "dir:方方土视频课/es每日复盘#L043-价格行为学简单的行情2月20号标普实盘复盘cbnofrgrgw",
+      "resourceKey": "yt:cbN_OFrgRGw",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】简单的行情。2月20号标普实盘&复盘 [cbN OFrgRGw]",
       "durationMin": 34,
       "completed": false,
@@ -1528,13 +1318,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:3FJBJtVrRmg",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L044-价格行为学突破后的跟随feb2123标普实盘复盘3fjbjtvrrmg",
+      "key": "dir:方方土视频课/es每日复盘#L044-价格行为学突破后的跟随feb2123标普实盘复盘3fjbjtvrrmg",
+      "resourceKey": "yt:3FJBJtVrRmg",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】突破后的跟随。Feb21~23标普实盘&复盘 [3FJBJtVrRmg]",
       "durationMin": 49,
       "completed": false,
@@ -1543,13 +1331,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:TiMLdsSd3yo",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L045-价格行为学关于追涨alwaysinlongnvdaspyaapltimldssd3yo",
+      "key": "dir:方方土视频课/es每日复盘#L045-价格行为学关于追涨alwaysinlongnvdaspyaapltimldssd3yo",
+      "resourceKey": "yt:TiMLdsSd3yo",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】关于追涨Always In Long #nvda #spy #aapl [TiMLdsSd3yo]",
       "durationMin": 26,
       "completed": false,
@@ -1558,13 +1344,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:GXkUrRGjhkk",
-      "courseKeys": [
-        "course:es每日复盘"
-      ],
-      "courseTitles": [
-        "ES每日复盘"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L046-价格行为学3月14号es股指期货详细复盘gxkurrgjhkk",
+      "key": "dir:方方土视频课/es每日复盘#L046-价格行为学3月14号es股指期货详细复盘gxkurrgjhkk",
+      "resourceKey": "yt:GXkUrRGjhkk",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】3月14号ES股指期货详细复盘 [GXkUrRGjhkk]",
       "durationMin": 35,
       "completed": false,
@@ -1573,17 +1357,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:XWXxUMICP1s",
-      "courseKeys": [
-        "course:es每日复盘",
-        "course:专题课",
-        "course:缺口专题"
-      ],
-      "courseTitles": [
-        "ES每日复盘",
-        "专题课",
-        "缺口专题"
-      ],
+      "lessonKey": "dir:方方土视频课/es每日复盘#L047-价格行为学两倍盈亏比九倍3月19号es股指期货详细复盘xwxxumicp1s",
+      "key": "dir:方方土视频课/es每日复盘#L047-价格行为学两倍盈亏比九倍3月19号es股指期货详细复盘xwxxumicp1s",
+      "resourceKey": "yt:XWXxUMICP1s",
+      "courseKey": "dir:方方土视频课/es每日复盘",
+      "courseTitle": "ES每日复盘",
       "title": "【价格行为学】两倍盈亏比？九倍！3月19号ES股指期货详细复盘 [XWXxUMICP1s]",
       "durationMin": 35,
       "completed": false,
@@ -1592,15 +1370,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:152osf_ULas",
-      "courseKeys": [
-        "course:专题课",
-        "course:突破专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "突破专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L000-价格行为学突破专题1假突破152osfulas",
+      "key": "dir:方方土视频课/专题课#L000-价格行为学突破专题1假突破152osfulas",
+      "resourceKey": "yt:152osf_ULas",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】突破专题(1)： 假突破 [152osf ULas]",
       "durationMin": 26,
       "completed": false,
@@ -1609,15 +1383,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:4I8bMW1Yrbk",
-      "courseKeys": [
-        "course:专题课",
-        "course:突破专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "突破专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L001-价格行为学突破专题2真突破4i8bmw1yrbk",
+      "key": "dir:方方土视频课/专题课#L001-价格行为学突破专题2真突破4i8bmw1yrbk",
+      "resourceKey": "yt:4I8bMW1Yrbk",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】突破专题(2)： 真突破 [4I8bMW1Yrbk]",
       "durationMin": 15,
       "completed": false,
@@ -1626,15 +1396,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:h-QdRPsIL-s",
-      "courseKeys": [
-        "course:专题课",
-        "course:突破专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "突破专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L002-价格行为学突破专题3第二段陷阱2ndlegtraphqdrpsils",
+      "key": "dir:方方土视频课/专题课#L002-价格行为学突破专题3第二段陷阱2ndlegtraphqdrpsils",
+      "resourceKey": "yt:h-QdRPsIL-s",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】突破专题(3)： 第二段陷阱 2nd Leg Trap [h QdRPsIL s]",
       "durationMin": 21,
       "completed": false,
@@ -1643,15 +1409,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:hkTe6ODgoBc",
-      "courseKeys": [
-        "course:专题课",
-        "course:突破专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "突破专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L003-价格行为学突破专题4突破回测breakouttesthkte6odgobc",
+      "key": "dir:方方土视频课/专题课#L003-价格行为学突破专题4突破回测breakouttesthkte6odgobc",
+      "resourceKey": "yt:hkTe6ODgoBc",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】突破专题(4)： 突破回测 Breakout Test [hkTe6ODgoBc]",
       "durationMin": 14,
       "completed": false,
@@ -1660,15 +1422,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:DERyktKgh_w",
-      "courseKeys": [
-        "course:专题课",
-        "course:突破专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "突破专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L004-价格行为学突破专题5surprisebars惊喜k线新手常见错误deryktkghw",
+      "key": "dir:方方土视频课/专题课#L004-价格行为学突破专题5surprisebars惊喜k线新手常见错误deryktkghw",
+      "resourceKey": "yt:DERyktKgh_w",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】突破专题(5)： Surprise Bars 惊喜K线 & 新手常见错误 [DERyktKgh w]",
       "durationMin": 13,
       "completed": false,
@@ -1677,15 +1435,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:AQEDtTqDvCg",
-      "courseKeys": [
-        "course:专题课",
-        "course:信号k线专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "信号K线专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L005-价格行为学订单类型和应用1最重要的stoporderaqedttqdvcg",
+      "key": "dir:方方土视频课/专题课#L005-价格行为学订单类型和应用1最重要的stoporderaqedttqdvcg",
+      "resourceKey": "yt:AQEDtTqDvCg",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】订单类型和应用(1)： 最重要的Stop Order [AQEDtTqDvCg]",
       "durationMin": 22,
       "completed": false,
@@ -1694,13 +1448,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:qlaP5x6J9no",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L006-价格行为学订单类型和应用2限价单和沃尔玛交易法qlap5x6j9no",
+      "key": "dir:方方土视频课/专题课#L006-价格行为学订单类型和应用2限价单和沃尔玛交易法qlap5x6j9no",
+      "resourceKey": "yt:qlaP5x6J9no",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】订单类型和应用(2)： 限价单和沃尔玛交易法 [qlaP5x6J9no]",
       "durationMin": 15,
       "completed": false,
@@ -1709,32 +1461,37 @@
       "lastWatched": false
     },
     {
-      "key": "yt:xYwLrNTqCUU",
-      "courseKeys": [
-        "course:专题课",
-        "course:止盈目标位"
-      ],
-      "courseTitles": [
-        "专题课",
-        "止盈目标位"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L007-价格行为学止盈目标位1measuredmovexywlrntqcuu",
+      "key": "dir:方方土视频课/专题课#L007-价格行为学止盈目标位1measuredmovexywlrntqcuu",
+      "resourceKey": "yt:xYwLrNTqCUU",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】止盈目标位(1)： Measured Move [xYwLrNTqCUU]",
-      "durationMin": 18,
+      "durationMin": 17,
       "completed": false,
       "positionSec": 0.0,
       "favorite": false,
       "lastWatched": false
     },
     {
-      "key": "file:信号k线专题/01信号k线与入场",
-      "courseKeys": [
-        "course:专题课",
-        "course:信号k线专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "信号K线专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L008-价格行为学两倍盈亏比九倍3月19号es股指期货详细复盘xwxxumicp1s",
+      "key": "dir:方方土视频课/专题课#L008-价格行为学两倍盈亏比九倍3月19号es股指期货详细复盘xwxxumicp1s",
+      "resourceKey": "yt:XWXxUMICP1s",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
+      "title": "【价格行为学】两倍盈亏比？九倍！3月19号ES股指期货详细复盘 [XWXxUMICP1s]",
+      "durationMin": 35,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/专题课#L009-信号k线与入场",
+      "key": "dir:方方土视频课/专题课#L009-信号k线与入场",
+      "resourceKey": "file:信号k线专题/01信号k线与入场",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "信号K线与入场",
       "durationMin": 23,
       "completed": false,
@@ -1743,15 +1500,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:ZzgpK1cTYI4",
-      "courseKeys": [
-        "course:专题课",
-        "course:信号k线专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "信号K线专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L010-价格行为学信号k线入场2zzgpk1ctyi4",
+      "key": "dir:方方土视频课/专题课#L010-价格行为学信号k线入场2zzgpk1ctyi4",
+      "resourceKey": "yt:ZzgpK1cTYI4",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】信号K线 & 入场(2) [ZzgpK1cTYI4]",
       "durationMin": 23,
       "completed": false,
@@ -1760,15 +1513,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:C-THGQg5BME",
-      "courseKeys": [
-        "course:专题课",
-        "course:信号k线专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "信号K线专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L011-价格行为学信号专题3系统交易vs主观交易cthgqg5bme",
+      "key": "dir:方方土视频课/专题课#L011-价格行为学信号专题3系统交易vs主观交易cthgqg5bme",
+      "resourceKey": "yt:C-THGQg5BME",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】信号专题(3)： 系统交易v.s.主观交易 [c THGQg5BME]",
       "durationMin": 26,
       "completed": false,
@@ -1777,15 +1526,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:B9RCf6aAO-4",
-      "courseKeys": [
-        "course:专题课",
-        "course:缺口专题"
-      ],
-      "courseTitles": [
-        "专题课",
-        "缺口专题"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L012-价格行为学中高级课程缺口1b9rcf6aao4",
+      "key": "dir:方方土视频课/专题课#L012-价格行为学中高级课程缺口1b9rcf6aao4",
+      "resourceKey": "yt:B9RCf6aAO-4",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】中高级课程： 缺口(1) [B9RCf6aAO 4]",
       "durationMin": 32,
       "completed": false,
@@ -1794,13 +1539,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:t-70bbfg8cM",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L013-价格行为学介绍阿尔布鲁克斯和他的视频课t70bbfg8cm",
+      "key": "dir:方方土视频课/专题课#L013-价格行为学介绍阿尔布鲁克斯和他的视频课t70bbfg8cm",
+      "resourceKey": "yt:t-70bbfg8cM",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】介绍阿尔布鲁克斯和他的视频课 [t 70bbfg8cM]",
       "durationMin": 28,
       "completed": false,
@@ -1809,13 +1552,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:rnDptlPEPzY",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L014-价格行为学你们感兴趣的scalp剥头皮交易rndptlpepzy",
+      "key": "dir:方方土视频课/专题课#L014-价格行为学你们感兴趣的scalp剥头皮交易rndptlpepzy",
+      "resourceKey": "yt:rnDptlPEPzY",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】你们感兴趣的scalp(剥头皮)交易 [rnDptlPEPzY]",
       "durationMin": 19,
       "completed": false,
@@ -1824,13 +1565,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:QuLPncRIo9w",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L015-如何通过复盘训练提高自己的实盘能力价格行为学qulpncrio9w",
+      "key": "dir:方方土视频课/专题课#L015-如何通过复盘训练提高自己的实盘能力价格行为学qulpncrio9w",
+      "resourceKey": "yt:QuLPncRIo9w",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "如何通过复盘训练提高自己的实盘能力【价格行为学】 [QuLPncRIo9w]",
       "durationMin": 26,
       "completed": false,
@@ -1839,13 +1578,24 @@
       "lastWatched": false
     },
     {
-      "key": "yt:OBcf89c67GM",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L016-价格行为学进阶训练tradingview回放功能12月28号es复盘guzurpf77da",
+      "key": "dir:方方土视频课/专题课#L016-价格行为学进阶训练tradingview回放功能12月28号es复盘guzurpf77da",
+      "resourceKey": "yt:gUZurpF77dA",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
+      "title": "【价格行为学】进阶训练： Trading View回放功能12月28号ES复盘 [gUZurpF77dA]",
+      "durationMin": 53,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/专题课#L017-价格行为学顺势交易回调数k线obcf89c67gm",
+      "key": "dir:方方土视频课/专题课#L017-价格行为学顺势交易回调数k线obcf89c67gm",
+      "resourceKey": "yt:OBcf89c67GM",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】顺势交易： 回调&数k线 [OBcf89c67GM]",
       "durationMin": 45,
       "completed": false,
@@ -1854,15 +1604,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:c914nY9-8i0",
-      "courseKeys": [
-        "course:专题课",
-        "course:反转形态"
-      ],
-      "courseTitles": [
-        "专题课",
-        "反转形态"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L018-价格行为学wedge楔形反转1c914ny98i0",
+      "key": "dir:方方土视频课/专题课#L018-价格行为学wedge楔形反转1c914ny98i0",
+      "resourceKey": "yt:c914nY9-8i0",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】Wedge — 楔形反转(1) [c914nY9 8i0]",
       "durationMin": 35,
       "completed": false,
@@ -1871,15 +1617,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Wm9YX11tjBk",
-      "courseKeys": [
-        "course:专题课",
-        "course:反转形态"
-      ],
-      "courseTitles": [
-        "专题课",
-        "反转形态"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L019-价格行为学wedge楔形反转2wm9yx11tjbk",
+      "key": "dir:方方土视频课/专题课#L019-价格行为学wedge楔形反转2wm9yx11tjbk",
+      "resourceKey": "yt:Wm9YX11tjBk",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】Wedge — 楔形反转(2) [Wm9YX11tjBk]",
       "durationMin": 37,
       "completed": false,
@@ -1888,15 +1630,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:OKLOLG96rwQ",
-      "courseKeys": [
-        "course:专题课",
-        "course:反转形态"
-      ],
-      "courseTitles": [
-        "专题课",
-        "反转形态"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L020-价格行为学parabolicwedge抛物线反转oklolg96rwq",
+      "key": "dir:方方土视频课/专题课#L020-价格行为学parabolicwedge抛物线反转oklolg96rwq",
+      "resourceKey": "yt:OKLOLG96rwQ",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】Parabolic Wedge — 抛物线反转 [OKLOLG96rwQ]",
       "durationMin": 18,
       "completed": false,
@@ -1905,15 +1643,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:1fHd9Ycbc5Y",
-      "courseKeys": [
-        "course:专题课",
-        "course:早盘交易策略"
-      ],
-      "courseTitles": [
-        "专题课",
-        "早盘交易策略"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L021-价格行为学早盘交易策略1早盘的重要性概率统计1fhd9ycbc5y",
+      "key": "dir:方方土视频课/专题课#L021-价格行为学早盘交易策略1早盘的重要性概率统计1fhd9ycbc5y",
+      "resourceKey": "yt:1fHd9Ycbc5Y",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】早盘交易策略(1)： 早盘的重要性&概率统计 [1fHd9Ycbc5Y]",
       "durationMin": 26,
       "completed": false,
@@ -1922,15 +1656,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Q5QlicXvq_8",
-      "courseKeys": [
-        "course:专题课",
-        "course:早盘交易策略"
-      ],
-      "courseTitles": [
-        "专题课",
-        "早盘交易策略"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L022-价格行为学早盘交易策略2breakoutmode突破模式q5qlicxvq8",
+      "key": "dir:方方土视频课/专题课#L022-价格行为学早盘交易策略2breakoutmode突破模式q5qlicxvq8",
+      "resourceKey": "yt:Q5QlicXvq_8",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】早盘交易策略(2)： Breakout Mode — 突破模式 [Q5QlicXvq 8]",
       "durationMin": 19,
       "completed": false,
@@ -1939,15 +1669,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:z36zDYsimjw",
-      "courseKeys": [
-        "course:专题课",
-        "course:早盘交易策略"
-      ],
-      "courseTitles": [
-        "专题课",
-        "早盘交易策略"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L023-价格行为学早盘交易策略3高开和低开的常见走势z36zdysimjw",
+      "key": "dir:方方土视频课/专题课#L023-价格行为学早盘交易策略3高开和低开的常见走势z36zdysimjw",
+      "resourceKey": "yt:z36zDYsimjw",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】早盘交易策略(3)： 高开和低开的常见走势 [z36zDYsimjw]",
       "durationMin": 30,
       "completed": false,
@@ -1956,15 +1682,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:QwnAatdZvWQ",
-      "courseKeys": [
-        "course:专题课",
-        "course:早盘交易策略"
-      ],
-      "courseTitles": [
-        "专题课",
-        "早盘交易策略"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L024-价格行为学早盘交易策略4突破失败后的反转qwnaatdzvwq",
+      "key": "dir:方方土视频课/专题课#L024-价格行为学早盘交易策略4突破失败后的反转qwnaatdzvwq",
+      "resourceKey": "yt:QwnAatdZvWQ",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】早盘交易策略(4)： 突破失败后的反转 [QwnAatdZvWQ]",
       "durationMin": 19,
       "completed": false,
@@ -1973,15 +1695,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:6nKHlEWWqXs",
-      "courseKeys": [
-        "course:专题课",
-        "course:早盘交易策略"
-      ],
-      "courseTitles": [
-        "专题课",
-        "早盘交易策略"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L025-价格行为学早盘交易策略590分钟定理6nkhlewwqxs",
+      "key": "dir:方方土视频课/专题课#L025-价格行为学早盘交易策略590分钟定理6nkhlewwqxs",
+      "resourceKey": "yt:6nKHlEWWqXs",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】早盘交易策略(5)： 90分钟定理 [6nKHlEWWqXs]",
       "durationMin": 26,
       "completed": false,
@@ -1990,13 +1708,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:4m56kTel1q0",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L026-价格行为学marketcycle市场周期4m56ktel1q0",
+      "key": "dir:方方土视频课/专题课#L026-价格行为学marketcycle市场周期4m56ktel1q0",
+      "resourceKey": "yt:4m56kTel1q0",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】Market Cycle 市场周期 [4m56kTel1q0]",
       "durationMin": 28,
       "completed": false,
@@ -2005,15 +1721,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:nTX8hZFCNKs",
-      "courseKeys": [
-        "course:专题课",
-        "course:止盈目标位"
-      ],
-      "courseTitles": [
-        "专题课",
-        "止盈目标位"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L027-价格行为学止盈目标位2实际风险实际盈亏比actualriskntx8hzfcnks",
+      "key": "dir:方方土视频课/专题课#L027-价格行为学止盈目标位2实际风险实际盈亏比actualriskntx8hzfcnks",
+      "resourceKey": "yt:nTX8hZFCNKs",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】止盈目标位(2)： 实际风险 & 实际盈亏比 Actual Risk [nTX8hZFCNKs]",
       "durationMin": 12,
       "completed": false,
@@ -2022,13 +1734,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:5A80AHIiVdA",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L028-价格行为学蜡烛图每天都在看却忽视了k线传达的真正信息5a80ahiivda",
+      "key": "dir:方方土视频课/专题课#L028-价格行为学蜡烛图每天都在看却忽视了k线传达的真正信息5a80ahiivda",
+      "resourceKey": "yt:5A80AHIiVdA",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】蜡烛图： 每天都在看，却忽视了K线传达的真正信息 [5A80AHIiVdA]",
       "durationMin": 15,
       "completed": false,
@@ -2037,13 +1747,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:3fERLrHPMpA",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L029-价格行为学市场周期的4个阶段qa3ferlrhpmpa",
+      "key": "dir:方方土视频课/专题课#L029-价格行为学市场周期的4个阶段qa3ferlrhpmpa",
+      "resourceKey": "yt:3fERLrHPMpA",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】市场周期的4个阶段，Q&A [3fERLrHPMpA]",
       "durationMin": 68,
       "completed": false,
@@ -2052,13 +1760,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:1o9nbPA1BGo",
-      "courseKeys": [
-        "course:专题课"
-      ],
-      "courseTitles": [
-        "专题课"
-      ],
+      "lessonKey": "dir:方方土视频课/专题课#L030-价格行为学回调数k线2逆势交易者离场1o9nbpa1bgo",
+      "key": "dir:方方土视频课/专题课#L030-价格行为学回调数k线2逆势交易者离场1o9nbpa1bgo",
+      "resourceKey": "yt:1o9nbPA1BGo",
+      "courseKey": "dir:方方土视频课/专题课",
+      "courseTitle": "专题课",
       "title": "【价格行为学】回调&数K线(2)： 逆势交易者离场 [1o9nbPA1BGo]",
       "durationMin": 20,
       "completed": false,
@@ -2067,13 +1773,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:uYoacXMR8cA",
-      "courseKeys": [
-        "course:交易教学短视频"
-      ],
-      "courseTitles": [
-        "交易教学短视频"
-      ],
+      "lessonKey": "dir:方方土视频课/交易教学短视频#L000-刚开盘不要急价格行为美股日内交易技术分析uyoacxmr8ca",
+      "key": "dir:方方土视频课/交易教学短视频#L000-刚开盘不要急价格行为美股日内交易技术分析uyoacxmr8ca",
+      "resourceKey": "yt:uYoacXMR8cA",
+      "courseKey": "dir:方方土视频课/交易教学短视频",
+      "courseTitle": "交易教学短视频",
       "title": "刚开盘不要急 #价格行为 #美股 #日内交易 #技术分析 [uYoacXMR8cA]",
       "durationMin": 0,
       "completed": false,
@@ -2082,13 +1786,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:4xI157_ETVg",
-      "courseKeys": [
-        "course:交易教学短视频"
-      ],
-      "courseTitles": [
-        "交易教学短视频"
-      ],
+      "lessonKey": "dir:方方土视频课/交易教学短视频#L001-高胜率的第二段上涨价格行为美股技术分析4xi157etvg",
+      "key": "dir:方方土视频课/交易教学短视频#L001-高胜率的第二段上涨价格行为美股技术分析4xi157etvg",
+      "resourceKey": "yt:4xI157_ETVg",
+      "courseKey": "dir:方方土视频课/交易教学短视频",
+      "courseTitle": "交易教学短视频",
       "title": "高胜率的第二段上涨 #价格行为 #美股 #技术分析 [4xI157 ETVg]",
       "durationMin": 0,
       "completed": false,
@@ -2097,13 +1799,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:7lI0zZ-ZPeg",
-      "courseKeys": [
-        "course:交易教学短视频"
-      ],
-      "courseTitles": [
-        "交易教学短视频"
-      ],
+      "lessonKey": "dir:方方土视频课/交易教学短视频#L002-头肩顶突破失败后的反转价格行为美股技术分析7li0zzzpeg",
+      "key": "dir:方方土视频课/交易教学短视频#L002-头肩顶突破失败后的反转价格行为美股技术分析7li0zzzpeg",
+      "resourceKey": "yt:7lI0zZ-ZPeg",
+      "courseKey": "dir:方方土视频课/交易教学短视频",
+      "courseTitle": "交易教学短视频",
       "title": "头肩顶，突破失败后的反转 #价格行为 #美股 #技术分析 [7lI0zZ ZPeg]",
       "durationMin": 0,
       "completed": false,
@@ -2112,13 +1812,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:eKNCRA4QENs",
-      "courseKeys": [
-        "course:交易教学短视频"
-      ],
-      "courseTitles": [
-        "交易教学短视频"
-      ],
+      "lessonKey": "dir:方方土视频课/交易教学短视频#L003-用正确的订单可以避免亏损价格行为美股技术分析ekncra4qens",
+      "key": "dir:方方土视频课/交易教学短视频#L003-用正确的订单可以避免亏损价格行为美股技术分析ekncra4qens",
+      "resourceKey": "yt:eKNCRA4QENs",
+      "courseKey": "dir:方方土视频课/交易教学短视频",
+      "courseTitle": "交易教学短视频",
       "title": "用正确的订单可以避免亏损 #价格行为 #美股 #技术分析 [eKNCRA4QENs]",
       "durationMin": 0,
       "completed": false,
@@ -2127,13 +1825,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:LrplA5YSRpk",
-      "courseKeys": [
-        "course:交易教学短视频"
-      ],
-      "courseTitles": [
-        "交易教学短视频"
-      ],
+      "lessonKey": "dir:方方土视频课/交易教学短视频#L004-抢购高潮后市场会怎么走价格行为日内交易技术分析lrpla5ysrpk",
+      "key": "dir:方方土视频课/交易教学短视频#L004-抢购高潮后市场会怎么走价格行为日内交易技术分析lrpla5ysrpk",
+      "resourceKey": "yt:LrplA5YSRpk",
+      "courseKey": "dir:方方土视频课/交易教学短视频",
+      "courseTitle": "交易教学短视频",
       "title": "抢购高潮后市场会怎么走？#价格行为 #日内交易 #技术分析 [LrplA5YSRpk]",
       "durationMin": 0,
       "completed": false,
@@ -2142,13 +1838,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:UdYbqeu3EjY",
-      "courseKeys": [
-        "course:交易理念"
-      ],
-      "courseTitles": [
-        "交易理念"
-      ],
+      "lessonKey": "dir:方方土视频课/交易理念#L000-为什么亏损必然会发生4060定律albrooks价格行为学udybqeu3ejy",
+      "key": "dir:方方土视频课/交易理念#L000-为什么亏损必然会发生4060定律albrooks价格行为学udybqeu3ejy",
+      "resourceKey": "yt:UdYbqeu3EjY",
+      "courseKey": "dir:方方土视频课/交易理念",
+      "courseTitle": "交易理念",
       "title": "为什么亏损必然会发生？40—60定律【Al Brooks价格行为学】 [UdYbqeu3EjY]",
       "durationMin": 9,
       "completed": false,
@@ -2157,13 +1851,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:eqeoVyqLBuY",
-      "courseKeys": [
-        "course:交易理念"
-      ],
-      "courseTitles": [
-        "交易理念"
-      ],
+      "lessonKey": "dir:方方土视频课/交易理念#L001-交易心理学对手盘交易中的多解性eqeovyqlbuy",
+      "key": "dir:方方土视频课/交易理念#L001-交易心理学对手盘交易中的多解性eqeovyqlbuy",
+      "resourceKey": "yt:eqeoVyqLBuY",
+      "courseKey": "dir:方方土视频课/交易理念",
+      "courseTitle": "交易理念",
       "title": "【交易心理学】对手盘&交易中的多解性 [eqeoVyqLBuY]",
       "durationMin": 22,
       "completed": false,
@@ -2172,13 +1864,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:LzxpZxUiWrU",
-      "courseKeys": [
-        "course:交易理念"
-      ],
-      "courseTitles": [
-        "交易理念"
-      ],
+      "lessonKey": "dir:方方土视频课/交易理念#L002-交易心理学直播精华2分享心路历程全职交易的前提lzxpzxuiwru",
+      "key": "dir:方方土视频课/交易理念#L002-交易心理学直播精华2分享心路历程全职交易的前提lzxpzxuiwru",
+      "resourceKey": "yt:LzxpZxUiWrU",
+      "courseKey": "dir:方方土视频课/交易理念",
+      "courseTitle": "交易理念",
       "title": "【交易心理学】直播精华(2)： 分享心路历程&全职交易的前提 [LzxpZxUiWrU]",
       "durationMin": 9,
       "completed": false,
@@ -2187,15 +1877,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:NWMoEnhWiW4",
-      "courseKeys": [
-        "course:交易理念",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "交易理念",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/交易理念#L003-价格行为学看对做不对交易者的强与弱nwmoenhwiw4",
+      "key": "dir:方方土视频课/交易理念#L003-价格行为学看对做不对交易者的强与弱nwmoenhwiw4",
+      "resourceKey": "yt:NWMoEnhWiW4",
+      "courseKey": "dir:方方土视频课/交易理念",
+      "courseTitle": "交易理念",
       "title": "【价格行为学】看对，做不对？交易者的强与弱 [NWMoEnhWiW4]",
       "durationMin": 13,
       "completed": false,
@@ -2204,15 +1890,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Lbq3q3ZogDo",
-      "courseKeys": [
-        "course:交易理念",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "交易理念",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/交易理念#L004-交易心理学洗心革面憎恨是更加强大的动力知耻而后勇诚实坦然地面对错误lbq3q3zogdo",
+      "key": "dir:方方土视频课/交易理念#L004-交易心理学洗心革面憎恨是更加强大的动力知耻而后勇诚实坦然地面对错误lbq3q3zogdo",
+      "resourceKey": "yt:Lbq3q3ZogDo",
+      "courseKey": "dir:方方土视频课/交易理念",
+      "courseTitle": "交易理念",
       "title": "【交易心理学】洗心革面，憎恨是更加强大的动力；知耻而后勇，诚实坦然地面对错误 [Lbq3q3ZogDo]",
       "durationMin": 11,
       "completed": false,
@@ -2221,13 +1903,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:x9jAHY4bVtU",
-      "courseKeys": [
-        "course:交易理念"
-      ],
-      "courseTitles": [
-        "交易理念"
-      ],
+      "lessonKey": "dir:方方土视频课/交易理念#L005-价格行为学金融交易是赌博吗它和赌博有哪些区别x9jahy4bvtu",
+      "key": "dir:方方土视频课/交易理念#L005-价格行为学金融交易是赌博吗它和赌博有哪些区别x9jahy4bvtu",
+      "resourceKey": "yt:x9jAHY4bVtU",
+      "courseKey": "dir:方方土视频课/交易理念",
+      "courseTitle": "交易理念",
       "title": "【价格行为学】金融交易是赌博吗？它和赌博有哪些区别？ [x9jAHY4bVtU]",
       "durationMin": 25,
       "completed": false,
@@ -2236,17 +1916,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:E9PuK_HYIrs",
-      "courseKeys": [
-        "course:交易理念",
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "交易理念",
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/交易理念#L006-价格行为学踏上交易之路9小账户实验变大的正确理念一周交易明细e9pukhyirs",
+      "key": "dir:方方土视频课/交易理念#L006-价格行为学踏上交易之路9小账户实验变大的正确理念一周交易明细e9pukhyirs",
+      "resourceKey": "yt:E9PuK_HYIrs",
+      "courseKey": "dir:方方土视频课/交易理念",
+      "courseTitle": "交易理念",
       "title": "【价格行为学】踏上交易之路(9)： 小账户实验，变大的正确理念，一周交易明细 [E9PuK HYIrs]",
       "durationMin": 18,
       "completed": false,
@@ -2255,15 +1929,37 @@
       "lastWatched": false
     },
     {
-      "key": "yt:kW3zGw96SaE",
-      "courseKeys": [
-        "course:信号k线专题",
-        "course:观众成交记录与答疑"
-      ],
-      "courseTitles": [
-        "信号K线专题",
-        "观众成交记录与答疑"
-      ],
+      "lessonKey": "dir:方方土视频课/信号k线专题#L000-信号k线与入场",
+      "key": "dir:方方土视频课/信号k线专题#L000-信号k线与入场",
+      "resourceKey": "file:信号k线专题/01信号k线与入场",
+      "courseKey": "dir:方方土视频课/信号k线专题",
+      "courseTitle": "信号K线专题",
+      "title": "信号K线与入场",
+      "durationMin": 23,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/信号k线专题#L001-价格行为学信号k线入场2zzgpk1ctyi4",
+      "key": "dir:方方土视频课/信号k线专题#L001-价格行为学信号k线入场2zzgpk1ctyi4",
+      "resourceKey": "yt:ZzgpK1cTYI4",
+      "courseKey": "dir:方方土视频课/信号k线专题",
+      "courseTitle": "信号K线专题",
+      "title": "【价格行为学】信号K线 & 入场(2) [ZzgpK1cTYI4]",
+      "durationMin": 23,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/信号k线专题#L002-价格行为学答疑3背景信号kkw3zgw96sae",
+      "key": "dir:方方土视频课/信号k线专题#L002-价格行为学答疑3背景信号kkw3zgw96sae",
+      "resourceKey": "yt:kW3zGw96SaE",
+      "courseKey": "dir:方方土视频课/信号k线专题",
+      "courseTitle": "信号K线专题",
       "title": "【价格行为学】答疑(3)： 背景&信号k [kW3zGw96SaE]",
       "durationMin": 27,
       "completed": false,
@@ -2272,13 +1968,37 @@
       "lastWatched": false
     },
     {
-      "key": "yt:fsC5-uq1dvg",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/信号k线专题#L003-价格行为学信号专题3系统交易vs主观交易cthgqg5bme",
+      "key": "dir:方方土视频课/信号k线专题#L003-价格行为学信号专题3系统交易vs主观交易cthgqg5bme",
+      "resourceKey": "yt:C-THGQg5BME",
+      "courseKey": "dir:方方土视频课/信号k线专题",
+      "courseTitle": "信号K线专题",
+      "title": "【价格行为学】信号专题(3)： 系统交易v.s.主观交易 [c THGQg5BME]",
+      "durationMin": 26,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/信号k线专题#L004-价格行为学订单类型和应用1最重要的stoporderaqedttqdvcg",
+      "key": "dir:方方土视频课/信号k线专题#L004-价格行为学订单类型和应用1最重要的stoporderaqedttqdvcg",
+      "resourceKey": "yt:AQEDtTqDvCg",
+      "courseKey": "dir:方方土视频课/信号k线专题",
+      "courseTitle": "信号K线专题",
+      "title": "【价格行为学】订单类型和应用(1)： 最重要的Stop Order [AQEDtTqDvCg]",
+      "durationMin": 22,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L000-价格行为学暴跌120点明天的跟随是关键fsc5uq1dvg",
+      "key": "dir:方方土视频课/其他价格行为讲解#L000-价格行为学暴跌120点明天的跟随是关键fsc5uq1dvg",
+      "resourceKey": "yt:fsC5-uq1dvg",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【价格行为学】暴跌120点！明天的跟随是关键 [fsC5 uq1dvg]",
       "durationMin": 12,
       "completed": false,
@@ -2287,13 +2007,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:wxN7ZIO4W7s",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L001-价格行为学又是盘中反转聊一聊日内交易的目标和仓位管理wxn7zio4w7s",
+      "key": "dir:方方土视频课/其他价格行为讲解#L001-价格行为学又是盘中反转聊一聊日内交易的目标和仓位管理wxn7zio4w7s",
+      "resourceKey": "yt:wxN7ZIO4W7s",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【价格行为学】又是盘中反转~聊一聊日内交易的目标和仓位管理 [wxN7ZIO4W7s]",
       "durationMin": 22,
       "completed": false,
@@ -2302,13 +2020,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:KSVnCxIepg0",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L002-价格行为学美股交易员练习做a股能行吗ksvncxiepg0",
+      "key": "dir:方方土视频课/其他价格行为讲解#L002-价格行为学美股交易员练习做a股能行吗ksvncxiepg0",
+      "resourceKey": "yt:KSVnCxIepg0",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【价格行为学】美股交易员练习做A股，能行吗？ [KSVnCxIepg0]",
       "durationMin": 7,
       "completed": false,
@@ -2317,13 +2033,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:LKzH2dABcRg",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L003-交易心理学收益率是结果不是目标lkzh2dabcrg",
+      "key": "dir:方方土视频课/其他价格行为讲解#L003-交易心理学收益率是结果不是目标lkzh2dabcrg",
+      "resourceKey": "yt:LKzH2dABcRg",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【交易心理学】收益率是结果，不是目标 [LKzH2dABcRg]",
       "durationMin": 55,
       "completed": false,
@@ -2332,13 +2046,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Bcj1EUJCkZI",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L004-价格行为学a股发疯了暴涨行情应该如何操作所有市场其实都是一样的bcj1eujckzi",
+      "key": "dir:方方土视频课/其他价格行为讲解#L004-价格行为学a股发疯了暴涨行情应该如何操作所有市场其实都是一样的bcj1eujckzi",
+      "resourceKey": "yt:Bcj1EUJCkZI",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【价格行为学】A股发疯了！暴涨行情应该如何操作？所有市场其实都是一样的 [Bcj1EUJCkZI]",
       "durationMin": 16,
       "completed": false,
@@ -2347,13 +2059,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:wA-ID9pR2Rg",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L005-价格行为学还好减仓保护了利润a股暴跌230点需要恐慌吗waid9pr2rg",
+      "key": "dir:方方土视频课/其他价格行为讲解#L005-价格行为学还好减仓保护了利润a股暴跌230点需要恐慌吗waid9pr2rg",
+      "resourceKey": "yt:wA-ID9pR2Rg",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【价格行为学】还好减仓保护了利润！A股暴跌230点，需要恐慌吗？ [wA ID9pR2Rg]",
       "durationMin": 10,
       "completed": false,
@@ -2362,13 +2072,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:rfi43VD0-CI",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L006-价格行为学今年收益46开始减仓简单讲讲a股rfi43vd0ci",
+      "key": "dir:方方土视频课/其他价格行为讲解#L006-价格行为学今年收益46开始减仓简单讲讲a股rfi43vd0ci",
+      "resourceKey": "yt:rfi43VD0-CI",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【价格行为学】今年收益46%，开始减仓。简单讲讲A股 [rfi43VD0 CI]",
       "durationMin": 4,
       "completed": false,
@@ -2377,13 +2085,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:m9h7y08SGIM",
-      "courseKeys": [
-        "course:其他价格行为讲解"
-      ],
-      "courseTitles": [
-        "其他价格行为讲解"
-      ],
+      "lessonKey": "dir:方方土视频课/其他价格行为讲解#L007-价格行为学a股案例已止盈涨停板盈利加仓坚定持有m9h7y08sgim",
+      "key": "dir:方方土视频课/其他价格行为讲解#L007-价格行为学a股案例已止盈涨停板盈利加仓坚定持有m9h7y08sgim",
+      "resourceKey": "yt:m9h7y08SGIM",
+      "courseKey": "dir:方方土视频课/其他价格行为讲解",
+      "courseTitle": "其他价格行为讲解",
       "title": "【价格行为学】A股案例(已止盈)：涨停板盈利加仓，坚定持有 [m9h7y08SGIM]",
       "durationMin": 12,
       "completed": false,
@@ -2392,15 +2098,50 @@
       "lastWatched": false
     },
     {
-      "key": "yt:fT2JxtwZlWY",
-      "courseKeys": [
-        "course:反转形态",
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "反转形态",
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/反转形态#L000-价格行为学parabolicwedge抛物线反转oklolg96rwq",
+      "key": "dir:方方土视频课/反转形态#L000-价格行为学parabolicwedge抛物线反转oklolg96rwq",
+      "resourceKey": "yt:OKLOLG96rwQ",
+      "courseKey": "dir:方方土视频课/反转形态",
+      "courseTitle": "反转形态",
+      "title": "【价格行为学】Parabolic Wedge — 抛物线反转 [OKLOLG96rwQ]",
+      "durationMin": 18,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/反转形态#L001-价格行为学wedge楔形反转2wm9yx11tjbk",
+      "key": "dir:方方土视频课/反转形态#L001-价格行为学wedge楔形反转2wm9yx11tjbk",
+      "resourceKey": "yt:Wm9YX11tjBk",
+      "courseKey": "dir:方方土视频课/反转形态",
+      "courseTitle": "反转形态",
+      "title": "【价格行为学】Wedge — 楔形反转(2) [Wm9YX11tjBk]",
+      "durationMin": 37,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/反转形态#L002-价格行为学wedge楔形反转1c914ny98i0",
+      "key": "dir:方方土视频课/反转形态#L002-价格行为学wedge楔形反转1c914ny98i0",
+      "resourceKey": "yt:c914nY9-8i0",
+      "courseKey": "dir:方方土视频课/反转形态",
+      "courseTitle": "反转形态",
+      "title": "【价格行为学】Wedge — 楔形反转(1) [c914nY9 8i0]",
+      "durationMin": 35,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/反转形态#L003-价格行为学边做边讲3从小反转到大反转小赚9600ft2jxtwzlwy",
+      "key": "dir:方方土视频课/反转形态#L003-价格行为学边做边讲3从小反转到大反转小赚9600ft2jxtwzlwy",
+      "resourceKey": "yt:fT2JxtwZlWY",
+      "courseKey": "dir:方方土视频课/反转形态",
+      "courseTitle": "反转形态",
       "title": "【价格行为学】边做边讲(3)： 从小反转到大反转，小赚$9600 [fT2JxtwZlWY]",
       "durationMin": 25,
       "completed": false,
@@ -2409,15 +2150,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:qbPcb9Kqy_k",
-      "courseKeys": [
-        "course:反转形态",
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "反转形态",
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/反转形态#L004-价格行为学边做边讲2无尽的回调先亏1500再赚4300qbpcb9kqyk",
+      "key": "dir:方方土视频课/反转形态#L004-价格行为学边做边讲2无尽的回调先亏1500再赚4300qbpcb9kqyk",
+      "resourceKey": "yt:qbPcb9Kqy_k",
+      "courseKey": "dir:方方土视频课/反转形态",
+      "courseTitle": "反转形态",
       "title": "【价格行为学】边做边讲(2)： 无尽的回调。先亏$1500，再赚$4300 [qbPcb9Kqy k]",
       "durationMin": 18,
       "completed": false,
@@ -2426,15 +2163,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:hHSA3A6syVc",
-      "courseKeys": [
-        "course:反转形态",
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "反转形态",
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/反转形态#L005-价格行为学边做边讲7盘中大反转宽通道日内40号k线的威力hhsa3a6syvc",
+      "key": "dir:方方土视频课/反转形态#L005-价格行为学边做边讲7盘中大反转宽通道日内40号k线的威力hhsa3a6syvc",
+      "resourceKey": "yt:hHSA3A6syVc",
+      "courseKey": "dir:方方土视频课/反转形态",
+      "courseTitle": "反转形态",
       "title": "【价格行为学】边做边讲(7)： 盘中大反转！宽通道+日内40号k线的威力 [hHSA3A6syVc]",
       "durationMin": 16,
       "completed": false,
@@ -2443,13 +2176,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:AfEE7oBzHXw",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L000-价格行为学边做边讲实验版bearsurprise少赚3000afee7obzhxw",
+      "key": "dir:方方土视频课/实盘边做边讲#L000-价格行为学边做边讲实验版bearsurprise少赚3000afee7obzhxw",
+      "resourceKey": "yt:AfEE7oBzHXw",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(实验版)： Bear Surprise少赚$3000 [AfEE7oBzHXw]",
       "durationMin": 18,
       "completed": false,
@@ -2458,13 +2189,37 @@
       "lastWatched": false
     },
     {
-      "key": "yt:PRJercxFaYg",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L001-价格行为学边做边讲2无尽的回调先亏1500再赚4300qbpcb9kqyk",
+      "key": "dir:方方土视频课/实盘边做边讲#L001-价格行为学边做边讲2无尽的回调先亏1500再赚4300qbpcb9kqyk",
+      "resourceKey": "yt:qbPcb9Kqy_k",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
+      "title": "【价格行为学】边做边讲(2)： 无尽的回调。先亏$1500，再赚$4300 [qbPcb9Kqy k]",
+      "durationMin": 18,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L002-价格行为学边做边讲3从小反转到大反转小赚9600ft2jxtwzlwy",
+      "key": "dir:方方土视频课/实盘边做边讲#L002-价格行为学边做边讲3从小反转到大反转小赚9600ft2jxtwzlwy",
+      "resourceKey": "yt:fT2JxtwZlWY",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
+      "title": "【价格行为学】边做边讲(3)： 从小反转到大反转，小赚$9600 [fT2JxtwZlWY]",
+      "durationMin": 25,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L003-价格行为学边做边讲4震荡区间小仓位赚4350多空双方是如何给对方下套的讲一讲tickfailureprjercxfayg",
+      "key": "dir:方方土视频课/实盘边做边讲#L003-价格行为学边做边讲4震荡区间小仓位赚4350多空双方是如何给对方下套的讲一讲tickfailureprjercxfayg",
+      "resourceKey": "yt:PRJercxFaYg",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(4)： 震荡区间小仓位赚$4350；多空双方是如何给对方下套的？讲一讲tick failure [PRJercxFaYg]",
       "durationMin": 22,
       "completed": false,
@@ -2473,13 +2228,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:TTThMd0-ziM",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L004-价格行为学边做边讲5尽力了先亏2250再赚8100ttthmd0zim",
+      "key": "dir:方方土视频课/实盘边做边讲#L004-价格行为学边做边讲5尽力了先亏2250再赚8100ttthmd0zim",
+      "resourceKey": "yt:TTThMd0-ziM",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(5)： 尽力了，先亏$2250，再赚$8100 [TTThMd0 ziM]",
       "durationMin": 26,
       "completed": false,
@@ -2488,13 +2241,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:kpyTmDlPzoQ",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L005-价格行为学边做边讲6今天scalp和波段都有耐心等待坚定持有kpytmdlpzoq",
+      "key": "dir:方方土视频课/实盘边做边讲#L005-价格行为学边做边讲6今天scalp和波段都有耐心等待坚定持有kpytmdlpzoq",
+      "resourceKey": "yt:kpyTmDlPzoQ",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(6)： 今天scalp和波段都有。耐心等待，坚定持有！！ [kpyTmDlPzoQ]",
       "durationMin": 28,
       "completed": false,
@@ -2503,13 +2254,24 @@
       "lastWatched": false
     },
     {
-      "key": "yt:vRGnAtFrgd8",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L006-价格行为学边做边讲7盘中大反转宽通道日内40号k线的威力hhsa3a6syvc",
+      "key": "dir:方方土视频课/实盘边做边讲#L006-价格行为学边做边讲7盘中大反转宽通道日内40号k线的威力hhsa3a6syvc",
+      "resourceKey": "yt:hHSA3A6syVc",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
+      "title": "【价格行为学】边做边讲(7)： 盘中大反转！宽通道+日内40号k线的威力 [hHSA3A6syVc]",
+      "durationMin": 16,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L007-价格行为学边做边讲8如何应对不顺利反转失败被套在震荡区间中冷静处理小赚600脱身vrgnatfrgd8",
+      "key": "dir:方方土视频课/实盘边做边讲#L007-价格行为学边做边讲8如何应对不顺利反转失败被套在震荡区间中冷静处理小赚600脱身vrgnatfrgd8",
+      "resourceKey": "yt:vRGnAtFrgd8",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(8)： 如何应对不顺利？反转失败被套在震荡区间中，冷静处理，小赚$600脱身 [vRGnAtFrgd8]",
       "durationMin": 16,
       "completed": false,
@@ -2518,13 +2280,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:9fwE-o5elVU",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L008-价格行为学边做边讲9顺大逆小经典盘中反转遇到climax要记得保护利润哦9fweo5elvu",
+      "key": "dir:方方土视频课/实盘边做边讲#L008-价格行为学边做边讲9顺大逆小经典盘中反转遇到climax要记得保护利润哦9fweo5elvu",
+      "resourceKey": "yt:9fwE-o5elVU",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(9)： 顺大逆小，经典盘中反转！遇到Climax要记得保护利润哦 [9fwE o5elVU]",
       "durationMin": 17,
       "completed": false,
@@ -2533,15 +2293,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:DyejtRiLrJE",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L009-价格行为学边做边讲10勇敢牛牛顺势追涨冲鸭dyejtrilrje",
+      "key": "dir:方方土视频课/实盘边做边讲#L009-价格行为学边做边讲10勇敢牛牛顺势追涨冲鸭dyejtrilrje",
+      "resourceKey": "yt:DyejtRiLrJE",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(10)：勇敢牛牛，顺势追涨！冲鸭~~ [DyejtRiLrJE]",
       "durationMin": 20,
       "completed": false,
@@ -2550,13 +2306,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:-V6AjmbtBdU",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L010-价格行为学边做边讲11疯狂的fomc小仓位赚12225从入场到离场每一根线都讲明白了v6ajmbtbdu",
+      "key": "dir:方方土视频课/实盘边做边讲#L010-价格行为学边做边讲11疯狂的fomc小仓位赚12225从入场到离场每一根线都讲明白了v6ajmbtbdu",
+      "resourceKey": "yt:-V6AjmbtBdU",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(11)： 疯狂的FOMC！小仓位赚$12225。从入场到离场，每一根线都讲明白了 [ V6AjmbtBdU]",
       "durationMin": 30,
       "completed": false,
@@ -2565,13 +2319,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:cBWE3_QIGDY",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L011-价格行为学边做边讲12遇到假突破了执行力的重要性做正确的事避免三笔亏损cbwe3qigdy",
+      "key": "dir:方方土视频课/实盘边做边讲#L011-价格行为学边做边讲12遇到假突破了执行力的重要性做正确的事避免三笔亏损cbwe3qigdy",
+      "resourceKey": "yt:cBWE3_QIGDY",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(12)： 遇到假突破了，执行力的重要性。做正确的事，避免三笔亏损！ [cBWE3 Qigdy]",
       "durationMin": 11,
       "completed": false,
@@ -2580,15 +2332,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:1Im5C_y-LVo",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L012-价格行为学边做边讲13一个视频彻底搞懂震荡行情1im5cylvo",
+      "key": "dir:方方土视频课/实盘边做边讲#L012-价格行为学边做边讲13一个视频彻底搞懂震荡行情1im5cylvo",
+      "resourceKey": "yt:1Im5C_y-LVo",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(13)： 一个视频彻底搞懂震荡行情 [1Im5C y LVo]",
       "durationMin": 15,
       "completed": false,
@@ -2597,13 +2345,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:3nC2uazrK9E",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L013-价格行为学边做边讲14暴跌后的反转职业交易员知道市场在做什么所以他们不会有情绪3nc2uazrk9e",
+      "key": "dir:方方土视频课/实盘边做边讲#L013-价格行为学边做边讲14暴跌后的反转职业交易员知道市场在做什么所以他们不会有情绪3nc2uazrk9e",
+      "resourceKey": "yt:3nC2uazrK9E",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(14)： 暴跌后的反转；职业交易员知道市场在做什么，所以他们不会有情绪 [3nC2uazrK9E]",
       "durationMin": 11,
       "completed": false,
@@ -2612,13 +2358,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:LVKK0jsvvxs",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L014-价格行为期权边做边讲15美国中概股用期权建仓正股白赚12000高胜率展示容错lvkk0jsvvxs",
+      "key": "dir:方方土视频课/实盘边做边讲#L014-价格行为期权边做边讲15美国中概股用期权建仓正股白赚12000高胜率展示容错lvkk0jsvvxs",
+      "resourceKey": "yt:LVKK0jsvvxs",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为+期权】边做边讲(15)： 美国中概股，用期权建仓正股，白赚$12,000；高胜率展示容错 [LVKK0jsvvxs]",
       "durationMin": 24,
       "completed": false,
@@ -2627,13 +2371,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:5N_HnzMU8ig",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L015-价格行为期权边做边讲16追涨被套3种管理亏损的方法管理一笔交易比入场更重要5nhnzmu8ig",
+      "key": "dir:方方土视频课/实盘边做边讲#L015-价格行为期权边做边讲16追涨被套3种管理亏损的方法管理一笔交易比入场更重要5nhnzmu8ig",
+      "resourceKey": "yt:5N_HnzMU8ig",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为+期权】边做边讲(16)： 追涨被套，3种管理亏损的方法；管理一笔交易，比入场更重要 [5n HnzMU8ig]",
       "durationMin": 15,
       "completed": false,
@@ -2642,13 +2384,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:WvimVpMUPa8",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L016-价格行为学边做边讲17a股也可以日内交易演示如何剥头皮2860软妹币wvimvpmupa8",
+      "key": "dir:方方土视频课/实盘边做边讲#L016-价格行为学边做边讲17a股也可以日内交易演示如何剥头皮2860软妹币wvimvpmupa8",
+      "resourceKey": "yt:WvimVpMUPa8",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(17)： A股也可以日内交易；演示如何剥头皮，+2860软妹币 [WvimVpMUPa8]",
       "durationMin": 10,
       "completed": false,
@@ -2657,15 +2397,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:M4dwPhNK5X8",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L017-价格行为学边做边讲18用期权追涨比特币9550m4dwphnk5x8",
+      "key": "dir:方方土视频课/实盘边做边讲#L017-价格行为学边做边讲18用期权追涨比特币9550m4dwphnk5x8",
+      "resourceKey": "yt:M4dwPhNK5X8",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(18)： 用期权追涨比特币 +$9550 [M4dwPhNK5X8]",
       "durationMin": 15,
       "completed": false,
@@ -2674,15 +2410,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:qYKEyElOkp0",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L018-价格行为学边做边讲19短期做空比特币超小仓位末日期权9009qykeyelokp0",
+      "key": "dir:方方土视频课/实盘边做边讲#L018-价格行为学边做边讲19短期做空比特币超小仓位末日期权9009qykeyelokp0",
+      "resourceKey": "yt:qYKEyElOkp0",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(19)： 短期做空比特币，超小仓位末日期权+$9009 [qYKEyElOkp0]",
       "durationMin": 22,
       "completed": false,
@@ -2691,15 +2423,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Z3qWF7Am7yc",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L019-价格行为学边做边讲20标普期权日内小波段683125秒剥头皮990z3qwf7am7yc",
+      "key": "dir:方方土视频课/实盘边做边讲#L019-价格行为学边做边讲20标普期权日内小波段683125秒剥头皮990z3qwf7am7yc",
+      "resourceKey": "yt:Z3qWF7Am7yc",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(20)： 标普期权日内，小波段+$6831；25秒剥头皮+$990 [Z3qWF7Am7yc]",
       "durationMin": 19,
       "completed": false,
@@ -2708,13 +2436,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:e4bSaceDRGo",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L020-价格行为学边做边讲21标普日内期权窄震荡区间剥头皮1980e4bsacedrgo",
+      "key": "dir:方方土视频课/实盘边做边讲#L020-价格行为学边做边讲21标普日内期权窄震荡区间剥头皮1980e4bsacedrgo",
+      "resourceKey": "yt:e4bSaceDRGo",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(21)： 标普日内期权，窄震荡区间，剥头皮+$1980 [e4bSaceDRGo]",
       "durationMin": 11,
       "completed": false,
@@ -2723,15 +2449,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:h1XzfIbhoMg",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L021-价格行为学边做边讲2215分钟利润回撤5000坚定持有最终盈利17100离场h1xzfibhomg",
+      "key": "dir:方方土视频课/实盘边做边讲#L021-价格行为学边做边讲2215分钟利润回撤5000坚定持有最终盈利17100离场h1xzfibhomg",
+      "resourceKey": "yt:h1XzfIbhoMg",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(22)： 15分钟利润回撤$5000，坚定持有！最终盈利$17100离场 [h1XzfIbhoMg]",
       "durationMin": 16,
       "completed": false,
@@ -2740,15 +2462,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:FOaPOP1GO_Q",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L022-价格行为学边做边讲23追涨心爱的台积电9550es剥头皮990foapop1goq",
+      "key": "dir:方方土视频课/实盘边做边讲#L022-价格行为学边做边讲23追涨心爱的台积电9550es剥头皮990foapop1goq",
+      "resourceKey": "yt:FOaPOP1GO_Q",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(23)： 追涨心爱的台积电！+$9550；ES剥头皮+$990 [FOaPOP1GO Q]",
       "durationMin": 13,
       "completed": false,
@@ -2757,13 +2475,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Ww6uKevLp04",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L023-价格行为学边做边讲24蛇年的第一笔交易利润回撤5000失望是交易的主旋律ww6ukevlp04",
+      "key": "dir:方方土视频课/实盘边做边讲#L023-价格行为学边做边讲24蛇年的第一笔交易利润回撤5000失望是交易的主旋律ww6ukevlp04",
+      "resourceKey": "yt:Ww6uKevLp04",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(24)： 蛇年的第一笔交易！利润回撤$5000，失望是交易的主旋律 [Ww6uKevLp04]",
       "durationMin": 27,
       "completed": false,
@@ -2772,13 +2488,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:u9TlDjS-oNI",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L024-价格行为学边做边讲2520年期美国国债剥头皮5850u9tldjsoni",
+      "key": "dir:方方土视频课/实盘边做边讲#L024-价格行为学边做边讲2520年期美国国债剥头皮5850u9tldjsoni",
+      "resourceKey": "yt:u9TlDjS-oNI",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(25)： 20年期美国国债，剥头皮+$5,850 [u9TlDjS oNI]",
       "durationMin": 21,
       "completed": false,
@@ -2787,13 +2501,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:T_Wib-suBsQ",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L025-价格行为学边做边讲26本周比特币的两笔交易1725910122twibsubsq",
+      "key": "dir:方方土视频课/实盘边做边讲#L025-价格行为学边做边讲26本周比特币的两笔交易1725910122twibsubsq",
+      "resourceKey": "yt:T_Wib-suBsQ",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(26)： 本周比特币的两笔交易 +$17,259 +$10,122 [t Wib suBsQ]",
       "durationMin": 26,
       "completed": false,
@@ -2802,13 +2514,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:fNcx3lGoIK4",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L026-价格行为学边做边讲27继续做比特币剥头皮1584如何识别第2段陷阱fncx3lgoik4",
+      "key": "dir:方方土视频课/实盘边做边讲#L026-价格行为学边做边讲27继续做比特币剥头皮1584如何识别第2段陷阱fncx3lgoik4",
+      "resourceKey": "yt:fNcx3lGoIK4",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(27)： 继续做比特币，剥头皮 +$1,584；如何识别第2段陷阱？ [fNcx3lGoIK4]",
       "durationMin": 14,
       "completed": false,
@@ -2817,15 +2527,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Cn6yAnTlke4",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L027-价格行为学边做边讲28加速突破失败后的反转波段13232cn6yantlke4",
+      "key": "dir:方方土视频课/实盘边做边讲#L027-价格行为学边做边讲28加速突破失败后的反转波段13232cn6yantlke4",
+      "resourceKey": "yt:Cn6yAnTlke4",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(28)： 加速突破失败后的反转波段 +$13,232 [Cn6yAnTlke4]",
       "durationMin": 22,
       "completed": false,
@@ -2834,15 +2540,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Mtjvam8lQUY",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L028-价格行为学边做边讲29标普股指早盘剥头皮594594841594495mtjvam8lquy",
+      "key": "dir:方方土视频课/实盘边做边讲#L028-价格行为学边做边讲29标普股指早盘剥头皮594594841594495mtjvam8lquy",
+      "resourceKey": "yt:Mtjvam8lQUY",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(29)： 标普股指早盘剥头皮+$594，+$594，+$841，+$594，+$495 [Mtjvam8lQUY]",
       "durationMin": 37,
       "completed": false,
@@ -2851,15 +2553,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:65vMspZElCg",
-      "courseKeys": [
-        "course:实盘边做边讲",
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "实盘边做边讲",
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L029-价格行为学边做边讲30如何建立优势美国国债7128提前止损djt2329565vmspzelcg",
+      "key": "dir:方方土视频课/实盘边做边讲#L029-价格行为学边做边讲30如何建立优势美国国债7128提前止损djt2329565vmspzelcg",
+      "resourceKey": "yt:65vMspZElCg",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(30)： 如何建立优势？美国国债 +$7128；提前止损，DJT $2329.5 [65vMspZElCg]",
       "durationMin": 15,
       "completed": false,
@@ -2868,13 +2566,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:HKEzBklE0a8",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L030-价格行为学边做边讲31白银抢购高潮只赚到13万失望离场澳门实盘大会前瞻hkezbkle0a8",
+      "key": "dir:方方土视频课/实盘边做边讲#L030-价格行为学边做边讲31白银抢购高潮只赚到13万失望离场澳门实盘大会前瞻hkezbkle0a8",
+      "resourceKey": "yt:HKEzBklE0a8",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(31)：白银抢购高潮，只赚到13万，失望离场；澳门实盘大会前瞻！！ [HKEzBklE0a8]",
       "durationMin": 14,
       "completed": false,
@@ -2883,13 +2579,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:KGDpYMOMcOo",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L031-价格行为学边做边讲32黄金黄金单边上涨只能做多不能做空164025001160180021401480kgdpymomcoo",
+      "key": "dir:方方土视频课/实盘边做边讲#L031-价格行为学边做边讲32黄金黄金单边上涨只能做多不能做空164025001160180021401480kgdpymomcoo",
+      "resourceKey": "yt:KGDpYMOMcOo",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(32)：黄金，黄金！单边上涨，只能做多，不能做空！+1640 +2500 +1160 +1800 +2140 +1480 [KGDpYMOMcOo]",
       "durationMin": 21,
       "completed": false,
@@ -2898,13 +2592,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:RM3kESaXpEE",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L032-价格行为学边做边讲33新年快乐入场细节关注两只美股科技巨头建立观察仓位rm3kesaxpee",
+      "key": "dir:方方土视频课/实盘边做边讲#L032-价格行为学边做边讲33新年快乐入场细节关注两只美股科技巨头建立观察仓位rm3kesaxpee",
+      "resourceKey": "yt:RM3kESaXpEE",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(33)：新年快乐！入场细节，关注两只美股科技巨头，建立观察仓位 [RM3kESaXpEE]",
       "durationMin": 15,
       "completed": false,
@@ -2913,13 +2605,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:l9hJNWp8hzE",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L033-价格行为学小账户情况更新做到100万了l9hjnwp8hze",
+      "key": "dir:方方土视频课/实盘边做边讲#L033-价格行为学小账户情况更新做到100万了l9hjnwp8hze",
+      "resourceKey": "yt:l9hJNWp8hzE",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】小账户情况更新，做到100万了 [l9hJNWp8hzE]",
       "durationMin": 2,
       "completed": false,
@@ -2928,13 +2618,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:x-FQC9I_i5U",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L034-价格行为学边做边讲34美股连续4笔交易合集如何应对不顺利2700200069007000xfqc9ii5u",
+      "key": "dir:方方土视频课/实盘边做边讲#L034-价格行为学边做边讲34美股连续4笔交易合集如何应对不顺利2700200069007000xfqc9ii5u",
+      "resourceKey": "yt:x-FQC9I_i5U",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(34)：美股连续4笔交易合集，如何应对不顺利 $2700, +$2000, +6900, +7000 [x Fqc9i i5U]",
       "durationMin": 24,
       "completed": false,
@@ -2943,13 +2631,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:-r7E6dsi6_E",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L035-价格行为学边做边讲35抢购高潮creditcallspread盈利加仓上r7e6dsi6e",
+      "key": "dir:方方土视频课/实盘边做边讲#L035-价格行为学边做边讲35抢购高潮creditcallspread盈利加仓上r7e6dsi6e",
+      "resourceKey": "yt:-r7E6dsi6_E",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(35)：抢购高潮credit call spread盈利加仓（上） [ r7E6dsi6 E]",
       "durationMin": 31,
       "completed": false,
@@ -2958,13 +2644,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:E0y_eF3iD7k",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L036-价格行为学边做边讲36盈利加仓20年期美国国债15144不够满意美光科技spread利润回撤3000离场e0yef3id7k",
+      "key": "dir:方方土视频课/实盘边做边讲#L036-价格行为学边做边讲36盈利加仓20年期美国国债15144不够满意美光科技spread利润回撤3000离场e0yef3id7k",
+      "resourceKey": "yt:E0y_eF3iD7k",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(36)：盈利加仓20年期美国国债，+$15144不够满意；美光科技spread利润回撤$3000离场 [E0y eF3iD7k]",
       "durationMin": 24,
       "completed": false,
@@ -2973,13 +2657,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:5rDTfseBNMU",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L037-价格行为学边做边讲37沪锡期货没有波段令人失望只能剥头皮离场两倍实际盈亏比104005rdtfsebnmu",
+      "key": "dir:方方土视频课/实盘边做边讲#L037-价格行为学边做边讲37沪锡期货没有波段令人失望只能剥头皮离场两倍实际盈亏比104005rdtfsebnmu",
+      "resourceKey": "yt:5rDTfseBNMU",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(37)：沪锡期货，没有波段令人失望，只能剥头皮离场，两倍实际盈亏比+10400 [5rDTfseBNMU]",
       "durationMin": 13,
       "completed": false,
@@ -2988,13 +2670,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:5eNqjK9HwJQ",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L038-价格行为学边做边讲38开始建仓nbis连续盈利加仓8次先投入60万美金感受一下市场5enqjk9hwjq",
+      "key": "dir:方方土视频课/实盘边做边讲#L038-价格行为学边做边讲38开始建仓nbis连续盈利加仓8次先投入60万美金感受一下市场5enqjk9hwjq",
+      "resourceKey": "yt:5eNqjK9HwJQ",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(38)：开始建仓NBIS，连续盈利加仓8次，先投入60万美金感受一下市场 [5eNqjK9HwJQ]",
       "durationMin": 10,
       "completed": false,
@@ -3003,13 +2683,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:hTAjhC8-en4",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L039-价格行为学边做边讲385nbis交易补充讲解补掉和观众之间的缺口htajhc8en4",
+      "key": "dir:方方土视频课/实盘边做边讲#L039-价格行为学边做边讲385nbis交易补充讲解补掉和观众之间的缺口htajhc8en4",
+      "resourceKey": "yt:hTAjhC8-en4",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(38.5)：NBIS交易补充讲解，补掉和观众之间的缺口！ [hTAjhC8 en4]",
       "durationMin": 17,
       "completed": false,
@@ -3018,13 +2696,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:hSNQD-dNugM",
-      "courseKeys": [
-        "course:实盘边做边讲"
-      ],
-      "courseTitles": [
-        "实盘边做边讲"
-      ],
+      "lessonKey": "dir:方方土视频课/实盘边做边讲#L040-价格行为学边做边讲39nbis第2集大空头加仓猛做空方方土减仓避锋芒利润回撤5000hsnqddnugm",
+      "key": "dir:方方土视频课/实盘边做边讲#L040-价格行为学边做边讲39nbis第2集大空头加仓猛做空方方土减仓避锋芒利润回撤5000hsnqddnugm",
+      "resourceKey": "yt:hSNQD-dNugM",
+      "courseKey": "dir:方方土视频课/实盘边做边讲",
+      "courseTitle": "实盘边做边讲",
       "title": "【价格行为学】边做边讲(39)NBIS第2集：大空头加仓猛做空，方方土减仓避锋芒；利润回撤$5,000+ [hSNQD dNugM]",
       "durationMin": 9,
       "completed": false,
@@ -3033,15 +2709,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:DscrGKyRU1M",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L000-价格行为学本月中国商品期货账户25风险控制评分97总结与回顾dscrgkyru1m",
+      "key": "dir:方方土视频课/推荐优先观看#L000-价格行为学本月中国商品期货账户25风险控制评分97总结与回顾dscrgkyru1m",
+      "resourceKey": "yt:DscrGKyRU1M",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】本月中国商品期货账户+25%，风险控制评分97，总结与回顾 [DscrGKyRU1M]",
       "durationMin": 13,
       "completed": false,
@@ -3050,15 +2722,24 @@
       "lastWatched": false
     },
     {
-      "key": "yt:nFKiwGHqpsA",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L001-价格行为学踏上交易之路9小账户实验变大的正确理念一周交易明细e9pukhyirs",
+      "key": "dir:方方土视频课/推荐优先观看#L001-价格行为学踏上交易之路9小账户实验变大的正确理念一周交易明细e9pukhyirs",
+      "resourceKey": "yt:E9PuK_HYIrs",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】踏上交易之路(9)： 小账户实验，变大的正确理念，一周交易明细 [E9PuK HYIrs]",
+      "durationMin": 18,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L002-价格行为学踏上交易之路8杜绝大亏的入场规则nfkiwghqpsa",
+      "key": "dir:方方土视频课/推荐优先观看#L002-价格行为学踏上交易之路8杜绝大亏的入场规则nfkiwghqpsa",
+      "resourceKey": "yt:nFKiwGHqpsA",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】踏上交易之路(8)： 杜绝大亏的入场规则 [nFKiwGHqpsA]",
       "durationMin": 48,
       "completed": false,
@@ -3067,15 +2748,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:BjN19kS-8ec",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L003-价格行为学踏上交易之路7各类订单及其用法bjn19ks8ec",
+      "key": "dir:方方土视频课/推荐优先观看#L003-价格行为学踏上交易之路7各类订单及其用法bjn19ks8ec",
+      "resourceKey": "yt:BjN19kS-8ec",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】踏上交易之路(7)： 各类订单及其用法 [BjN19kS 8ec]",
       "durationMin": 43,
       "completed": false,
@@ -3084,98 +2761,180 @@
       "lastWatched": false
     },
     {
-      "key": "yt:iBdMSwiyuRQ",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
-      "title": "【价格行为学】踏上交易之路(6)： 止损(下)——1小时全程干货 [iBdMSwiyuRQ]",
-      "durationMin": 66,
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L004-价格行为学边做边讲30如何建立优势美国国债7128提前止损djt2329565vmspzelcg",
+      "key": "dir:方方土视频课/推荐优先观看#L004-价格行为学边做边讲30如何建立优势美国国债7128提前止损djt2329565vmspzelcg",
+      "resourceKey": "yt:65vMspZElCg",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(30)： 如何建立优势？美国国债 +$7128；提前止损，DJT $2329.5 [65vMspZElCg]",
+      "durationMin": 15,
       "completed": false,
-      "positionSec": 1.33,
+      "positionSec": 0.0,
       "favorite": false,
-      "lastWatched": true
+      "lastWatched": false
     },
     {
-      "key": "yt:V0za4BdLtE0",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L005-价格行为学边做边讲29标普股指早盘剥头皮594594841594495mtjvam8lquy",
+      "key": "dir:方方土视频课/推荐优先观看#L005-价格行为学边做边讲29标普股指早盘剥头皮594594841594495mtjvam8lquy",
+      "resourceKey": "yt:Mtjvam8lQUY",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(29)： 标普股指早盘剥头皮+$594，+$594，+$841，+$594，+$495 [Mtjvam8lQUY]",
+      "durationMin": 37,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L006-价格行为学踏上交易之路6止损下1小时全程干货ibdmswiyurq",
+      "key": "dir:方方土视频课/推荐优先观看#L006-价格行为学踏上交易之路6止损下1小时全程干货ibdmswiyurq",
+      "resourceKey": "yt:iBdMSwiyuRQ",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】踏上交易之路(6)： 止损(下)——1小时全程干货 [iBdMSwiyuRQ]",
+      "durationMin": 65,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L007-价格行为学边做边讲28加速突破失败后的反转波段13232cn6yantlke4",
+      "key": "dir:方方土视频课/推荐优先观看#L007-价格行为学边做边讲28加速突破失败后的反转波段13232cn6yantlke4",
+      "resourceKey": "yt:Cn6yAnTlke4",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(28)： 加速突破失败后的反转波段 +$13,232 [Cn6yAnTlke4]",
+      "durationMin": 22,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L008-价格行为学踏上交易之路5仓位管理v0za4bdlte0",
+      "key": "dir:方方土视频课/推荐优先观看#L008-价格行为学踏上交易之路5仓位管理v0za4bdlte0",
+      "resourceKey": "yt:V0za4BdLtE0",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】踏上交易之路(5)： 仓位管理 [V0za4BdLtE0]",
-      "durationMin": 36,
-      "completed": true,
-      "positionSec": 1.45,
+      "durationMin": 35,
+      "completed": false,
+      "positionSec": 0.0,
       "favorite": false,
       "lastWatched": false
     },
     {
-      "key": "yt:a3XBfMSRC0E",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L009-价格行为学踏上交易之路4止损中超级干货a3xbfmsrc0e",
+      "key": "dir:方方土视频课/推荐优先观看#L009-价格行为学踏上交易之路4止损中超级干货a3xbfmsrc0e",
+      "resourceKey": "yt:a3XBfMSRC0E",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】踏上交易之路(4)： 止损(中) —— 超级干货 [a3XBfMSRC0E]",
-      "durationMin": 54,
-      "completed": true,
-      "positionSec": 3.7,
+      "durationMin": 53,
+      "completed": false,
+      "positionSec": 0.0,
       "favorite": false,
       "lastWatched": false
     },
     {
-      "key": "yt:GAju8MHzZEE",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L010-价格行为学踏上交易之路3止损上gaju8mhzzee",
+      "key": "dir:方方土视频课/推荐优先观看#L010-价格行为学踏上交易之路3止损上gaju8mhzzee",
+      "resourceKey": "yt:GAju8MHzZEE",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】踏上交易之路(3)： 止损(上) [GAju8MHzZEE]",
       "durationMin": 32,
-      "completed": true,
-      "positionSec": 0.71,
+      "completed": false,
+      "positionSec": 0.0,
       "favorite": false,
       "lastWatched": false
     },
     {
-      "key": "yt:WUGRoGirK6U",
-      "courseKeys": [
-        "course:推荐优先观看",
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "推荐优先观看",
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L011-价格行为学踏上交易之路1培养正确的交易理念如何开始学习wugrogirk6u",
+      "key": "dir:方方土视频课/推荐优先观看#L011-价格行为学踏上交易之路1培养正确的交易理念如何开始学习wugrogirk6u",
+      "resourceKey": "yt:WUGRoGirK6U",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】踏上交易之路(1)： 培养正确的交易理念 & 如何开始学习 [WUGRoGirK6U]",
       "durationMin": 20,
-      "completed": true,
-      "positionSec": 352.62,
+      "completed": false,
+      "positionSec": 0.0,
       "favorite": false,
       "lastWatched": false
     },
     {
-      "key": "yt:UxPkZ2IbZiA",
-      "courseKeys": [
-        "course:推荐优先观看"
-      ],
-      "courseTitles": [
-        "推荐优先观看"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L012-价格行为学边做边讲23追涨心爱的台积电9550es剥头皮990foapop1goq",
+      "key": "dir:方方土视频课/推荐优先观看#L012-价格行为学边做边讲23追涨心爱的台积电9550es剥头皮990foapop1goq",
+      "resourceKey": "yt:FOaPOP1GO_Q",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(23)： 追涨心爱的台积电！+$9550；ES剥头皮+$990 [FOaPOP1GO Q]",
+      "durationMin": 13,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L013-价格行为学边做边讲2215分钟利润回撤5000坚定持有最终盈利17100离场h1xzfibhomg",
+      "key": "dir:方方土视频课/推荐优先观看#L013-价格行为学边做边讲2215分钟利润回撤5000坚定持有最终盈利17100离场h1xzfibhomg",
+      "resourceKey": "yt:h1XzfIbhoMg",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(22)： 15分钟利润回撤$5000，坚定持有！最终盈利$17100离场 [h1XzfIbhoMg]",
+      "durationMin": 16,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L014-价格行为学边做边讲20标普期权日内小波段683125秒剥头皮990z3qwf7am7yc",
+      "key": "dir:方方土视频课/推荐优先观看#L014-价格行为学边做边讲20标普期权日内小波段683125秒剥头皮990z3qwf7am7yc",
+      "resourceKey": "yt:Z3qWF7Am7yc",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(20)： 标普期权日内，小波段+$6831；25秒剥头皮+$990 [Z3qWF7Am7yc]",
+      "durationMin": 19,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L015-价格行为学边做边讲19短期做空比特币超小仓位末日期权9009qykeyelokp0",
+      "key": "dir:方方土视频课/推荐优先观看#L015-价格行为学边做边讲19短期做空比特币超小仓位末日期权9009qykeyelokp0",
+      "resourceKey": "yt:qYKEyElOkp0",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(19)： 短期做空比特币，超小仓位末日期权+$9009 [qYKEyElOkp0]",
+      "durationMin": 22,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L016-价格行为学边做边讲18用期权追涨比特币9550m4dwphnk5x8",
+      "key": "dir:方方土视频课/推荐优先观看#L016-价格行为学边做边讲18用期权追涨比特币9550m4dwphnk5x8",
+      "resourceKey": "yt:M4dwPhNK5X8",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(18)： 用期权追涨比特币 +$9550 [M4dwPhNK5X8]",
+      "durationMin": 15,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L017-价格行为学正确的止损vs臭止损uxpkz2ibzia",
+      "key": "dir:方方土视频课/推荐优先观看#L017-价格行为学正确的止损vs臭止损uxpkz2ibzia",
+      "resourceKey": "yt:UxPkZ2IbZiA",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
       "title": "【价格行为学】正确的止损 VS. 臭止损 [UxPkZ2IbZiA]",
       "durationMin": 5,
       "completed": false,
@@ -3184,13 +2943,63 @@
       "lastWatched": false
     },
     {
-      "key": "yt:poI556Q4oc4",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L018-交易心理学洗心革面憎恨是更加强大的动力知耻而后勇诚实坦然地面对错误lbq3q3zogdo",
+      "key": "dir:方方土视频课/推荐优先观看#L018-交易心理学洗心革面憎恨是更加强大的动力知耻而后勇诚实坦然地面对错误lbq3q3zogdo",
+      "resourceKey": "yt:Lbq3q3ZogDo",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【交易心理学】洗心革面，憎恨是更加强大的动力；知耻而后勇，诚实坦然地面对错误 [Lbq3q3ZogDo]",
+      "durationMin": 11,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L019-价格行为学看对做不对交易者的强与弱nwmoenhwiw4",
+      "key": "dir:方方土视频课/推荐优先观看#L019-价格行为学看对做不对交易者的强与弱nwmoenhwiw4",
+      "resourceKey": "yt:NWMoEnhWiW4",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】看对，做不对？交易者的强与弱 [NWMoEnhWiW4]",
+      "durationMin": 13,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L020-价格行为学边做边讲13一个视频彻底搞懂震荡行情1im5cylvo",
+      "key": "dir:方方土视频课/推荐优先观看#L020-价格行为学边做边讲13一个视频彻底搞懂震荡行情1im5cylvo",
+      "resourceKey": "yt:1Im5C_y-LVo",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(13)： 一个视频彻底搞懂震荡行情 [1Im5C y LVo]",
+      "durationMin": 15,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/推荐优先观看#L021-价格行为学边做边讲10勇敢牛牛顺势追涨冲鸭dyejtrilrje",
+      "key": "dir:方方土视频课/推荐优先观看#L021-价格行为学边做边讲10勇敢牛牛顺势追涨冲鸭dyejtrilrje",
+      "resourceKey": "yt:DyejtRiLrJE",
+      "courseKey": "dir:方方土视频课/推荐优先观看",
+      "courseTitle": "推荐优先观看",
+      "title": "【价格行为学】边做边讲(10)：勇敢牛牛，顺势追涨！冲鸭~~ [DyejtRiLrJE]",
+      "durationMin": 20,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/教学直播回放#L000-直播讲一讲期权poi556q4oc4",
+      "key": "dir:方方土视频课/教学直播回放#L000-直播讲一讲期权poi556q4oc4",
+      "resourceKey": "yt:poI556Q4oc4",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "直播讲一讲期权 [poI556Q4oc4]",
       "durationMin": 185,
       "completed": false,
@@ -3199,13 +3008,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:izmmx7ubWik",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L001-价格行为学直播讲解albrooks视频课市场周期izmmx7ubwik",
+      "key": "dir:方方土视频课/教学直播回放#L001-价格行为学直播讲解albrooks视频课市场周期izmmx7ubwik",
+      "resourceKey": "yt:izmmx7ubWik",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】直播讲解Al Brooks视频课——市场周期 [izmmx7ubWik]",
       "durationMin": 176,
       "completed": false,
@@ -3214,13 +3021,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:AGbi8BwJPew",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L002-价格行为学直播讲解albrooks视频课交易心理学agbi8bwjpew",
+      "key": "dir:方方土视频课/教学直播回放#L002-价格行为学直播讲解albrooks视频课交易心理学agbi8bwjpew",
+      "resourceKey": "yt:AGbi8BwJPew",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】直播讲解Al Brooks视频课——交易心理学 [AGbi8BwJPew]",
       "durationMin": 188,
       "completed": false,
@@ -3229,13 +3034,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:ipxNlswN0g0",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L003-价格行为学答疑成为职业交易员的前提条件ipxnlswn0g0",
+      "key": "dir:方方土视频课/教学直播回放#L003-价格行为学答疑成为职业交易员的前提条件ipxnlswn0g0",
+      "resourceKey": "yt:ipxNlswN0g0",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】答疑；成为职业交易员的前提条件 [ipxNlswN0g0]",
       "durationMin": 175,
       "completed": false,
@@ -3244,13 +3047,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:Oa27RvUbLiY",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L004-价格行为学早盘交易策略特辑美国时段比特币等品种与股指的相关性oa27rvubliy",
+      "key": "dir:方方土视频课/教学直播回放#L004-价格行为学早盘交易策略特辑美国时段比特币等品种与股指的相关性oa27rvubliy",
+      "resourceKey": "yt:Oa27RvUbLiY",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】早盘交易策略特辑：美国时段，比特币等品种与股指的相关性 [Oa27RvUbLiY]",
       "durationMin": 180,
       "completed": false,
@@ -3259,13 +3060,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:0TUCqF7eAVg",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L005-价格行为学albrooks视频课精讲背景和信号回调和数k线0tucqf7eavg",
+      "key": "dir:方方土视频课/教学直播回放#L005-价格行为学albrooks视频课精讲背景和信号回调和数k线0tucqf7eavg",
+      "resourceKey": "yt:0TUCqF7eAVg",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】Al Brooks视频课精讲：背景和信号；回调和数K线 [0TUCqF7eAVg]",
       "durationMin": 214,
       "completed": false,
@@ -3274,13 +3073,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:4h5j1R4cPfI",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L006-价格行为学如何交易单边趋势a股下周开盘制定交易计划4h5j1r4cpfi",
+      "key": "dir:方方土视频课/教学直播回放#L006-价格行为学如何交易单边趋势a股下周开盘制定交易计划4h5j1r4cpfi",
+      "resourceKey": "yt:4h5j1R4cPfI",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】如何交易单边趋势？A股下周开盘，制定交易计划！ [4h5j1R4cPfI]",
       "durationMin": 202,
       "completed": false,
@@ -3289,13 +3086,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:K9UrT8PfCiw",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L007-价格行为学标普股指期货香港恒生指数沪深300k9urt8pfciw",
+      "key": "dir:方方土视频课/教学直播回放#L007-价格行为学标普股指期货香港恒生指数沪深300k9urt8pfciw",
+      "resourceKey": "yt:K9UrT8PfCiw",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】标普股指期货，香港恒生指数，沪深300 [K9UrT8PfCiw]",
       "durationMin": 165,
       "completed": false,
@@ -3304,13 +3099,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:YKvyQ0HAvMs",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L008-价格行为学讲解albrooks视频课实盘直播内容两个重要的价格决定第三个重要的价格ykvyq0havms",
+      "key": "dir:方方土视频课/教学直播回放#L008-价格行为学讲解albrooks视频课实盘直播内容两个重要的价格决定第三个重要的价格ykvyq0havms",
+      "resourceKey": "yt:YKvyQ0HAvMs",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】讲解Al Brooks视频课&实盘直播内容：两个重要的价格，决定第三个重要的价格 [YKvyQ0HAvMs]",
       "durationMin": 162,
       "completed": false,
@@ -3319,13 +3112,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:hDnASj_jXsk",
-      "courseKeys": [
-        "course:教学直播回放"
-      ],
-      "courseTitles": [
-        "教学直播回放"
-      ],
+      "lessonKey": "dir:方方土视频课/教学直播回放#L009-价格行为学如何识别抢购高潮结合期权策略稳中求胜hdnasjjxsk",
+      "key": "dir:方方土视频课/教学直播回放#L009-价格行为学如何识别抢购高潮结合期权策略稳中求胜hdnasjjxsk",
+      "resourceKey": "yt:hDnASj_jXsk",
+      "courseKey": "dir:方方土视频课/教学直播回放",
+      "courseTitle": "教学直播回放",
       "title": "【价格行为学】如何识别抢购高潮？结合期权策略，稳中求胜！ [hDnASj jXsk]",
       "durationMin": 121,
       "completed": false,
@@ -3334,13 +3125,24 @@
       "lastWatched": false
     },
     {
-      "key": "yt:xKB_ZrYMRD4",
-      "courseKeys": [
-        "course:新手入门踏上交易之路"
-      ],
-      "courseTitles": [
-        "新手入门-踏上交易之路"
-      ],
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L000-价格行为学踏上交易之路1培养正确的交易理念如何开始学习wugrogirk6u",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L000-价格行为学踏上交易之路1培养正确的交易理念如何开始学习wugrogirk6u",
+      "resourceKey": "yt:WUGRoGirK6U",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(1)： 培养正确的交易理念 & 如何开始学习 [WUGRoGirK6U]",
+      "durationMin": 20,
+      "completed": true,
+      "positionSec": 352.62,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L001-价格行为学踏上交易之路2市场基础知识介绍xkbzrymrd4",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L001-价格行为学踏上交易之路2市场基础知识介绍xkbzrymrd4",
+      "resourceKey": "yt:xKB_ZrYMRD4",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
       "title": "【价格行为学】踏上交易之路(2)： 市场基础知识介绍 [xKB ZrYMRD4]",
       "durationMin": 30,
       "completed": true,
@@ -3349,13 +3151,193 @@
       "lastWatched": false
     },
     {
-      "key": "yt:uVaULZIEH3A",
-      "courseKeys": [
-        "course:早盘交易策略"
-      ],
-      "courseTitles": [
-        "早盘交易策略"
-      ],
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L002-价格行为学踏上交易之路3止损上gaju8mhzzee",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L002-价格行为学踏上交易之路3止损上gaju8mhzzee",
+      "resourceKey": "yt:GAju8MHzZEE",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(3)： 止损(上) [GAju8MHzZEE]",
+      "durationMin": 32,
+      "completed": true,
+      "positionSec": 0.71,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L003-价格行为学踏上交易之路4止损中超级干货a3xbfmsrc0e",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L003-价格行为学踏上交易之路4止损中超级干货a3xbfmsrc0e",
+      "resourceKey": "yt:a3XBfMSRC0E",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(4)： 止损(中) —— 超级干货 [a3XBfMSRC0E]",
+      "durationMin": 54,
+      "completed": true,
+      "positionSec": 3.7,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L004-价格行为学踏上交易之路5仓位管理v0za4bdlte0",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L004-价格行为学踏上交易之路5仓位管理v0za4bdlte0",
+      "resourceKey": "yt:V0za4BdLtE0",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(5)： 仓位管理 [V0za4BdLtE0]",
+      "durationMin": 36,
+      "completed": true,
+      "positionSec": 1.45,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L005-价格行为学踏上交易之路6止损下1小时全程干货ibdmswiyurq",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L005-价格行为学踏上交易之路6止损下1小时全程干货ibdmswiyurq",
+      "resourceKey": "yt:iBdMSwiyuRQ",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(6)： 止损(下)——1小时全程干货 [iBdMSwiyuRQ]",
+      "durationMin": 66,
+      "completed": false,
+      "positionSec": 1.33,
+      "favorite": false,
+      "lastWatched": true
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L006-价格行为学踏上交易之路7各类订单及其用法bjn19ks8ec",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L006-价格行为学踏上交易之路7各类订单及其用法bjn19ks8ec",
+      "resourceKey": "yt:BjN19kS-8ec",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(7)： 各类订单及其用法 [BjN19kS 8ec]",
+      "durationMin": 43,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L007-价格行为学踏上交易之路8杜绝大亏的入场规则nfkiwghqpsa",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L007-价格行为学踏上交易之路8杜绝大亏的入场规则nfkiwghqpsa",
+      "resourceKey": "yt:nFKiwGHqpsA",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(8)： 杜绝大亏的入场规则 [nFKiwGHqpsA]",
+      "durationMin": 48,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L008-价格行为学踏上交易之路9小账户实验变大的正确理念一周交易明细e9pukhyirs",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L008-价格行为学踏上交易之路9小账户实验变大的正确理念一周交易明细e9pukhyirs",
+      "resourceKey": "yt:E9PuK_HYIrs",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】踏上交易之路(9)： 小账户实验，变大的正确理念，一周交易明细 [E9PuK HYIrs]",
+      "durationMin": 18,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/新手入门踏上交易之路#L009-价格行为学本月中国商品期货账户25风险控制评分97总结与回顾dscrgkyru1m",
+      "key": "dir:方方土视频课/新手入门踏上交易之路#L009-价格行为学本月中国商品期货账户25风险控制评分97总结与回顾dscrgkyru1m",
+      "resourceKey": "yt:DscrGKyRU1M",
+      "courseKey": "dir:方方土视频课/新手入门踏上交易之路",
+      "courseTitle": "新手入门-踏上交易之路",
+      "title": "【价格行为学】本月中国商品期货账户+25%，风险控制评分97，总结与回顾 [DscrGKyRU1M]",
+      "durationMin": 13,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/早盘交易策略#L000-价格行为学早盘交易策略1早盘的重要性概率统计1fhd9ycbc5y",
+      "key": "dir:方方土视频课/早盘交易策略#L000-价格行为学早盘交易策略1早盘的重要性概率统计1fhd9ycbc5y",
+      "resourceKey": "yt:1fHd9Ycbc5Y",
+      "courseKey": "dir:方方土视频课/早盘交易策略",
+      "courseTitle": "早盘交易策略",
+      "title": "【价格行为学】早盘交易策略(1)： 早盘的重要性&概率统计 [1fHd9Ycbc5Y]",
+      "durationMin": 26,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/早盘交易策略#L001-价格行为学早盘交易策略2breakoutmode突破模式q5qlicxvq8",
+      "key": "dir:方方土视频课/早盘交易策略#L001-价格行为学早盘交易策略2breakoutmode突破模式q5qlicxvq8",
+      "resourceKey": "yt:Q5QlicXvq_8",
+      "courseKey": "dir:方方土视频课/早盘交易策略",
+      "courseTitle": "早盘交易策略",
+      "title": "【价格行为学】早盘交易策略(2)： Breakout Mode — 突破模式 [Q5QlicXvq 8]",
+      "durationMin": 19,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/早盘交易策略#L002-价格行为学早盘交易策略3高开和低开的常见走势z36zdysimjw",
+      "key": "dir:方方土视频课/早盘交易策略#L002-价格行为学早盘交易策略3高开和低开的常见走势z36zdysimjw",
+      "resourceKey": "yt:z36zDYsimjw",
+      "courseKey": "dir:方方土视频课/早盘交易策略",
+      "courseTitle": "早盘交易策略",
+      "title": "【价格行为学】早盘交易策略(3)： 高开和低开的常见走势 [z36zDYsimjw]",
+      "durationMin": 30,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/早盘交易策略#L003-价格行为学早盘交易策略4突破失败后的反转qwnaatdzvwq",
+      "key": "dir:方方土视频课/早盘交易策略#L003-价格行为学早盘交易策略4突破失败后的反转qwnaatdzvwq",
+      "resourceKey": "yt:QwnAatdZvWQ",
+      "courseKey": "dir:方方土视频课/早盘交易策略",
+      "courseTitle": "早盘交易策略",
+      "title": "【价格行为学】早盘交易策略(4)： 突破失败后的反转 [QwnAatdZvWQ]",
+      "durationMin": 19,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/早盘交易策略#L004-价格行为学早盘交易策略590分钟定理6nkhlewwqxs",
+      "key": "dir:方方土视频课/早盘交易策略#L004-价格行为学早盘交易策略590分钟定理6nkhlewwqxs",
+      "resourceKey": "yt:6nKHlEWWqXs",
+      "courseKey": "dir:方方土视频课/早盘交易策略",
+      "courseTitle": "早盘交易策略",
+      "title": "【价格行为学】早盘交易策略(5)： 90分钟定理 [6nKHlEWWqXs]",
+      "durationMin": 26,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/早盘交易策略#L005-价格行为学关于早盘追涨1月9号10号标普实盘分析dbjexqsppbg",
+      "key": "dir:方方土视频课/早盘交易策略#L005-价格行为学关于早盘追涨1月9号10号标普实盘分析dbjexqsppbg",
+      "resourceKey": "yt:dBjexqSPPbg",
+      "courseKey": "dir:方方土视频课/早盘交易策略",
+      "courseTitle": "早盘交易策略",
+      "title": "【价格行为学】关于早盘追涨。1月9号&10号标普实盘分析 [dBjexqSPPbg]",
+      "durationMin": 27,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/早盘交易策略#L006-价格行为学各品种在美盘时段的早盘策略比特币外汇黄金原油uvaulzieh3a",
+      "key": "dir:方方土视频课/早盘交易策略#L006-价格行为学各品种在美盘时段的早盘策略比特币外汇黄金原油uvaulzieh3a",
+      "resourceKey": "yt:uVaULZIEH3A",
+      "courseKey": "dir:方方土视频课/早盘交易策略",
+      "courseTitle": "早盘交易策略",
       "title": "【价格行为学】各品种在美盘时段的早盘策略#比特币 #外汇 #黄金 #原油 [uVaULZIEH3A]",
       "durationMin": 30,
       "completed": false,
@@ -3364,13 +3346,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:P5fXpYS8xnA",
-      "courseKeys": [
-        "course:期权补充课"
-      ],
-      "courseTitles": [
-        "期权补充课"
-      ],
+      "lessonKey": "dir:方方土视频课/期权补充课#L000-期权小知识网红小盘股又作妖了做市商是如何影响市场价格的p5fxpys8xna",
+      "key": "dir:方方土视频课/期权补充课#L000-期权小知识网红小盘股又作妖了做市商是如何影响市场价格的p5fxpys8xna",
+      "resourceKey": "yt:P5fXpYS8xnA",
+      "courseKey": "dir:方方土视频课/期权补充课",
+      "courseTitle": "期权补充课",
       "title": "【期权小知识】网红小盘股又作妖了？做市商是如何影响市场价格的 [P5fXpYS8xnA]",
       "durationMin": 9,
       "completed": false,
@@ -3379,13 +3359,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:eXhlzJIw0Fw",
-      "courseKeys": [
-        "course:期权补充课"
-      ],
-      "courseTitles": [
-        "期权补充课"
-      ],
+      "lessonKey": "dir:方方土视频课/期权补充课#L001-期权系列直播讲座精华1流动性免费筛选工具exhlzjiw0fw",
+      "key": "dir:方方土视频课/期权补充课#L001-期权系列直播讲座精华1流动性免费筛选工具exhlzjiw0fw",
+      "resourceKey": "yt:eXhlzJIw0Fw",
+      "courseKey": "dir:方方土视频课/期权补充课",
+      "courseTitle": "期权补充课",
       "title": "【期权系列】直播讲座精华(1)： 流动性&免费筛选工具 [eXhlzJIw0Fw]",
       "durationMin": 8,
       "completed": false,
@@ -3394,13 +3372,154 @@
       "lastWatched": false
     },
     {
-      "key": "yt:KiShAktZEV4",
-      "courseKeys": [
-        "course:观众成交记录与答疑"
-      ],
-      "courseTitles": [
-        "观众成交记录与答疑"
-      ],
+      "lessonKey": "dir:方方土视频课/止盈目标位#L000-价格行为学止盈目标位1measuredmovexywlrntqcuu",
+      "key": "dir:方方土视频课/止盈目标位#L000-价格行为学止盈目标位1measuredmovexywlrntqcuu",
+      "resourceKey": "yt:xYwLrNTqCUU",
+      "courseKey": "dir:方方土视频课/止盈目标位",
+      "courseTitle": "止盈目标位",
+      "title": "【价格行为学】止盈目标位(1)： Measured Move [xYwLrNTqCUU]",
+      "durationMin": 18,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/止盈目标位#L001-价格行为学止盈目标位2实际风险实际盈亏比actualriskntx8hzfcnks",
+      "key": "dir:方方土视频课/止盈目标位#L001-价格行为学止盈目标位2实际风险实际盈亏比actualriskntx8hzfcnks",
+      "resourceKey": "yt:nTX8hZFCNKs",
+      "courseKey": "dir:方方土视频课/止盈目标位",
+      "courseTitle": "止盈目标位",
+      "title": "【价格行为学】止盈目标位(2)： 实际风险 & 实际盈亏比 Actual Risk [nTX8hZFCNKs]",
+      "durationMin": 12,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/突破专题#L000-价格行为学突破专题1假突破152osfulas",
+      "key": "dir:方方土视频课/突破专题#L000-价格行为学突破专题1假突破152osfulas",
+      "resourceKey": "yt:152osf_ULas",
+      "courseKey": "dir:方方土视频课/突破专题",
+      "courseTitle": "突破专题",
+      "title": "【价格行为学】突破专题(1)： 假突破 [152osf ULas]",
+      "durationMin": 26,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/突破专题#L001-价格行为学突破专题2真突破4i8bmw1yrbk",
+      "key": "dir:方方土视频课/突破专题#L001-价格行为学突破专题2真突破4i8bmw1yrbk",
+      "resourceKey": "yt:4I8bMW1Yrbk",
+      "courseKey": "dir:方方土视频课/突破专题",
+      "courseTitle": "突破专题",
+      "title": "【价格行为学】突破专题(2)： 真突破 [4I8bMW1Yrbk]",
+      "durationMin": 15,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/突破专题#L002-价格行为学突破专题3第二段陷阱2ndlegtraphqdrpsils",
+      "key": "dir:方方土视频课/突破专题#L002-价格行为学突破专题3第二段陷阱2ndlegtraphqdrpsils",
+      "resourceKey": "yt:h-QdRPsIL-s",
+      "courseKey": "dir:方方土视频课/突破专题",
+      "courseTitle": "突破专题",
+      "title": "【价格行为学】突破专题(3)： 第二段陷阱 2nd Leg Trap [h QdRPsIL s]",
+      "durationMin": 21,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/突破专题#L003-价格行为学突破专题4突破回测breakouttesthkte6odgobc",
+      "key": "dir:方方土视频课/突破专题#L003-价格行为学突破专题4突破回测breakouttesthkte6odgobc",
+      "resourceKey": "yt:hkTe6ODgoBc",
+      "courseKey": "dir:方方土视频课/突破专题",
+      "courseTitle": "突破专题",
+      "title": "【价格行为学】突破专题(4)： 突破回测 Breakout Test [hkTe6ODgoBc]",
+      "durationMin": 14,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/突破专题#L004-价格行为学突破专题5surprisebars惊喜k线新手常见错误deryktkghw",
+      "key": "dir:方方土视频课/突破专题#L004-价格行为学突破专题5surprisebars惊喜k线新手常见错误deryktkghw",
+      "resourceKey": "yt:DERyktKgh_w",
+      "courseKey": "dir:方方土视频课/突破专题",
+      "courseTitle": "突破专题",
+      "title": "【价格行为学】突破专题(5)： Surprise Bars 惊喜K线 & 新手常见错误 [DERyktKgh w]",
+      "durationMin": 13,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/缺口专题#L000-价格行为学缺口的应用2月5号标普实盘复盘rlpemboteu",
+      "key": "dir:方方土视频课/缺口专题#L000-价格行为学缺口的应用2月5号标普实盘复盘rlpemboteu",
+      "resourceKey": "yt:R_lPEMBoTEU",
+      "courseKey": "dir:方方土视频课/缺口专题",
+      "courseTitle": "缺口专题",
+      "title": "【价格行为学】缺口的应用。2月5号标普实盘&复盘 [r lPEMBoTEU]",
+      "durationMin": 34,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/缺口专题#L001-价格行为学中高级课程缺口1b9rcf6aao4",
+      "key": "dir:方方土视频课/缺口专题#L001-价格行为学中高级课程缺口1b9rcf6aao4",
+      "resourceKey": "yt:B9RCf6aAO-4",
+      "courseKey": "dir:方方土视频课/缺口专题",
+      "courseTitle": "缺口专题",
+      "title": "【价格行为学】中高级课程： 缺口(1) [B9RCf6aAO 4]",
+      "durationMin": 32,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/缺口专题#L002-价格行为学缺口跳空实体判断趋势强弱1月24号标普实盘复盘qifmdbtbvo",
+      "key": "dir:方方土视频课/缺口专题#L002-价格行为学缺口跳空实体判断趋势强弱1月24号标普实盘复盘qifmdbtbvo",
+      "resourceKey": "yt:QiF-MDbtBVo",
+      "courseKey": "dir:方方土视频课/缺口专题",
+      "courseTitle": "缺口专题",
+      "title": "【价格行为学】缺口(跳空、实体)，判断趋势强弱。1月24号标普实盘&复盘 [QiF MDbtBVo]",
+      "durationMin": 23,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/缺口专题#L003-价格行为学两倍盈亏比九倍3月19号es股指期货详细复盘xwxxumicp1s",
+      "key": "dir:方方土视频课/缺口专题#L003-价格行为学两倍盈亏比九倍3月19号es股指期货详细复盘xwxxumicp1s",
+      "resourceKey": "yt:XWXxUMICP1s",
+      "courseKey": "dir:方方土视频课/缺口专题",
+      "courseTitle": "缺口专题",
+      "title": "【价格行为学】两倍盈亏比？九倍！3月19号ES股指期货详细复盘 [XWXxUMICP1s]",
+      "durationMin": 35,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/观众成交记录与答疑#L000-价格行为学观众成交记录分析答疑kishaktzev4",
+      "key": "dir:方方土视频课/观众成交记录与答疑#L000-价格行为学观众成交记录分析答疑kishaktzev4",
+      "resourceKey": "yt:KiShAktZEV4",
+      "courseKey": "dir:方方土视频课/观众成交记录与答疑",
+      "courseTitle": "观众成交记录与答疑",
       "title": "【价格行为学】观众成交记录分析&答疑 [KiShAktZEV4]",
       "durationMin": 27,
       "completed": false,
@@ -3409,13 +3528,11 @@
       "lastWatched": false
     },
     {
-      "key": "yt:_bvOxjfZMgg",
-      "courseKeys": [
-        "course:观众成交记录与答疑"
-      ],
-      "courseTitles": [
-        "观众成交记录与答疑"
-      ],
+      "lessonKey": "dir:方方土视频课/观众成交记录与答疑#L001-价格行为学观众成交记录分析答疑2bvoxjfzmgg",
+      "key": "dir:方方土视频课/观众成交记录与答疑#L001-价格行为学观众成交记录分析答疑2bvoxjfzmgg",
+      "resourceKey": "yt:_bvOxjfZMgg",
+      "courseKey": "dir:方方土视频课/观众成交记录与答疑",
+      "courseTitle": "观众成交记录与答疑",
       "title": "【价格行为学】观众成交记录分析&答疑(2) [ bvOxjfZMgg]",
       "durationMin": 30,
       "completed": false,
@@ -3424,15 +3541,819 @@
       "lastWatched": false
     },
     {
-      "key": "yt:olMrXR1v81M",
-      "courseKeys": [
-        "course:观众成交记录与答疑"
-      ],
-      "courseTitles": [
-        "观众成交记录与答疑"
-      ],
+      "lessonKey": "dir:方方土视频课/观众成交记录与答疑#L002-价格行为学答疑3背景信号kkw3zgw96sae",
+      "key": "dir:方方土视频课/观众成交记录与答疑#L002-价格行为学答疑3背景信号kkw3zgw96sae",
+      "resourceKey": "yt:kW3zGw96SaE",
+      "courseKey": "dir:方方土视频课/观众成交记录与答疑",
+      "courseTitle": "观众成交记录与答疑",
+      "title": "【价格行为学】答疑(3)： 背景&信号k [kW3zGw96SaE]",
+      "durationMin": 27,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:方方土视频课/观众成交记录与答疑#L003-价格行为学答疑4市场周期期权胜率盈亏比olmrxr1v81m",
+      "key": "dir:方方土视频课/观众成交记录与答疑#L003-价格行为学答疑4市场周期期权胜率盈亏比olmrxr1v81m",
+      "resourceKey": "yt:olMrXR1v81M",
+      "courseKey": "dir:方方土视频课/观众成交记录与答疑",
+      "courseTitle": "观众成交记录与答疑",
       "title": "【价格行为学】答疑(4)： #市场周期 #期权 #胜率&盈亏比 [olMrXR1v81M]",
       "durationMin": 37,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/01尽职调查操作指南#L000-第01讲揭开尽职调查的面纱",
+      "key": "dir:尽职调查入门到精通/01尽职调查操作指南#L000-第01讲揭开尽职调查的面纱",
+      "resourceKey": "file:视频/第01讲揭开尽职调查的面纱",
+      "courseKey": "dir:尽职调查入门到精通/01尽职调查操作指南",
+      "courseTitle": "尽职调查操作指南",
+      "title": "第01讲 揭开尽职调查的面纱",
+      "durationMin": 65,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/01尽职调查操作指南#L001-第02讲如何做好尽职调查",
+      "key": "dir:尽职调查入门到精通/01尽职调查操作指南#L001-第02讲如何做好尽职调查",
+      "resourceKey": "file:视频/第02讲如何做好尽职调查",
+      "courseKey": "dir:尽职调查入门到精通/01尽职调查操作指南",
+      "courseTitle": "尽职调查操作指南",
+      "title": "第02讲 如何做好尽职调查",
+      "durationMin": 60,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/02尽职调查关键点及案例解析#L000-尽职调查关键点及案例分析一",
+      "key": "dir:尽职调查入门到精通/02尽职调查关键点及案例解析#L000-尽职调查关键点及案例分析一",
+      "resourceKey": "file:视频/尽职调查关键点及案例分析一",
+      "courseKey": "dir:尽职调查入门到精通/02尽职调查关键点及案例解析",
+      "courseTitle": "尽职调查关键点及案例解析",
+      "title": "尽职调查关键点及案例分析（一）",
+      "durationMin": 60,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/02尽职调查关键点及案例解析#L001-尽职调查关键点及案例分析二",
+      "key": "dir:尽职调查入门到精通/02尽职调查关键点及案例解析#L001-尽职调查关键点及案例分析二",
+      "resourceKey": "file:视频/尽职调查关键点及案例分析二",
+      "courseKey": "dir:尽职调查入门到精通/02尽职调查关键点及案例解析",
+      "courseTitle": "尽职调查关键点及案例解析",
+      "title": "尽职调查关键点及案例分析（二）",
+      "durationMin": 63,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L000-第01课全面认识尽职调查",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L000-第01课全面认识尽职调查",
+      "resourceKey": "file:视频/第01课全面认识尽职调查",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第01课 全面认识尽职调查",
+      "durationMin": 41,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L001-第02课商业尽职调查要点1",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L001-第02课商业尽职调查要点1",
+      "resourceKey": "file:视频/第02课商业尽职调查要点1",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第02课 商业尽职调查要点 (1)",
+      "durationMin": 36,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L002-第03课商业尽职调查要点2",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L002-第03课商业尽职调查要点2",
+      "resourceKey": "file:视频/第03课商业尽职调查要点2",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第03课 商业尽职调查要点 (2)",
+      "durationMin": 39,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L003-第04课商业尽职调查总结",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L003-第04课商业尽职调查总结",
+      "resourceKey": "file:视频/第04课商业尽职调查总结",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第04课 商业尽职调查总结",
+      "durationMin": 34,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L004-第05课财务尽职调查要点",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L004-第05课财务尽职调查要点",
+      "resourceKey": "file:视频/第05课财务尽职调查要点",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第05课 财务尽职调查要点",
+      "durationMin": 51,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L005-第06课潜在财务风险尽调分析",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L005-第06课潜在财务风险尽调分析",
+      "resourceKey": "file:视频/第06课潜在财务风险尽调分析",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第06课 潜在财务风险尽调分析",
+      "durationMin": 43,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L006-第07课财务尽调与ipo业绩造假分析",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L006-第07课财务尽调与ipo业绩造假分析",
+      "resourceKey": "file:视频/第07课财务尽调与ipo业绩造假分析",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第07课 财务尽调与IPO业绩造假分析",
+      "durationMin": 42,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L007-第08课研究员财务尽职调查调研",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L007-第08课研究员财务尽职调查调研",
+      "resourceKey": "file:视频/第08课研究员财务尽职调查调研",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第08课 研究员财务尽职调查（调研）",
+      "durationMin": 48,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L008-第09课法律尽调解开公司密码的钥匙",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L008-第09课法律尽调解开公司密码的钥匙",
+      "resourceKey": "file:视频/第09课法律尽调解开公司密码的钥匙",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第09课 法律尽调-解开公司密码的钥匙",
+      "durationMin": 39,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L009-第10课法律尽调要关注的信息与资料",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L009-第10课法律尽调要关注的信息与资料",
+      "resourceKey": "file:视频/第10课法律尽调要关注的信息与资料",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第10课 法律尽调-要关注的信息与资料",
+      "durationMin": 40,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L010-第11课法律尽调主要内容与常见问题",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L010-第11课法律尽调主要内容与常见问题",
+      "resourceKey": "file:视频/第11课法律尽调主要内容与常见问题",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第11课 法律尽调-主要内容与常见问题",
+      "durationMin": 43,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L011-第12课尽职调查要点总结",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L011-第12课尽职调查要点总结",
+      "resourceKey": "file:视频/第12课尽职调查要点总结",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第12课 尽职调查要点总结",
+      "durationMin": 28,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/03投融资尽职调查#L012-第13课尽调报告撰写注意事项",
+      "key": "dir:尽职调查入门到精通/03投融资尽职调查#L012-第13课尽调报告撰写注意事项",
+      "resourceKey": "file:视频/第13课尽调报告撰写注意事项",
+      "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
+      "courseTitle": "投融资尽职调查",
+      "title": "第13课 尽调报告撰写注意事项",
+      "durationMin": 47,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L000-股权尽职调查概述",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L000-股权尽职调查概述",
+      "resourceKey": "file:视频/股权尽职调查概述",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "股权尽职调查概述",
+      "durationMin": 43,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L001-商业尽职调查一",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L001-商业尽职调查一",
+      "resourceKey": "file:视频/商业尽职调查一",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "商业尽职调查（一）",
+      "durationMin": 41,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L002-商业尽职调查二",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L002-商业尽职调查二",
+      "resourceKey": "file:视频/商业尽职调查二",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "商业尽职调查（二）",
+      "durationMin": 41,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L003-商业尽职调查三",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L003-商业尽职调查三",
+      "resourceKey": "file:视频/商业尽职调查三",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "商业尽职调查（三）",
+      "durationMin": 42,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L004-商业尽职调查四",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L004-商业尽职调查四",
+      "resourceKey": "file:视频/商业尽职调查四",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "商业尽职调查（四）",
+      "durationMin": 42,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L005-财务尽职调查一",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L005-财务尽职调查一",
+      "resourceKey": "file:视频/财务尽职调查一",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "财务尽职调查（一）",
+      "durationMin": 39,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L006-财务尽职调查二",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L006-财务尽职调查二",
+      "resourceKey": "file:视频/财务尽职调查二",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "财务尽职调查（二）",
+      "durationMin": 41,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L007-法律尽职调查一",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L007-法律尽职调查一",
+      "resourceKey": "file:视频/法律尽职调查一",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "法律尽职调查（一）",
+      "durationMin": 35,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L008-法律尽职调查二",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L008-法律尽职调查二",
+      "resourceKey": "file:视频/法律尽职调查二",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "法律尽职调查（二）",
+      "durationMin": 41,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L009-ipo上市尽职调查一",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L009-ipo上市尽职调查一",
+      "resourceKey": "file:视频/ipo上市尽职调查一",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "IPO上市尽职调查（一）",
+      "durationMin": 41,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L010-ipo上市尽职调查二",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L010-ipo上市尽职调查二",
+      "resourceKey": "file:视频/ipo上市尽职调查二",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "IPO上市尽职调查（二）",
+      "durationMin": 46,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L011-并购重组尽职调查",
+      "key": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L011-并购重组尽职调查",
+      "resourceKey": "file:视频/并购重组尽职调查",
+      "courseKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析",
+      "courseTitle": "尽职调查实务案例解析",
+      "title": "并购重组尽职调查",
+      "durationMin": 43,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L000-第一讲ipo尽职调查审核理念",
+      "key": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L000-第一讲ipo尽职调查审核理念",
+      "resourceKey": "file:视频/第一讲ipo尽职调查审核理念",
+      "courseKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题",
+      "courseTitle": "IPO尽职调查实务专题",
+      "title": "第一讲 IPO尽职调查审核理念",
+      "durationMin": 24,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L001-第二讲尽调特别关注及被否原因分析",
+      "key": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L001-第二讲尽调特别关注及被否原因分析",
+      "resourceKey": "file:视频/第二讲尽调特别关注及被否原因分析",
+      "courseKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题",
+      "courseTitle": "IPO尽职调查实务专题",
+      "title": "第二讲 尽调特别关注及被否原因分析",
+      "durationMin": 81,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L002-第三讲持续盈利能力尽调关注要点",
+      "key": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L002-第三讲持续盈利能力尽调关注要点",
+      "resourceKey": "file:视频/第三讲持续盈利能力尽调关注要点",
+      "courseKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题",
+      "courseTitle": "IPO尽职调查实务专题",
+      "title": "第三讲 持续盈利能力尽调关注要点",
+      "durationMin": 44,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L003-第四节如何判断持续盈利能力",
+      "key": "dir:尽职调查入门到精通/05ipo尽职调查实务专题#L003-第四节如何判断持续盈利能力",
+      "resourceKey": "file:视频/第四节如何判断持续盈利能力",
+      "courseKey": "dir:尽职调查入门到精通/05ipo尽职调查实务专题",
+      "courseTitle": "IPO尽职调查实务专题",
+      "title": "第四节 如何判断持续盈利能力",
+      "durationMin": 53,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/06并购交易法律要点解析#L000-并购律师交易结构的23操作模式",
+      "key": "dir:尽职调查入门到精通/06并购交易法律要点解析#L000-并购律师交易结构的23操作模式",
+      "resourceKey": "file:视频/并购律师交易结构的23操作模式",
+      "courseKey": "dir:尽职调查入门到精通/06并购交易法律要点解析",
+      "courseTitle": "并购交易法律要点解析",
+      "title": "并购律师交易结构的2＋3操作模式",
+      "durationMin": 58,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/06并购交易法律要点解析#L001-并购交易的尽职调查工作",
+      "key": "dir:尽职调查入门到精通/06并购交易法律要点解析#L001-并购交易的尽职调查工作",
+      "resourceKey": "file:视频/并购交易的尽职调查工作",
+      "courseKey": "dir:尽职调查入门到精通/06并购交易法律要点解析",
+      "courseTitle": "并购交易法律要点解析",
+      "title": "并购交易的尽职调查工作",
+      "durationMin": 60,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/06并购交易法律要点解析#L002-并购交易的交易文件起草与谈判",
+      "key": "dir:尽职调查入门到精通/06并购交易法律要点解析#L002-并购交易的交易文件起草与谈判",
+      "resourceKey": "file:视频/并购交易的交易文件起草与谈判",
+      "courseKey": "dir:尽职调查入门到精通/06并购交易法律要点解析",
+      "courseTitle": "并购交易法律要点解析",
+      "title": "并购交易的交易文件起草与谈判",
+      "durationMin": 53,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/06并购交易法律要点解析#L003-并购交易的最后步骤交割环节操作",
+      "key": "dir:尽职调查入门到精通/06并购交易法律要点解析#L003-并购交易的最后步骤交割环节操作",
+      "resourceKey": "file:视频/并购交易的最后步骤交割环节操作",
+      "courseKey": "dir:尽职调查入门到精通/06并购交易法律要点解析",
+      "courseTitle": "并购交易法律要点解析",
+      "title": "并购交易的最后步骤交割环节操作",
+      "durationMin": 42,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/07基础设施并购尽调专题#L000-基础设施项目并购尽职调查一",
+      "key": "dir:尽职调查入门到精通/07基础设施并购尽调专题#L000-基础设施项目并购尽职调查一",
+      "resourceKey": "file:视频/基础设施项目并购尽职调查一",
+      "courseKey": "dir:尽职调查入门到精通/07基础设施并购尽调专题",
+      "courseTitle": "基础设施并购尽调专题",
+      "title": "基础设施项目并购尽职调查一",
+      "durationMin": 53,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/07基础设施并购尽调专题#L001-基础设施项目并购尽职调查二",
+      "key": "dir:尽职调查入门到精通/07基础设施并购尽调专题#L001-基础设施项目并购尽职调查二",
+      "resourceKey": "file:视频/基础设施项目并购尽职调查二",
+      "courseKey": "dir:尽职调查入门到精通/07基础设施并购尽调专题",
+      "courseTitle": "基础设施并购尽调专题",
+      "title": "基础设施项目并购尽职调查二",
+      "durationMin": 57,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/07基础设施并购尽调专题#L002-基础设施项目并购尽职调查三",
+      "key": "dir:尽职调查入门到精通/07基础设施并购尽调专题#L002-基础设施项目并购尽职调查三",
+      "resourceKey": "file:视频/基础设施项目并购尽职调查三",
+      "courseKey": "dir:尽职调查入门到精通/07基础设施并购尽调专题",
+      "courseTitle": "基础设施并购尽调专题",
+      "title": "基础设施项目并购尽职调查三",
+      "durationMin": 49,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/08并购估值建模专题#L000-第01讲并购模型基础知识",
+      "key": "dir:尽职调查入门到精通/08并购估值建模专题#L000-第01讲并购模型基础知识",
+      "resourceKey": "file:视频/第01讲并购模型基础知识",
+      "courseKey": "dir:尽职调查入门到精通/08并购估值建模专题",
+      "courseTitle": "并购估值建模专题",
+      "title": "第01讲 并购模型基础知识",
+      "durationMin": 48,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/08并购估值建模专题#L001-第02讲merge模型实战",
+      "key": "dir:尽职调查入门到精通/08并购估值建模专题#L001-第02讲merge模型实战",
+      "resourceKey": "file:视频/第02讲merge模型实战",
+      "courseKey": "dir:尽职调查入门到精通/08并购估值建模专题",
+      "courseTitle": "并购估值建模专题",
+      "title": "第02讲 merge模型实战",
+      "durationMin": 83,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/08并购估值建模专题#L002-第03讲lbo基础知识",
+      "key": "dir:尽职调查入门到精通/08并购估值建模专题#L002-第03讲lbo基础知识",
+      "resourceKey": "file:视频/第03讲lbo基础知识",
+      "courseKey": "dir:尽职调查入门到精通/08并购估值建模专题",
+      "courseTitle": "并购估值建模专题",
+      "title": "第03讲 LBO基础知识",
+      "durationMin": 46,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/08并购估值建模专题#L003-第04讲lbo模型搭建1从基本模型到交易结构",
+      "key": "dir:尽职调查入门到精通/08并购估值建模专题#L003-第04讲lbo模型搭建1从基本模型到交易结构",
+      "resourceKey": "file:视频/第04讲lbo模型搭建1从基本模型到交易结构",
+      "courseKey": "dir:尽职调查入门到精通/08并购估值建模专题",
+      "courseTitle": "并购估值建模专题",
+      "title": "第04讲 LBO模型搭建（1）从基本模型到交易结构",
+      "durationMin": 48,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/08并购估值建模专题#L004-第05讲lbo模型搭建2完成postlbo模型进行lbo分析",
+      "key": "dir:尽职调查入门到精通/08并购估值建模专题#L004-第05讲lbo模型搭建2完成postlbo模型进行lbo分析",
+      "resourceKey": "file:视频/第05讲lbo模型搭建2完成postlbo模型进行lbo分析",
+      "courseKey": "dir:尽职调查入门到精通/08并购估值建模专题",
+      "courseTitle": "并购估值建模专题",
+      "title": "第05讲 LBO模型搭建（2）完成Post-LBO模型、进行LBO分析",
+      "durationMin": 57,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L000-债券概述上",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L000-债券概述上",
+      "resourceKey": "file:视频/债券概述上",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "债券概述（上）",
+      "durationMin": 43,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L001-债券概述中",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L001-债券概述中",
+      "resourceKey": "file:视频/债券概述中",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "债券概述（中）",
+      "durationMin": 46,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L002-债券概述下",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L002-债券概述下",
+      "resourceKey": "file:视频/债券概述下",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "债券概述（下）",
+      "durationMin": 19,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L003-发债尽职调查方法上",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L003-发债尽职调查方法上",
+      "resourceKey": "file:视频/发债尽职调查方法上",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "发债尽职调查方法（上）",
+      "durationMin": 25,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L004-发债尽职调查方法中",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L004-发债尽职调查方法中",
+      "resourceKey": "file:视频/发债尽职调查方法中",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "发债尽职调查方法（中）",
+      "durationMin": 45,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L005-发债尽职调查方法下",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L005-发债尽职调查方法下",
+      "resourceKey": "file:视频/发债尽职调查方法下",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "发债尽职调查方法（下）",
+      "durationMin": 10,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L006-发行人主体资格核查",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L006-发行人主体资格核查",
+      "resourceKey": "file:视频/发行人主体资格核查",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "发行人主体资格核查",
+      "durationMin": 34,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L007-发行人增信措施核查",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L007-发行人增信措施核查",
+      "resourceKey": "file:视频/发行人增信措施核查",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "发行人增信措施核查",
+      "durationMin": 22,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L008-发行条件的核查上",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L008-发行条件的核查上",
+      "resourceKey": "file:视频/发行条件的核查上",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "发行条件的核查(上）",
+      "durationMin": 22,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L009-发行条件的核查下",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L009-发行条件的核查下",
+      "resourceKey": "file:视频/发行条件的核查下",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "发行条件的核查（下）",
+      "durationMin": 31,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L010-风险因素及重大提示",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L010-风险因素及重大提示",
+      "resourceKey": "file:视频/风险因素及重大提示",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "风险因素及重大提示",
+      "durationMin": 17,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L011-原始权益人和其他参与人调查",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L011-原始权益人和其他参与人调查",
+      "resourceKey": "file:视频/原始权益人和其他参与人调查",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "原始权益人和其他参与人调查",
+      "durationMin": 18,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L012-基础资产的尽职调查上",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L012-基础资产的尽职调查上",
+      "resourceKey": "file:视频/基础资产的尽职调查上",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "基础资产的尽职调查（上）",
+      "durationMin": 29,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L013-基础资产的尽职调查下",
+      "key": "dir:尽职调查入门到精通/09债券尽职调查实务详解#L013-基础资产的尽职调查下",
+      "resourceKey": "file:视频/基础资产的尽职调查下",
+      "courseKey": "dir:尽职调查入门到精通/09债券尽职调查实务详解",
+      "courseTitle": "债券尽职调查实务详解",
+      "title": "基础资产的尽职调查(下)",
+      "durationMin": 51,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/10不良资产处置常见问题及案例分析#L000-不良资产处置实务及案例解析一",
+      "key": "dir:尽职调查入门到精通/10不良资产处置常见问题及案例分析#L000-不良资产处置实务及案例解析一",
+      "resourceKey": "file:视频/不良资产处置实务及案例解析一",
+      "courseKey": "dir:尽职调查入门到精通/10不良资产处置常见问题及案例分析",
+      "courseTitle": "不良资产处置常见问题及案例分析",
+      "title": "不良资产处置实务及案例解析（一）",
+      "durationMin": 52,
+      "completed": false,
+      "positionSec": 0.0,
+      "favorite": false,
+      "lastWatched": false
+    },
+    {
+      "lessonKey": "dir:尽职调查入门到精通/10不良资产处置常见问题及案例分析#L001-不良资产处置实务及案例解析二",
+      "key": "dir:尽职调查入门到精通/10不良资产处置常见问题及案例分析#L001-不良资产处置实务及案例解析二",
+      "resourceKey": "file:视频/不良资产处置实务及案例解析二",
+      "courseKey": "dir:尽职调查入门到精通/10不良资产处置常见问题及案例分析",
+      "courseTitle": "不良资产处置常见问题及案例分析",
+      "title": "不良资产处置实务及案例解析（二）",
+      "durationMin": 46,
       "completed": false,
       "positionSec": 0.0,
       "favorite": false,

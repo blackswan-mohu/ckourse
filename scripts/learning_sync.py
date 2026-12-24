@@ -41,7 +41,7 @@ YT_RE = re.compile(r"\[([A-Za-z0-9_-]{11})\]")
 KEEP_RE = re.compile(r"[^\u4e00-\u9fffA-Za-z0-9]")
 
 FORMAT = "ckourse-learning"
-VERSION = 1
+VERSION = 2
 
 
 # ---------------------------------------------------------------- identity
@@ -67,6 +67,11 @@ def lesson_key(video_path: str, title: str = "", source_map: dict | None = None)
     if stem:
         return "file:" + norm(parent) + "/" + norm(stem)
     return "title:" + norm(title)
+
+
+def resource_key(video_path: str) -> str:
+    """Video-resource identity (YouTube id or path signature); see Rust resource_key_for."""
+    return lesson_key(video_path, "", None)
 
 
 def course_key(folder_path: str, title: str = "") -> str:
@@ -131,7 +136,9 @@ def fetch_lessons(conn, source_map):
         """
         SELECT l.id, l.title, l.video_path, l.duration, l.completed,
                l.last_position, l.is_last_watched, l.section_id,
-               s.course_id, c.title AS course_title, c.folder_path, c.author
+               l.lesson_key AS db_lesson_key, l.resource_key AS db_resource_key,
+               s.course_id, c.title AS course_title, c.folder_path, c.author,
+               c.course_key AS db_course_key
         FROM lessons l
         JOIN sections s ON s.id = l.section_id
         JOIN courses c ON c.id = s.course_id
@@ -141,8 +148,11 @@ def fetch_lessons(conn, source_map):
     out = []
     for r in rows:
         d = dict(r)
-        d["key"] = lesson_key(d["video_path"], d["title"], source_map)
-        d["courseKey"] = course_key(d["folder_path"], d["course_title"])
+        # Prefer the stable config identity written by the app migration/upsert;
+        # fall back to deriving one for older databases.
+        d["lessonKey"] = d.get("db_lesson_key") or lesson_key(d["video_path"], d["title"], source_map)
+        d["resourceKey"] = d.get("db_resource_key") or resource_key(d["video_path"])
+        d["courseKey"] = d.get("db_course_key") or course_key(d["folder_path"], d["course_title"])
         out.append(d)
     return out
 
@@ -161,45 +171,24 @@ def build_payload(conn, device: str | None = None) -> dict:
     for l in lessons:
         course_keys[l["course_id"]] = l["courseKey"]
 
-    lesson_map = {}
-    order = []
-    for l in lessons:
-        k = l["key"]
-        if k not in lesson_map:
-            lesson_map[k] = {
-                "key": k,
-                "courseKeys": [l["courseKey"]],
-                "courseTitles": [l["course_title"]],
-                "title": l["title"],
-                "durationMin": l["duration"] or 0,
-                "completed": bool(l["completed"]),
-                "positionSec": round(float(l["last_position"] or 0.0), 2),
-                "favorite": l["id"] in fav_ids,
-                "lastWatched": bool(l["is_last_watched"]),
-                "_aliases": 1,
-            }
-            order.append(k)
-        else:
-            rec = lesson_map[k]
-            rec["_aliases"] += 1
-            rec["completed"] = rec["completed"] or bool(l["completed"])
-            rec["positionSec"] = max(rec["positionSec"], round(float(l["last_position"] or 0.0), 2))
-            rec["favorite"] = rec["favorite"] or (l["id"] in fav_ids)
-            rec["lastWatched"] = rec["lastWatched"] or bool(l["is_last_watched"])
-            rec["durationMin"] = max(rec["durationMin"], l["duration"] or 0)
-            if l["courseKey"] not in rec["courseKeys"]:
-                rec["courseKeys"].append(l["courseKey"])
-            if l["course_title"] not in rec["courseTitles"]:
-                rec["courseTitles"].append(l["course_title"])
-            # 优先保留信息更完整（更长）的标题
-            if len(l["title"] or "") > len(rec["title"] or ""):
-                rec["title"] = l["title"]
-
+    # v2: one record per course-lesson. Progress is independent of the video
+    # resource, so the same video bound into several series keeps separate
+    # progress per course lesson.
     lesson_out = []
-    for k in order:
-        rec = lesson_map[k]
-        rec.pop("_aliases", None)
-        lesson_out.append(rec)
+    for l in lessons:
+        lesson_out.append({
+            "lessonKey": l["lessonKey"],
+            "key": l["lessonKey"],  # back-compat alias for older importers
+            "resourceKey": l["resourceKey"],
+            "courseKey": l["courseKey"],
+            "courseTitle": l["course_title"],
+            "title": l["title"],
+            "durationMin": l["duration"] or 0,
+            "completed": bool(l["completed"]),
+            "positionSec": round(float(l["last_position"] or 0.0), 2),
+            "favorite": l["id"] in fav_ids,
+            "lastWatched": bool(l["is_last_watched"]),
+        })
 
     notes = []
     for n in conn.execute(
@@ -207,7 +196,9 @@ def build_payload(conn, device: str | None = None) -> dict:
     ):
         l = lesson_by_id.get(n["lesson_id"])
         notes.append({
-            "key": l["key"] if l else "title:" + norm(n["lesson_title"]),
+            "lessonKey": l["lessonKey"] if l else "title:" + norm(n["lesson_title"]),
+            "key": l["lessonKey"] if l else "title:" + norm(n["lesson_title"]),
+            "resourceKey": l["resourceKey"] if l else None,
             "courseKey": course_keys.get(n["course_id"], ""),
             "lessonTitle": n["lesson_title"],
             "content": n["content"],
@@ -247,18 +238,35 @@ def cmd_export(args):
 # ---------------------------------------------------------------- import / merge
 
 def build_local_index(lessons):
-    by_key = {}
+    by_identity = {}
     by_title = {}
     for l in lessons:
-        by_key.setdefault(l["key"], []).append(l)
+        for k in (l.get("lessonKey"), l.get("resourceKey"), l.get("key")):
+            if k:
+                by_identity.setdefault(k, []).append(l)
         by_title.setdefault(norm(l["title"]), []).append(l)
-    return by_key, by_title
+    return by_identity, by_title
 
 
-def match_lessons(remote, by_key, by_title):
-    """返回本机匹配到的所有课时行（同一物理视频可能被多个系列引用）。"""
-    if remote.get("key") and remote["key"] in by_key:
-        return by_key[remote["key"]], "key"
+def match_lessons(remote, by_identity, by_title):
+    """Return all local lesson rows matching a remote record.
+
+    Priority: v2 lessonKey (course config identity) -> resourceKey/legacy key
+    (video identity) -> normalized title (+duration).
+    """
+    candidates_keys = [remote.get("lessonKey"), remote.get("key"), remote.get("resourceKey")]
+    seen = set()
+    for k in candidates_keys:
+        if k and k in by_identity:
+            rows = by_identity[k]
+            # De-duplicate rows reached via multiple keys.
+            uniq = []
+            for r in rows:
+                if r["id"] not in seen:
+                    seen.add(r["id"])
+                    uniq.append(r)
+            if uniq:
+                return uniq, "key"
     t = norm(remote.get("title", ""))
     cands = by_title.get(t, [])
     dur = int(remote.get("durationMin") or 0)
