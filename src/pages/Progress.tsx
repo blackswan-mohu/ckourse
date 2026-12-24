@@ -1,28 +1,34 @@
-import { useState, useEffect, useMemo, useCallback, type ReactNode } from "react";
+import { useState, useEffect, useMemo, useCallback, useRef, type ReactNode } from "react";
+import { Link } from "react-router-dom";
 import { usePageVisible } from "@/hooks/usePageVisible";
 import {
+  ArrowRightIcon as ArrowRight,
   ChartBarIcon as ChartBar,
   FireIcon as Fire,
   TrophyIcon as Trophy,
   ClockIcon as Clock,
   CheckCircleIcon as CheckCircle,
+  PlayIcon as Play,
 } from "@phosphor-icons/react";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { EmptyState } from "@/components/ui/empty-state";
 import { ProgressBar } from "@/components/ui/ProgressBar";
-import type { ProgressData } from "@/types";
-import { getProgressData } from "@/lib/store";
+import type { CourseProgress, Lesson, ProgressData } from "@/types";
+import { getCourseDetail, getCourses, getProgressData } from "@/lib/store";
+import {
+  activityDate, canFinishSoon, dateKey, getLearningRhythm, getNextLesson,
+  pickResumeCourse, progressCoursePath, progressMilestones,
+} from "@/lib/learningProgress";
+import {
+  getProgressLanguage, progressCopy, progressDuration, saveProgressLanguage,
+  type ProgressCopy,
+} from "@/lib/progressCopy";
 import { LevelSummary } from "@/components/progress/LevelSummary";
 import { ActivityHeatmap } from "@/components/progress/ActivityHeatmap";
 import { TopicBars } from "@/components/progress/TopicBars";
 import { CourseProgressList } from "@/components/progress/CourseProgressList";
-
-function formatHours(mins: number): { value: string; unit: string } {
-  if (mins < 60) return { value: String(mins), unit: mins === 1 ? "minute" : "minutes" };
-  const h = mins / 60;
-  return { value: h < 10 ? h.toFixed(1).replace(/\.0$/, "") : String(Math.round(h)), unit: "hours" };
-}
+import { LearningMilestones } from "@/components/progress/LearningMilestones";
 
 interface FigureProps {
   icon: ReactNode;
@@ -42,54 +48,72 @@ function Figure({ icon, label, value, unit, detail, children }: FigureProps) {
         {label}
       </span>
       <span className="flex items-baseline gap-1.5">
-        <span className="font-heading text-[30px] leading-none font-semibold tabular-nums text-foreground">{value}</span>
+        <span className="font-heading text-2xl leading-none font-semibold tabular-nums text-foreground sm:text-[28px]">{value}</span>
         {unit && <span className="font-sans text-sm text-muted-foreground">{unit}</span>}
       </span>
-      <span className="flex h-4 items-center">
-        {children ?? (detail && <span className="truncate font-sans text-xs text-muted-foreground tabular-nums">{detail}</span>)}
+      <span className="flex min-h-4 items-center">
+        {children ?? (detail && <span className="font-sans text-xs text-muted-foreground tabular-nums">{detail}</span>)}
       </span>
     </div>
   );
 }
 
-/** The last seven days, oldest first, today last: a streak you can see, not just count. */
-function WeekStrip({ days }: { days: boolean[] }) {
-  const today = new Date();
-  return (
-    <ol className="flex gap-1" aria-label="Learning in the last seven days">
-      {days.map((active, i) => {
-        const date = new Date(today);
-        date.setDate(today.getDate() - (days.length - 1 - i));
-        const day = date.toLocaleDateString(undefined, { weekday: "long" });
-        return (
-          <li
-            key={i}
-            title={`${day}${active ? " · learned" : ""}`}
-            aria-label={`${day}${active ? ", learned" : ""}`}
-            className={cn("h-2 w-4 rounded-full", active ? "bg-primary" : "bg-accent")}
-          />
-        );
-      })}
-    </ol>
-  );
-}
-
 function SectionHeading({ id, title, detail }: { id?: string; title: string; detail?: ReactNode }) {
   return (
-    <div className="mb-5 flex items-baseline justify-between gap-4">
+    <div className="mb-4 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
       <h2 id={id} className="font-heading text-xl font-semibold text-foreground">{title}</h2>
       {detail && <span className="font-sans text-xs text-muted-foreground">{detail}</span>}
     </div>
   );
 }
 
-/** One honest sentence about the whole journey so far. */
-function summary(data: ProgressData): string {
-  const { completedLessons, totalWatchTimeMins } = data.stats;
-  if (completedLessons === 0) return "Finish your first lesson and this page starts to fill in.";
-  const hours = Math.round(totalWatchTimeMins / 60);
-  const time = hours >= 1 ? `${hours} ${hours === 1 ? "hour" : "hours"}` : `${totalWatchTimeMins} minutes`;
-  return `${completedLessons} ${completedLessons === 1 ? "lesson" : "lessons"} and ${time} of learning so far.`;
+interface ProgressView {
+  data: ProgressData;
+  resume: CourseProgress | undefined;
+  nextLessons: Map<number, Lesson>;
+}
+
+async function loadProgress(): Promise<ProgressView> {
+  const [data, courses] = await Promise.all([getProgressData(), getCourses().catch(() => [])]);
+  const unfinished = data.courses.filter((course) => course.completedLessons < course.totalLessons);
+  const preferred = pickResumeCourse(courses);
+  const resume = unfinished.find((course) => course.id === preferred?.id) ??
+    unfinished.find((course) => course.completedLessons > 0) ?? unfinished[0];
+  const targets = new Set(unfinished.filter(canFinishSoon).map((course) => course.id));
+  if (resume) targets.add(resume.id);
+  const nextLessons = new Map<number, Lesson>();
+  await Promise.all([...targets].map(async (id) => {
+    const detail = await getCourseDetail(id).catch(() => null);
+    const lesson = getNextLesson(detail);
+    if (lesson) nextLessons.set(id, lesson);
+  }));
+  return { data, resume, nextLessons };
+}
+
+function ResumeLearning({ view, copy }: { view: ProgressView; copy: ProgressCopy }) {
+  const { resume, nextLessons, data } = view;
+  const lesson = resume ? nextLessons.get(resume.id) : undefined;
+  const started = Boolean(resume && (resume.completedLessons > 0 || lesson?.isLastWatched));
+  return (
+    <div className="flex flex-wrap items-center gap-x-4 gap-y-3 border-b border-border px-4 py-4 sm:flex-nowrap sm:px-7">
+      <span aria-hidden="true" className="grid size-9 shrink-0 place-items-center rounded-xl bg-primary/15 text-primary">
+        <Play size={16} weight="fill" />
+      </span>
+      <div className="min-w-0 flex-1">
+        <p className="text-xs font-medium text-muted-foreground">{started ? copy.nextStep : resume ? copy.start : copy.courses}</p>
+        <p className="mt-0.5 truncate text-sm font-semibold text-foreground" title={lesson?.title ?? resume?.title}>
+          {lesson?.title ?? resume?.title ?? (data.stats.totalLessons > 0 ? copy.allComplete : copy.chooseCourse)}
+        </p>
+        {lesson && resume && <p className="truncate text-xs text-muted-foreground" title={resume.title}>{resume.title}</p>}
+      </div>
+      <Button asChild size="sm" className="ml-auto shrink-0">
+        <Link to={resume ? progressCoursePath(resume.id, lesson?.id) : "/"} data-testid="progress__ResumeLearning__link">
+          {resume ? (started ? copy.continue : copy.start) : copy.browse}
+          <ArrowRight aria-hidden="true" className="size-3.5" />
+        </Link>
+      </Button>
+    </div>
+  );
 }
 
 interface ProgressProps {
@@ -97,129 +121,124 @@ interface ProgressProps {
 }
 
 export function Progress({ className }: ProgressProps) {
-  const [data, setData] = useState<ProgressData | null>(null);
+  const [view, setView] = useState<ProgressView | null>(null);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState(false);
+  const [language, setLanguage] = useState(getProgressLanguage);
+  const request = useRef(0);
+  const copy = progressCopy[language];
 
   const reload = useCallback(() => {
-    getProgressData()
-      .then((d) => {
-        setData(d);
+    const id = ++request.current;
+    loadProgress()
+      .then((next) => {
+        if (id !== request.current) return;
+        setView(next);
         setLoadError(false);
       })
-      .catch(() => setLoadError(true))
-      .finally(() => setLoading(false));
+      .catch(() => { if (id === request.current) setLoadError(true); })
+      .finally(() => { if (id === request.current) setLoading(false); });
   }, []);
 
   useEffect(() => {
     reload();
+    return () => { request.current++; };
   }, [reload]);
 
   usePageVisible("/progress", reload);
 
-  const activityDates = useMemo(() => new Set(data?.activityDays.map((d) => d.date) ?? []), [data]);
+  const activityDates = useMemo(() => new Set(view?.data.activityDays.map((d) => d.date) ?? []), [view]);
+  const todayKey = dateKey(new Date());
+  const container = "mx-auto flex w-full max-w-[1260px] flex-col gap-8 px-4 pt-6 pb-14 sm:px-6 lg:px-8";
+  const changeLanguage = () => {
+    const next = language === "en" ? "zh-CN" : "en";
+    setLanguage(next);
+    saveProgressLanguage(next);
+  };
 
-  const container = "mx-auto w-full max-w-[1400px] px-6 pt-12 pb-20 lg:px-10";
+  const header = (
+    <header className="flex flex-wrap items-center justify-between gap-x-3 gap-y-2">
+      <h1 className="font-heading text-2xl leading-tight font-semibold text-foreground sm:text-[30px]">{copy.title}</h1>
+      <Button variant="outline" size="sm" onClick={changeLanguage} aria-label={copy.switchLabel} data-testid="progress__Progress__switchLanguage">
+        <span lang={language === "en" ? "zh-CN" : "en"}>{copy.switchLanguage}</span>
+      </Button>
+    </header>
+  );
 
-  if (loading) {
-    // Local read: hold the space rather than flashing a spinner
-    return <div className={cn("min-h-[60vh]", className)} aria-busy="true" />;
-  }
-
-  if (loadError || !data) {
-    return (
-      <div className={cn(container, className)}>
-        <EmptyState
-          icon={ChartBar}
-          size="page"
-          title="Your progress didn't load"
-          description="Nothing is lost — this is usually a hiccup reading the database."
-          action={
-            <Button variant="outline" size="sm" onClick={() => { setLoading(true); reload(); }}>
-              Try again
-            </Button>
-          }
+  if (loading || loadError || !view) return (
+    <div lang={language} className={cn(container, className)}>
+      {header}
+      {loading ? <div className="min-h-[45vh]" aria-busy="true" /> : (
+        <EmptyState icon={ChartBar} size="page" title={copy.errorTitle} description={copy.errorDetail}
+          action={<Button variant="outline" size="sm" data-testid="progress__Progress__retry"
+            onClick={() => { setLoading(true); reload(); }}>{copy.retry}</Button>}
         />
-      </div>
-    );
-  }
+      )}
+    </div>
+  );
 
+  const { data, nextLessons } = view;
   const { stats } = data;
   const overallPct = stats.totalLessons > 0 ? Math.round((stats.completedLessons / stats.totalLessons) * 100) : 0;
-  const watch = formatHours(stats.totalWatchTimeMins);
+  const rhythm = getLearningRhythm(activityDates, activityDate(todayKey));
+  const milestones = progressMilestones(data, rhythm.streak);
 
   return (
-    <div className={cn(container, "flex flex-col gap-14", className)}>
-      <header>
-        <h1 className="font-heading text-[34px] leading-tight font-semibold text-foreground">Progress</h1>
-        <p className="mt-1 font-sans text-[15px] text-muted-foreground">{summary(data)}</p>
-      </header>
-
-      <section aria-label="Level and totals" className="rounded-3xl border border-border bg-card shadow-card">
-        <LevelSummary stats={stats} className="p-8" />
-        <div className="grid grid-cols-2 gap-8 border-t border-border px-8 py-7 lg:grid-cols-4 lg:[&>*+*]:border-l lg:[&>*+*]:border-border lg:[&>*+*]:pl-8">
+    <div lang={language} className={cn(container, className)}>
+      {header}
+      <section aria-label={copy.overview} className="min-w-0 rounded-3xl border border-border bg-card shadow-card">
+        <ResumeLearning view={view} copy={copy} />
+        <LevelSummary stats={stats} copy={copy} className="px-4 py-6 sm:px-7" />
+        <LearningMilestones milestones={milestones} copy={copy} />
+        <div className="grid grid-cols-2 gap-x-4 gap-y-5 border-t border-border px-4 py-5 sm:px-7 xl:grid-cols-4 xl:[&>*+*]:border-l xl:[&>*+*]:border-border xl:[&>*+*]:pl-4">
           <Figure
             icon={<Fire weight="fill" className="size-3.5 text-warning" />}
-            label="Current streak"
-            value={stats.currentStreak}
-            unit={stats.currentStreak === 1 ? "day" : "days"}
-          >
-            {stats.weekActivity.length > 0 && <WeekStrip days={stats.weekActivity} />}
-          </Figure>
+            label={copy.streak}
+            value={rhythm.streak}
+            unit={copy.dayUnit(rhythm.streak)}
+            detail={rhythm.studiedToday ? copy.streakToday : rhythm.studiedYesterday ? copy.streakYesterday : copy.streakEmpty}
+          />
           <Figure
             icon={<Trophy className="size-3.5" />}
-            label="Longest streak"
-            value={data.longestStreak}
-            unit={data.longestStreak === 1 ? "day" : "days"}
-            detail={data.longestStreak > 0 && stats.currentStreak >= data.longestStreak ? "You're on it now" : "Your best run"}
+            label={copy.longest}
+            value={Math.max(data.longestStreak, rhythm.streak)}
+            unit={copy.dayUnit(Math.max(data.longestStreak, rhythm.streak))}
           />
           <Figure
             icon={<Clock className="size-3.5" />}
-            label="Time learning"
-            value={watch.value}
-            unit={watch.unit}
-            detail={
-              stats.completedLessons > 0
-                ? `About ${Math.max(1, Math.round(stats.totalWatchTimeMins / stats.completedLessons))} min a lesson`
-                : undefined
-            }
+            label={copy.watchTime}
+            value={progressDuration(stats.totalWatchTimeMins, copy)}
           />
           <Figure
             icon={<CheckCircle className="size-3.5" />}
-            label="Lessons done"
-            value={stats.completedLessons}
-            unit={`of ${stats.totalLessons}`}
+            label={copy.lessonsDone}
+            value={copy.countOf(stats.completedLessons, stats.totalLessons)}
           >
-            <span className="flex w-full items-center gap-2.5">
-              <ProgressBar value={overallPct} label="Lessons done" className="h-1 flex-1" />
-              <span className="shrink-0 font-sans text-xs font-medium tabular-nums text-foreground">{overallPct}%</span>
-            </span>
+            <ProgressBar value={overallPct} label={copy.lessonsDone} className="h-1 w-full" />
           </Figure>
         </div>
       </section>
 
       <section aria-labelledby="activity-title">
-        <h2 id="activity-title" className="mb-5 font-heading text-xl font-semibold text-foreground">
-          Activity
-        </h2>
-        <ActivityHeatmap activityDates={activityDates} />
+        <SectionHeading id="activity-title" title={copy.activity} />
+        <ActivityHeatmap activityDates={activityDates} todayKey={todayKey} weekDays={rhythm.weekDays} copy={copy} />
       </section>
 
       {data.courses.length > 0 && (
-        <div className="grid gap-14 xl:grid-cols-[minmax(0,1fr)_360px] xl:gap-16">
-          <section aria-labelledby="courses-title">
+        <div className="grid gap-8 xl:grid-cols-[minmax(0,1fr)_300px] xl:gap-12">
+          <section aria-labelledby="courses-title" className="min-w-0">
             <SectionHeading
               id="courses-title"
-              title="Courses"
-              detail={`${stats.inProgressCourses} in progress · ${stats.completedCourses} completed`}
+              title={copy.courses}
+              detail={copy.courseSummary(stats.inProgressCourses, stats.completedCourses)}
             />
-            <CourseProgressList courses={data.courses} />
+            <CourseProgressList courses={data.courses} nextLessons={nextLessons} copy={copy} />
           </section>
 
           {data.categories.length > 0 && (
             <section aria-labelledby="topics-title">
-              <SectionHeading id="topics-title" title="Topics" />
-              <TopicBars categories={data.categories} className="pt-3" />
+              <SectionHeading id="topics-title" title={copy.topics} />
+              <TopicBars categories={data.categories} copy={copy} className="pt-2" />
             </section>
           )}
         </div>
