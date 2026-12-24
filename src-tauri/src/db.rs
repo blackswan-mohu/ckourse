@@ -1475,13 +1475,13 @@ pub struct DashboardStats {
     pub total_notes: i64,
     pub current_streak: i64,
     pub week_activity: Vec<bool>, // last 7 days, index 0 = 6 days ago, index 6 = today
-    pub user_level: i64,          // 1-4 based on completed lessons
+    pub user_level: i64,          // 1-8 based on completed lessons
     pub lessons_to_next_level: i64, // 0 if max level
 }
 
 // Completed lessons needed to reach each level (index 0 = level 1).
-// Keep in sync with LEVELS in src/lib/levels.ts.
-const LEVEL_THRESHOLDS: [i64; 4] = [0, 25, 150, 500];
+// Keep in sync with LEVELS in src/lib/levels.ts and levelNames in progressCopy.ts.
+const LEVEL_THRESHOLDS: [i64; 8] = [0, 10, 25, 50, 75, 100, 150, 500];
 
 fn calculate_level(completed: i64) -> (i64, i64) {
     // Returns (level, lessons_to_next_level)
@@ -2290,14 +2290,23 @@ mod tests {
 
     #[test]
     fn level_boundaries() {
-        assert_eq!(calculate_level(0), (1, 25));
-        assert_eq!(calculate_level(24), (1, 1));
-        assert_eq!(calculate_level(25), (2, 125));
-        assert_eq!(calculate_level(149), (2, 1));
-        assert_eq!(calculate_level(150), (3, 350));
-        assert_eq!(calculate_level(499), (3, 1));
-        assert_eq!(calculate_level(500), (4, 0));
-        assert_eq!(calculate_level(3000), (4, 0));
+        // thresholds: 0, 10, 25, 50, 75, 100, 150, 500
+        assert_eq!(calculate_level(0), (1, 10));
+        assert_eq!(calculate_level(9), (1, 1));
+        assert_eq!(calculate_level(10), (2, 15));
+        assert_eq!(calculate_level(24), (2, 1));
+        assert_eq!(calculate_level(25), (3, 25));
+        assert_eq!(calculate_level(49), (3, 1));
+        assert_eq!(calculate_level(50), (4, 25));
+        assert_eq!(calculate_level(74), (4, 1));
+        assert_eq!(calculate_level(75), (5, 25));
+        assert_eq!(calculate_level(99), (5, 1));
+        assert_eq!(calculate_level(100), (6, 50));
+        assert_eq!(calculate_level(149), (6, 1));
+        assert_eq!(calculate_level(150), (7, 350));
+        assert_eq!(calculate_level(499), (7, 1));
+        assert_eq!(calculate_level(500), (8, 0));
+        assert_eq!(calculate_level(3000), (8, 0));
     }
 
     #[test]

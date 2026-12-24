@@ -12,11 +12,18 @@ export interface LevelInfo {
 }
 
 // Keep thresholds in sync with LEVEL_THRESHOLDS in src-tauri/src/db.rs.
+// Dense early rungs (10/25/50/75/100) so progress is felt often, then wider
+// gaps toward the top. Names are the English fallback; the localized labels
+// live in progressCopy.ts `levelNames` and must stay the same length/order.
 export const LEVELS: LevelInfo[] = [
   { level: 1, name: "Beginner", threshold: 0, icon: level1 },
-  { level: 2, name: "Explorer", threshold: 25, icon: level2 },
-  { level: 3, name: "Achiever", threshold: 150, icon: level3 },
-  { level: 4, name: "Master", threshold: 500, icon: level4 },
+  { level: 2, name: "Novice", threshold: 10, icon: level2 },
+  { level: 3, name: "Explorer", threshold: 25, icon: level3 },
+  { level: 4, name: "Achiever", threshold: 50, icon: level4 },
+  { level: 5, name: "Proficient", threshold: 75, icon: level1 },
+  { level: 6, name: "Expert", threshold: 100, icon: level2 },
+  { level: 7, name: "Specialist", threshold: 150, icon: level3 },
+  { level: 8, name: "Master", threshold: 500, icon: level4 },
 ];
 
 export const MAX_LEVEL = LEVELS.length;
