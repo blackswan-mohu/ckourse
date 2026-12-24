@@ -1,8 +1,8 @@
 {
   "format": "ckourse-subtitle-index",
   "version": 1,
-  "generatedAt": "2026-12-23T20:56:56",
-  "count": 222,
+  "generatedAt": "2026-12-24T14:47:07",
+  "count": 283,
   "subtitles": [
     {
       "key": "file:交易基础/第一课计划你的交易tiabtc",
@@ -419,6 +419,494 @@
       "lang": "zh-CN",
       "size": 35107,
       "sha256": "9cd24f2a573254c6cad12d5b62fe6b76aa983f1bcdbcefb3fe9f8bdfb1da56a0"
+    },
+    {
+      "key": "file:视频/第01讲揭开尽职调查的面纱",
+      "path": "subtitles/华尔街/01 尽职调查操作指南/第01讲 揭开尽职调查的面纱.srt",
+      "title": "第01讲 揭开尽职调查的面纱",
+      "lang": "zh-CN",
+      "size": 86272,
+      "sha256": "45f500289442d0f6a6446b7f4ea48fd2206971d8915dd8c6426b34625ab8c330"
+    },
+    {
+      "key": "file:视频/第02讲如何做好尽职调查",
+      "path": "subtitles/华尔街/01 尽职调查操作指南/第02讲 如何做好尽职调查.srt",
+      "title": "第02讲 如何做好尽职调查",
+      "lang": "zh-CN",
+      "size": 79759,
+      "sha256": "30cff9c3ec73b06f4b02c3f0843c3b168cf1b62e58c276965b703734864f3c34"
+    },
+    {
+      "key": "file:视频/尽职调查关键点及案例分析一",
+      "path": "subtitles/华尔街/02 尽职调查关键点及案例解析/尽职调查关键点及案例分析（一）.srt",
+      "title": "尽职调查关键点及案例分析（一）",
+      "lang": "zh-CN",
+      "size": 73620,
+      "sha256": "30bdb34be91dec6342208ea58bcbe30db6e16313a7a4c98e51051ba69639adca"
+    },
+    {
+      "key": "file:视频/尽职调查关键点及案例分析二",
+      "path": "subtitles/华尔街/02 尽职调查关键点及案例解析/尽职调查关键点及案例分析（二）.srt",
+      "title": "尽职调查关键点及案例分析（二）",
+      "lang": "zh-CN",
+      "size": 74974,
+      "sha256": "9d6346d97c5494325815c99b2d74f886c30119bee51ee12836779d5e5c4d24e8"
+    },
+    {
+      "key": "file:视频/第01课全面认识尽职调查",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第01课 全面认识尽职调查.srt",
+      "title": "第01课 全面认识尽职调查",
+      "lang": "zh-CN",
+      "size": 53759,
+      "sha256": "c26f0a193bc5cd54541b89aa6c5918ad2f187bc7290643c6b42e1afca9b75d1f"
+    },
+    {
+      "key": "file:视频/第02课商业尽职调查要点1",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第02课 商业尽职调查要点 (1).srt",
+      "title": "第02课 商业尽职调查要点 (1)",
+      "lang": "zh-CN",
+      "size": 50625,
+      "sha256": "e675bf13f0146424b072b9484e34c84d43ce3a720e944ca1732f3a3d89ef1247"
+    },
+    {
+      "key": "file:视频/第03课商业尽职调查要点2",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第03课 商业尽职调查要点 (2).srt",
+      "title": "第03课 商业尽职调查要点 (2)",
+      "lang": "zh-CN",
+      "size": 53785,
+      "sha256": "255c300b8745f3dc6d4265467732e57ce9644fe916f3757ff3b4dbedeb9bf7db"
+    },
+    {
+      "key": "file:视频/第04课商业尽职调查总结",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第04课 商业尽职调查总结.srt",
+      "title": "第04课 商业尽职调查总结",
+      "lang": "zh-CN",
+      "size": 43287,
+      "sha256": "e33fa3566c556319e10f3bb283293f893a6caf065c8fe45dc3fdbb902b6c2a57"
+    },
+    {
+      "key": "file:视频/第05课财务尽职调查要点",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第05课 财务尽职调查要点.srt",
+      "title": "第05课 财务尽职调查要点",
+      "lang": "zh-CN",
+      "size": 53847,
+      "sha256": "14096015396df5ebe8ca7319af552ec94a07303598f5de302086e261bc36cce1"
+    },
+    {
+      "key": "file:视频/第06课潜在财务风险尽调分析",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第06课 潜在财务风险尽调分析.srt",
+      "title": "第06课 潜在财务风险尽调分析",
+      "lang": "zh-CN",
+      "size": 49713,
+      "sha256": "8d991c93ef5bfd6a198b4cfca1187c5ea98c0702bf69017e600c32360a2f2f5e"
+    },
+    {
+      "key": "file:视频/第07课财务尽调与ipo业绩造假分析",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第07课 财务尽调与IPO业绩造假分析.srt",
+      "title": "第07课 财务尽调与IPO业绩造假分析",
+      "lang": "zh-CN",
+      "size": 58096,
+      "sha256": "fd3ae10334844920c2b886a73010ed29bbd7ad71b882164d7ba2201427d31c59"
+    },
+    {
+      "key": "file:视频/第08课研究员财务尽职调查调研",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第08课 研究员财务尽职调查（调研）.srt",
+      "title": "第08课 研究员财务尽职调查（调研）",
+      "lang": "zh-CN",
+      "size": 55865,
+      "sha256": "9e384d86145ec23a233850a32f6d6b1c600746da4b000b23679dedfbcec2777e"
+    },
+    {
+      "key": "file:视频/第09课法律尽调解开公司密码的钥匙",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第09课 法律尽调-解开公司密码的钥匙.srt",
+      "title": "第09课 法律尽调-解开公司密码的钥匙",
+      "lang": "zh-CN",
+      "size": 53279,
+      "sha256": "29f3ac52e3f58198ed3fdcd31167d48a8569fd3ccf3e6d5c8b53a46c98c2593d"
+    },
+    {
+      "key": "file:视频/第10课法律尽调要关注的信息与资料",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第10课 法律尽调-要关注的信息与资料.srt",
+      "title": "第10课 法律尽调-要关注的信息与资料",
+      "lang": "zh-CN",
+      "size": 54327,
+      "sha256": "a6f0fa6882d90c1041ce26e7db87e1bec8afe29fd2c784163657d3cb365c631e"
+    },
+    {
+      "key": "file:视频/第11课法律尽调主要内容与常见问题",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第11课 法律尽调-主要内容与常见问题.srt",
+      "title": "第11课 法律尽调-主要内容与常见问题",
+      "lang": "zh-CN",
+      "size": 57357,
+      "sha256": "156d6aa7b02bf8e08694f34c057fa3af878cda0003b36d9696f817bd4af3293c"
+    },
+    {
+      "key": "file:视频/第12课尽职调查要点总结",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第12课 尽职调查要点总结.srt",
+      "title": "第12课 尽职调查要点总结",
+      "lang": "zh-CN",
+      "size": 30864,
+      "sha256": "a44e0be2af9d1d082778e19000c22260e2fffa5a063359be2d3fc87ffb29d47b"
+    },
+    {
+      "key": "file:视频/第13课尽调报告撰写注意事项",
+      "path": "subtitles/华尔街/03 投融资尽职调查/第13课 尽调报告撰写注意事项.srt",
+      "title": "第13课 尽调报告撰写注意事项",
+      "lang": "zh-CN",
+      "size": 54369,
+      "sha256": "ea78cb8d24e8b956e9eef2cd60fe2cfa69236c6bd1fc67bc7d558d5e011a3c1e"
+    },
+    {
+      "key": "file:视频/ipo上市尽职调查一",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/IPO上市尽职调查（一）.srt",
+      "title": "IPO上市尽职调查（一）",
+      "lang": "zh-CN",
+      "size": 52825,
+      "sha256": "ecc4899eb20e4752b39482d11a16ac7725f73c17bbf4edfdfa0c8abf6891ada4"
+    },
+    {
+      "key": "file:视频/ipo上市尽职调查二",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/IPO上市尽职调查（二）.srt",
+      "title": "IPO上市尽职调查（二）",
+      "lang": "zh-CN",
+      "size": 61994,
+      "sha256": "2351542e5c187a66d67a1df36e2d20616fe9192599ff0f01c7b507bd6e4e8a5a"
+    },
+    {
+      "key": "file:视频/商业尽职调查一",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/商业尽职调查（一）.srt",
+      "title": "商业尽职调查（一）",
+      "lang": "zh-CN",
+      "size": 60893,
+      "sha256": "94036d5bf930d561803dd99abbc723a8a4fff11ae37b0cae00b4103c04671f48"
+    },
+    {
+      "key": "file:视频/商业尽职调查三",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/商业尽职调查（三）.srt",
+      "title": "商业尽职调查（三）",
+      "lang": "zh-CN",
+      "size": 57045,
+      "sha256": "b42bb7663e8b4a7b7957e18236505dcb07b968e3f34f225cc40fdd123dc47032"
+    },
+    {
+      "key": "file:视频/商业尽职调查二",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/商业尽职调查（二）.srt",
+      "title": "商业尽职调查（二）",
+      "lang": "zh-CN",
+      "size": 54288,
+      "sha256": "9ba22d6e8f85602b9f14546f1a8bd584f355d092ec6777bd21d6867a54aab312"
+    },
+    {
+      "key": "file:视频/商业尽职调查四",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/商业尽职调查（四）.srt",
+      "title": "商业尽职调查（四）",
+      "lang": "zh-CN",
+      "size": 54725,
+      "sha256": "ebfe9a45cb6938e5f39d1ce70495d6c2a6677b4f269745ef5b7d20aeabd48f2c"
+    },
+    {
+      "key": "file:视频/并购重组尽职调查",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/并购重组尽职调查.srt",
+      "title": "并购重组尽职调查",
+      "lang": "zh-CN",
+      "size": 61398,
+      "sha256": "ffa72ad4301009de76fb5565631736139095c3c735d43153989706f221725af3"
+    },
+    {
+      "key": "file:视频/法律尽职调查一",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/法律尽职调查（一）.srt",
+      "title": "法律尽职调查（一）",
+      "lang": "zh-CN",
+      "size": 47756,
+      "sha256": "a6a3e605dd53adf455f39b99df3df1326724d6f0e0522dbb93fad7f47834811b"
+    },
+    {
+      "key": "file:视频/法律尽职调查二",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/法律尽职调查（二）.srt",
+      "title": "法律尽职调查（二）",
+      "lang": "zh-CN",
+      "size": 54536,
+      "sha256": "513d47e9d51a2f6ced5ecbf02f20cf2566b7da5ff2017cb5312aa341b3aeee7a"
+    },
+    {
+      "key": "file:视频/股权尽职调查概述",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/股权尽职调查概述.srt",
+      "title": "股权尽职调查概述",
+      "lang": "zh-CN",
+      "size": 55061,
+      "sha256": "1210c3814670d1546f45205b44af758f44d1ba3577b9588d3124d70488d4028b"
+    },
+    {
+      "key": "file:视频/财务尽职调查一",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/财务尽职调查（一）.srt",
+      "title": "财务尽职调查（一）",
+      "lang": "zh-CN",
+      "size": 55202,
+      "sha256": "345ec6411d71b3e45610fad4b82d14b5c8a6f3a5db1167e32fe8c4a72d628c6b"
+    },
+    {
+      "key": "file:视频/财务尽职调查二",
+      "path": "subtitles/华尔街/04 尽职调查实务案例解析/财务尽职调查（二）.srt",
+      "title": "财务尽职调查（二）",
+      "lang": "zh-CN",
+      "size": 58492,
+      "sha256": "82c0bba9e5b839fb3edf990e6e1018ef3217946325c7d3b3664900697f7932b2"
+    },
+    {
+      "key": "file:视频/第一讲ipo尽职调查审核理念",
+      "path": "subtitles/华尔街/05 IPO尽职调查实务专题/第一讲 IPO尽职调查审核理念.srt",
+      "title": "第一讲 IPO尽职调查审核理念",
+      "lang": "zh-CN",
+      "size": 30874,
+      "sha256": "8d5f870261f564add13062da1e0b1797ff839fe2fee7271a992ea06c23038147"
+    },
+    {
+      "key": "file:视频/第三讲持续盈利能力尽调关注要点",
+      "path": "subtitles/华尔街/05 IPO尽职调查实务专题/第三讲 持续盈利能力尽调关注要点.srt",
+      "title": "第三讲 持续盈利能力尽调关注要点",
+      "lang": "zh-CN",
+      "size": 54852,
+      "sha256": "485c97170abae469c3114a5884fd89357395ee1e2021594e3fc705bf48461f1e"
+    },
+    {
+      "key": "file:视频/第二讲尽调特别关注及被否原因分析",
+      "path": "subtitles/华尔街/05 IPO尽职调查实务专题/第二讲 尽调特别关注及被否原因分析.srt",
+      "title": "第二讲 尽调特别关注及被否原因分析",
+      "lang": "zh-CN",
+      "size": 105820,
+      "sha256": "c768d53bc8d04f04381463c2140207338257cf8cd973fc68d683416705528a64"
+    },
+    {
+      "key": "file:视频/第四节如何判断持续盈利能力",
+      "path": "subtitles/华尔街/05 IPO尽职调查实务专题/第四节 如何判断持续盈利能力.srt",
+      "title": "第四节 如何判断持续盈利能力",
+      "lang": "zh-CN",
+      "size": 67457,
+      "sha256": "1d9d35265e4214a818e1cc65373e63611b95ed5435a6cad431f2636467ef4f86"
+    },
+    {
+      "key": "file:视频/并购交易的交易文件起草与谈判",
+      "path": "subtitles/华尔街/06 并购交易法律要点解析/并购交易的交易文件起草与谈判.srt",
+      "title": "并购交易的交易文件起草与谈判",
+      "lang": "zh-CN",
+      "size": 65449,
+      "sha256": "379c499e93f327a1243ede0021a5acf8d53f0246cd533e6397b93cc4c6e03800"
+    },
+    {
+      "key": "file:视频/并购交易的尽职调查工作",
+      "path": "subtitles/华尔街/06 并购交易法律要点解析/并购交易的尽职调查工作.srt",
+      "title": "并购交易的尽职调查工作",
+      "lang": "zh-CN",
+      "size": 72573,
+      "sha256": "84c42548425e7fe8a7daf6e9718647a838a158044941c6d8a47937662948fdb9"
+    },
+    {
+      "key": "file:视频/并购交易的最后步骤交割环节操作",
+      "path": "subtitles/华尔街/06 并购交易法律要点解析/并购交易的最后步骤交割环节操作.srt",
+      "title": "并购交易的最后步骤交割环节操作",
+      "lang": "zh-CN",
+      "size": 51249,
+      "sha256": "d41270031243b47b8f4e604634262fe8c1e9549d15af24be766f96e2edd3b408"
+    },
+    {
+      "key": "file:视频/并购律师交易结构的23操作模式",
+      "path": "subtitles/华尔街/06 并购交易法律要点解析/并购律师交易结构的2＋3操作模式.srt",
+      "title": "并购律师交易结构的2＋3操作模式",
+      "lang": "zh-CN",
+      "size": 68940,
+      "sha256": "be3038cc87a1fada5f81d9c0136339b6775ef87813734bc49b199089de6dd483"
+    },
+    {
+      "key": "file:视频/基础设施项目并购尽职调查一",
+      "path": "subtitles/华尔街/07 基础设施并购尽调专题/基础设施项目并购尽职调查一.srt",
+      "title": "基础设施项目并购尽职调查一",
+      "lang": "zh-CN",
+      "size": 69915,
+      "sha256": "00f518b54cf3977bd5808299d2b7efddcfba2c47b7ffadd877d484ecd0e303d7"
+    },
+    {
+      "key": "file:视频/基础设施项目并购尽职调查三",
+      "path": "subtitles/华尔街/07 基础设施并购尽调专题/基础设施项目并购尽职调查三.srt",
+      "title": "基础设施项目并购尽职调查三",
+      "lang": "zh-CN",
+      "size": 65335,
+      "sha256": "109c5e1b08bf52c731be4f99d4ff00af7b3349dda9ad5b581bedf34ae6c7ff0d"
+    },
+    {
+      "key": "file:视频/基础设施项目并购尽职调查二",
+      "path": "subtitles/华尔街/07 基础设施并购尽调专题/基础设施项目并购尽职调查二.srt",
+      "title": "基础设施项目并购尽职调查二",
+      "lang": "zh-CN",
+      "size": 74749,
+      "sha256": "4794029d00a1c40fc719c724598315c9506f1ec4207eafeb98592fdedbcee6e6"
+    },
+    {
+      "key": "file:视频/第01讲并购模型基础知识",
+      "path": "subtitles/华尔街/08 并购估值建模专题/第01讲 并购模型基础知识.srt",
+      "title": "第01讲 并购模型基础知识",
+      "lang": "zh-CN",
+      "size": 41820,
+      "sha256": "45c1baeef30a5bd6df60bfed0048fab47d80c7e8f8745538a60872b6d2d1d546"
+    },
+    {
+      "key": "file:视频/第02讲merge模型实战",
+      "path": "subtitles/华尔街/08 并购估值建模专题/第02讲 merge模型实战.srt",
+      "title": "第02讲 merge模型实战",
+      "lang": "zh-CN",
+      "size": 47608,
+      "sha256": "c3a5564d43ade7c731daaea68d8bdc5f7b48d886c8d6c48c3810bb7e3464f433"
+    },
+    {
+      "key": "file:视频/第03讲lbo基础知识",
+      "path": "subtitles/华尔街/08 并购估值建模专题/第03讲 LBO基础知识.srt",
+      "title": "第03讲 LBO基础知识",
+      "lang": "zh-CN",
+      "size": 41855,
+      "sha256": "e1d3c59ff07c9a87525ede3e21348d49f863d172f035afd1944fbc3658bc27ab"
+    },
+    {
+      "key": "file:视频/第04讲lbo模型搭建1从基本模型到交易结构",
+      "path": "subtitles/华尔街/08 并购估值建模专题/第04讲 LBO模型搭建（1）从基本模型到交易结构.srt",
+      "title": "第04讲 LBO模型搭建（1）从基本模型到交易结构",
+      "lang": "zh-CN",
+      "size": 35900,
+      "sha256": "f9086e86d9962a2aa8668de7b8008a14f1cd4b1f1d7433ba5591ef8afaf4b21a"
+    },
+    {
+      "key": "file:视频/第05讲lbo模型搭建2完成postlbo模型进行lbo分析",
+      "path": "subtitles/华尔街/08 并购估值建模专题/第05讲 LBO模型搭建（2）完成Post-LBO模型、进行LBO分析.srt",
+      "title": "第05讲 LBO模型搭建（2）完成Post-LBO模型、进行LBO分析",
+      "lang": "zh-CN",
+      "size": 38613,
+      "sha256": "a9153d5f4df9d860239fd709064ba4bd3e05311454a728b13eda0a7c95f4a523"
+    },
+    {
+      "key": "file:视频/债券概述上",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/债券概述（上）.srt",
+      "title": "债券概述（上）",
+      "lang": "zh-CN",
+      "size": 44757,
+      "sha256": "75f6d8319d17f11fe4aeae4ffed8553c7ae06fcb9f00bfd98a6b90ac93a4ba79"
+    },
+    {
+      "key": "file:视频/债券概述下",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/债券概述（下）.srt",
+      "title": "债券概述（下）",
+      "lang": "zh-CN",
+      "size": 20820,
+      "sha256": "bc2ca4363bcf5e6d59f93e8d3fac3bbd341099eef490bc3bc9590a762a6e2651"
+    },
+    {
+      "key": "file:视频/债券概述中",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/债券概述（中）.srt",
+      "title": "债券概述（中）",
+      "lang": "zh-CN",
+      "size": 46858,
+      "sha256": "d6d6193dc887dd4f60501e8a1cf9207381202e0f961932aabced1d2cbacb2f36"
+    },
+    {
+      "key": "file:视频/原始权益人和其他参与人调查",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/原始权益人和其他参与人调查.srt",
+      "title": "原始权益人和其他参与人调查",
+      "lang": "zh-CN",
+      "size": 18462,
+      "sha256": "ce796df861bfcdfbbef9ded66b36ae6781e4799d958cd85e20ecbfdb7cc5c3e5"
+    },
+    {
+      "key": "file:视频/发债尽职调查方法上",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/发债尽职调查方法（上）.srt",
+      "title": "发债尽职调查方法（上）",
+      "lang": "zh-CN",
+      "size": 25716,
+      "sha256": "f47ad34280dc1a2f8d7990d5f2109f8711651f4eaf38cabd07f36e9162e271d0"
+    },
+    {
+      "key": "file:视频/发债尽职调查方法下",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/发债尽职调查方法（下）.srt",
+      "title": "发债尽职调查方法（下）",
+      "lang": "zh-CN",
+      "size": 11654,
+      "sha256": "664665c8e325ebeadda204217b506bf85228e18ee478d92768f5352cf7f9d5a7"
+    },
+    {
+      "key": "file:视频/发债尽职调查方法中",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/发债尽职调查方法（中）.srt",
+      "title": "发债尽职调查方法（中）",
+      "lang": "zh-CN",
+      "size": 47613,
+      "sha256": "5c2c553964eb0505b9b4d68dbad97d1c25ed4d68ef1e8b9c64b530d2c6cd8601"
+    },
+    {
+      "key": "file:视频/发行人主体资格核查",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/发行人主体资格核查.srt",
+      "title": "发行人主体资格核查",
+      "lang": "zh-CN",
+      "size": 39006,
+      "sha256": "c6686632b4d09e43d1d7f35ae5d6fe63b53b8289baca31054bf460318bd4952c"
+    },
+    {
+      "key": "file:视频/发行人增信措施核查",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/发行人增信措施核查.srt",
+      "title": "发行人增信措施核查",
+      "lang": "zh-CN",
+      "size": 25033,
+      "sha256": "1ac6ff7ca5ad157a5bde634bfe42cbc904efa42e22bab69437b9b8b88f670efa"
+    },
+    {
+      "key": "file:视频/发行条件的核查上",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/发行条件的核查(上）.srt",
+      "title": "发行条件的核查(上）",
+      "lang": "zh-CN",
+      "size": 24590,
+      "sha256": "6372fba269074ebcd2fdbc6d1e13ad734d96fa8f378ad86e52a853efddbf65eb"
+    },
+    {
+      "key": "file:视频/发行条件的核查下",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/发行条件的核查（下）.srt",
+      "title": "发行条件的核查（下）",
+      "lang": "zh-CN",
+      "size": 33167,
+      "sha256": "273cbca1b9d58080285673c6029bfa20107bdba30ca0b17501918e9476d23a3b"
+    },
+    {
+      "key": "file:视频/基础资产的尽职调查下",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/基础资产的尽职调查(下).srt",
+      "title": "基础资产的尽职调查(下)",
+      "lang": "zh-CN",
+      "size": 49789,
+      "sha256": "b24b4c863be37d1017443f50aedfc5699c6b723942b4564450dadf503b6940ee"
+    },
+    {
+      "key": "file:视频/基础资产的尽职调查上",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/基础资产的尽职调查（上）.srt",
+      "title": "基础资产的尽职调查（上）",
+      "lang": "zh-CN",
+      "size": 29424,
+      "sha256": "b8bb016f190028af450bc0bbd42d497a8426c04d8459cbfb49827d7c55dbe4b3"
+    },
+    {
+      "key": "file:视频/风险因素及重大提示",
+      "path": "subtitles/华尔街/09 债券尽职调查实务详解/风险因素及重大提示.srt",
+      "title": "风险因素及重大提示",
+      "lang": "zh-CN",
+      "size": 16764,
+      "sha256": "bf19515d567edb38f6db5853b8a648fea20134c67102b2defababc4c5711d66f"
+    },
+    {
+      "key": "file:视频/不良资产处置实务及案例解析一",
+      "path": "subtitles/华尔街/10 不良资产处置常见问题及案例分析/不良资产处置实务及案例解析（一）.srt",
+      "title": "不良资产处置实务及案例解析（一）",
+      "lang": "zh-CN",
+      "size": 72935,
+      "sha256": "309aeca410cbe6f76a9995c45fdb17c8272ceb939916a44f9a69ab62a2bb4789"
+    },
+    {
+      "key": "file:视频/不良资产处置实务及案例解析二",
+      "path": "subtitles/华尔街/10 不良资产处置常见问题及案例分析/不良资产处置实务及案例解析（二）.srt",
+      "title": "不良资产处置实务及案例解析（二）",
+      "lang": "zh-CN",
+      "size": 66238,
+      "sha256": "c3255744833f4ebd4bc7f51eff1154f7f94294a7394d1c640a5c3634f6436cc8"
     },
     {
       "key": "yt:pfR1t11tj2w",
