@@ -460,7 +460,13 @@ def cmd_link_subs(args):
 
     inserted = updated = missing_file = no_key = 0
     for l in lessons:
-        rel = key_to_rel.get(l["key"])
+        # Index keys are resource identities (yt:ID / file:sig); fall back to
+        # the course-scoped lesson key for completeness.
+        rel = (
+            key_to_rel.get(l.get("resourceKey"))
+            or key_to_rel.get(l.get("lessonKey"))
+            or key_to_rel.get(l.get("key"))
+        )
         if not rel:
             no_key += 1
             continue

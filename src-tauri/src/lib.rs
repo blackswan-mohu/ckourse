@@ -117,6 +117,9 @@ pub fn run() {
             commands::assign_course_series,
             commands::sync_default_repo,
             commands::sync_run,
+            commands::sync_export,
+            commands::sync_import,
+            commands::sync_open_launcher,
         ])
         .run(tauri::generate_context!())
         .expect("error while running tauri application");

@@ -258,6 +258,24 @@ export async function syncDefaultRepo(): Promise<string> {
   return invoke<string>("sync_default_repo");
 }
 
+/** Export local progress into <repo>/learning/progress.json (offline, no git). */
+export async function syncExport(repoPath: string): Promise<string> {
+  return invoke<string>("sync_export", { repoPath });
+}
+
+/** Merge repo learning/progress.json into this DB and re-link subtitles. */
+export async function syncImport(repoPath: string): Promise<string> {
+  return invoke<string>("sync_import", { repoPath });
+}
+
+/** Open the Terminal .command launcher that performs git push/pull (SSH). */
+export async function syncOpenLauncher(
+  action: "push" | "pull",
+  repoPath: string,
+): Promise<void> {
+  return invoke("sync_open_launcher", { action, repoPath });
+}
+
 export async function syncRun(
   action: "push" | "pull",
   repoPath: string,

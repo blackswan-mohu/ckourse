@@ -3,13 +3,62 @@ use std::process::Command;
 
 use tauri::Manager;
 
+fn enriched_path() -> String {
+    let extra_path = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin";
+    let base_path = std::env::var("PATH").unwrap_or_default();
+    if base_path.is_empty() {
+        extra_path.to_string()
+    } else {
+        format!("{extra_path}:{base_path}")
+    }
+}
+
+fn db_path(app: &tauri::AppHandle) -> Result<PathBuf, String> {
+    Ok(app
+        .path()
+        .app_data_dir()
+        .map_err(|e| e.to_string())?
+        .join("ckourse.db"))
+}
+
+fn py_script(repo: &str) -> PathBuf {
+    PathBuf::from(repo).join("scripts").join("learning_sync.py")
+}
+
+fn run_py(repo: &str, args: &[&str], db: &PathBuf) -> Result<String, String> {
+    let script = py_script(repo);
+    if !script.is_file() {
+        return Err(format!("找不到同步脚本：{}", script.display()));
+    }
+    let mut cmd = Command::new("python3");
+    cmd.arg(&script).args(args).arg("--db").arg(db);
+    let output = cmd
+        .current_dir(repo)
+        .env("PATH", enriched_path())
+        .output()
+        .map_err(|e| format!("无法启动 python3：{e}"))?;
+
+    let mut text = String::new();
+    text.push_str(&String::from_utf8_lossy(&output.stdout));
+    if !output.stderr.is_empty() {
+        if !text.is_empty() && !text.ends_with('\n') {
+            text.push('\n');
+        }
+        text.push_str(&String::from_utf8_lossy(&output.stderr));
+    }
+    if !output.status.success() {
+        return Err(format!("同步失败（退出码 {:?}）\n{text}", output.status.code()));
+    }
+    Ok(text)
+}
+
 /// Best-effort guess of the ckourse git checkout next to the data directory.
 #[tauri::command]
 pub fn sync_default_repo(app: tauri::AppHandle) -> Result<String, String> {
     let mut candidates: Vec<PathBuf> = Vec::new();
 
     if let Ok(dir) = app.path().app_data_dir() {
-        if let Ok(canon) = dunce_canonicalize(&dir) {
+        if let Ok(canon) = std::fs::canonicalize(&dir) {
             // Data dir is often a symlink to `<workspace>/Ckourse数据`.
             if canon.file_name().and_then(|n| n.to_str()) == Some("Ckourse数据") {
                 if let Some(parent) = canon.parent() {
@@ -24,11 +73,10 @@ pub fn sync_default_repo(app: tauri::AppHandle) -> Result<String, String> {
     }
 
     for c in &candidates {
-        if c.join("scripts").join("sync-learning.sh").is_file() {
+        if c.join("scripts").join("learning_sync.py").is_file() {
             return Ok(c.to_string_lossy().to_string());
         }
     }
-    // Return the first plausible path anyway so the input is prefilled.
     Ok(candidates
         .into_iter()
         .find(|p| p.to_string_lossy().contains("ckourse"))
@@ -36,13 +84,56 @@ pub fn sync_default_repo(app: tauri::AppHandle) -> Result<String, String> {
         .unwrap_or_default())
 }
 
-fn dunce_canonicalize(p: &std::path::Path) -> std::io::Result<PathBuf> {
-    // std::fs::canonicalize resolves the Ckourse数据 symlink on macOS.
-    std::fs::canonicalize(p)
+/// Export learning data into `<repo>/learning/progress.json` (no network/git).
+#[tauri::command]
+pub fn sync_export(app: tauri::AppHandle, repo_path: String) -> Result<String, String> {
+    let db = db_path(&app)?;
+    run_py(&repo_path, &["export"], &db)
 }
 
-/// Run the git sync wrapper (`push` or `pull`) inside the configured checkout.
-/// Output (stdout+stderr) is returned for the settings panel.
+/// Merge `<repo>/learning/progress.json` into this database and re-link subtitles.
+/// No network/git — safe to run offline; merge never rolls progress backwards.
+#[tauri::command]
+pub fn sync_import(app: tauri::AppHandle, repo_path: String) -> Result<String, String> {
+    let db = db_path(&app)?;
+    let progress = PathBuf::from(&repo_path).join("learning").join("progress.json");
+    if !progress.is_file() {
+        return Err(format!("找不到进度文件：{}", progress.display()));
+    }
+    let mut out = run_py(
+        &repo_path,
+        &["import", "--in", &progress.to_string_lossy(), "--mode", "merge"],
+        &db,
+    )?;
+    out.push('\n');
+    out.push_str(&run_py(&repo_path, &["link-subs"], &db)?);
+    Ok(out)
+}
+
+/// Open the Terminal launcher for git push/pull (SSH/agent works in Terminal).
+/// The in-app webview deliberately does not perform git-over-SSH itself.
+#[tauri::command]
+pub fn sync_open_launcher(repo_path: String, action: String) -> Result<(), String> {
+    let name = if action == "pull" {
+        "同步进度-从GitHub拉取.command"
+    } else {
+        "同步进度-推送到GitHub.command"
+    };
+    let path = PathBuf::from(&repo_path).join(name);
+    if !path.is_file() {
+        return Err(format!("找不到启动器：{}", path.display()));
+    }
+    let status = Command::new("open")
+        .arg(&path)
+        .status()
+        .map_err(|e| format!("无法打开终端脚本：{e}"))?;
+    if !status.success() {
+        return Err("打开终端脚本失败".to_string());
+    }
+    Ok(())
+}
+
+/// Run the git wrapper directly (kept for advanced/terminal-less flows).
 #[tauri::command]
 pub fn sync_run(
     app: tauri::AppHandle,
@@ -52,37 +143,18 @@ pub fn sync_run(
     if action != "push" && action != "pull" {
         return Err(format!("未知同步动作：{action}"));
     }
-    let repo = PathBuf::from(&repo_path);
-    let script = repo.join("scripts").join("sync-learning.sh");
+    let db = db_path(&app)?;
+    let script = PathBuf::from(&repo_path).join("scripts").join("sync-learning.sh");
     if !script.is_file() {
-        return Err(format!(
-            "在仓库路径里找不到 scripts/sync-learning.sh：{}",
-            script.display()
-        ));
+        return Err(format!("在仓库路径里找不到 scripts/sync-learning.sh：{}", script.display()));
     }
-
-    let db_path = app
-        .path()
-        .app_data_dir()
-        .map_err(|e| e.to_string())?
-        .join("ckourse.db");
-
-    // GUI apps on macOS get a minimal PATH; make sure homebrew + system bins are present.
-    let extra_path = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin";
-    let base_path = std::env::var("PATH").unwrap_or_default();
-    let path_env = if base_path.is_empty() {
-        extra_path.to_string()
-    } else {
-        format!("{extra_path}:{base_path}")
-    };
-
     let output = Command::new("/bin/bash")
         .arg(&script)
         .arg(&action)
         .arg("--db")
-        .arg(&db_path)
-        .current_dir(&repo)
-        .env("PATH", path_env)
+        .arg(&db)
+        .current_dir(&repo_path)
+        .env("PATH", enriched_path())
         .output()
         .map_err(|e| format!("无法启动同步脚本：{e}"))?;
 
@@ -95,10 +167,7 @@ pub fn sync_run(
         text.push_str(&String::from_utf8_lossy(&output.stderr));
     }
     if !output.status.success() {
-        return Err(format!(
-            "同步脚本退出码 {:?}\n{text}",
-            output.status.code()
-        ));
+        return Err(format!("同步脚本退出码 {:?}\n{text}", output.status.code()));
     }
     Ok(text)
 }

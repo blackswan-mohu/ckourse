@@ -8,6 +8,7 @@ import { Bookmarks } from "@/pages/Bookmarks";
 import { Progress } from "@/pages/Progress";
 import { Notes } from "@/pages/Notes";
 import { Settings } from "@/pages/Settings";
+import { SyncPage } from "@/pages/Sync";
 import { ActivePathContext } from "@/hooks/usePageVisible";
 import { sectionMemory } from "@/hooks/useSectionMemory";
 import { SettingsContext, useSettingsProvider } from "@/hooks/useSettings";
@@ -84,6 +85,7 @@ function KeepAliveRoutes() {
             <Route path="/bookmarks" element={<Bookmarks />} />
             <Route path="/progress" element={<Progress />} />
             <Route path="/notes" element={<Notes />} />
+            <Route path="/sync" element={<SyncPage />} />
             <Route path="/settings" element={<Settings />} />
             <Route path="/course/:courseId" element={<CourseDetail />} />
           </Routes>

@@ -3,6 +3,7 @@ import {
   ChartBarIcon as ChartBar,
   BookmarkSimpleIcon as BookmarkSimple,
   NotepadIcon as Notepad,
+  GitBranchIcon as GitBranch,
   GearSixIcon as GearSix,
 } from "@phosphor-icons/react";
 import { EASE } from "@/lib/constants";
@@ -19,6 +20,7 @@ export const navigationItems: NavItem[] = [
   { icon: BookmarkSimple, label: "Saved", path: "/bookmarks" },
   { icon: Notepad, label: "Notes", path: "/notes" },
   { icon: ChartBar, label: "Progress", path: "/progress" },
+  { icon: GitBranch, label: "同步", path: "/sync" },
 ];
 
 export const appItems: NavItem[] = [
@@ -30,6 +32,7 @@ export const routeTitles: Record<string, string> = {
   "/bookmarks": "Saved",
   "/progress": "Progress",
   "/notes": "Notes",
+  "/sync": "跨终端同步",
   "/settings": "Settings",
   "/import": "Import Course",
 };
