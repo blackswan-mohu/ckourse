@@ -1,0 +1,7 @@
+# 真实签发清单含临时签名地址，勿提交
+manifests/*.json
+!*.example.json
+# 下载中间产物
+work/
+__pycache__/
+*.pyc

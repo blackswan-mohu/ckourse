@@ -1,0 +1,18 @@
+[
+  {
+    "cid": 1335,
+    "tid": 16861,
+    "title": "第01讲 揭开尽职调查的面纱",
+    "length": 3949,
+    "version": 6,
+    "master": "https://play.qiqiuyun.net/sdk_api/video/hls_playlist.m3u8?resNo=EXAMPLE_RESNO&token=EXAMPLE_SHORT_LIVED_JWT&lang=zh-CN&ssl=1"
+  },
+  {
+    "cid": 1335,
+    "tid": 16862,
+    "title": "第02讲 如何做好尽职调查",
+    "length": 3606,
+    "version": 10,
+    "master": "https://play.qiqiuyun.net/sdk_api/video/hls_playlist.m3u8?resNo=EXAMPLE_RESNO_2&token=EXAMPLE_SHORT_LIVED_JWT_2&lang=zh-CN&ssl=1"
+  }
+]
