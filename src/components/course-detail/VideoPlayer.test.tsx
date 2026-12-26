@@ -82,6 +82,32 @@ describe("local TS preparation", () => {
   });
 });
 
+it("hides the paused play overlay with the controls and reveals both on mouse movement", () => {
+  vi.useFakeTimers();
+  try {
+    const view = render(<MemoryRouter><VideoPlayer lesson={{ ...lesson(1), videoPath: "/lesson.mp4" }} subtitles={[]} hasNext={false} /></MemoryRouter>);
+    const video = view.container.querySelector("video")!;
+    Object.defineProperty(video, "duration", { value: 10 });
+    fireEvent.durationChange(video);
+    fireEvent.play(video);
+    fireEvent.pause(video);
+    const overlay = view.getByTestId("course-detail__VideoPlayer__playOverlayBtn");
+    const controls = view.getByTestId("course-detail__VideoPlayer__controls");
+    const player = view.getByRole("region", { name: "Video player" });
+    const hidden = () => [overlay, controls].map(el => el.hasAttribute("inert"));
+    expect(hidden()).toEqual([false, false]);
+    act(() => vi.advanceTimersByTime(1500));
+    expect(hidden()).toEqual([true, true]);
+    fireEvent.mouseMove(player);
+    expect(hidden()).toEqual([false, false]);
+    fireEvent.mouseLeave(player);
+    act(() => vi.advanceTimersByTime(300));
+    expect(hidden()).toEqual([true, true]);
+  } finally {
+    vi.useRealTimers();
+  }
+});
+
 describe("subtitle button", () => {
   const singleSub: Subtitle[] = [
     { id: 1, lessonId: 1, path: "/tmp/lesson.srt", language: "中文（本地生成）" },

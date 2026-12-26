@@ -915,9 +915,8 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
     setIsPlaying(false);
     setIsBuffering(false);
     onPlayStateChange?.(false);
-    setShowControls(true);
-    if (hideTimeoutRef.current) clearTimeout(hideTimeoutRef.current);
-  }, [onPlayStateChange]);
+    resetHideTimer();
+  }, [onPlayStateChange, resetHideTimer]);
 
   const handleEnded = useCallback(() => {
     setHasEnded(true);
@@ -1471,7 +1470,12 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
           data-testid="course-detail__VideoPlayer__playOverlayBtn"
           onClick={togglePlay}
           aria-label="Play"
-          className="absolute inset-0 flex items-center justify-center"
+          inert={!controlsVisible}
+          className={cn(
+            "absolute inset-0 flex items-center justify-center transition-opacity duration-300 motion-reduce:transition-none",
+            controlsVisible ? "opacity-100" : "pointer-events-none opacity-0",
+          )}
+          style={{ transitionTimingFunction: EASE_OUT }}
         >
           <div
             className="flex size-16 items-center justify-center rounded-full text-white backdrop-blur-sm transition-transform hover:scale-110"
