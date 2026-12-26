@@ -332,7 +332,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   const [videoInset, setVideoInset] = useState(0);
   const [showVolumeSlider, setShowVolumeSlider] = useState(false);
   const [showSpeedMenu, setShowSpeedMenu] = useState(false);
-  const [showSubtitleMenu, setShowSubtitleMenu] = useState(false);
+  const [showSubStyleMenu, setShowSubStyleMenu] = useState(false);
   const [playbackSpeed, setPlaybackSpeed] = useState(defaultSpeed);
   const [activeSubtitleIdx, setActiveSubtitleIdx] = useState(-1);
   const [isSeeking, setIsSeeking] = useState(false);
@@ -342,9 +342,6 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   const [buffered, setBuffered] = useState(0);
   const [isFullscreen, setIsFullscreen] = useState(false);
   const [subStyle, setSubStyle] = useState<SubtitleStyle>(loadSubStyle);
-  const [subMenuView, setSubMenuView] = useState<"tracks" | "settings">(
-    "tracks",
-  );
   const [autoSkipRemaining, setAutoSkipRemaining] = useState(autoSkipSeconds);
   const [autoSkipCancelled, setAutoSkipCancelled] = useState(false);
 
@@ -563,7 +560,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   // Keep menus, scrubbing and keyboard-focused controls available while in use.
   const scheduleControlsHide = useCallback((delay: number) => {
     if (hideTimeoutRef.current) clearTimeout(hideTimeoutRef.current);
-    if (showSpeedMenu || showSubtitleMenu || isSeekingRef.current) return;
+    if (showSpeedMenu || showSubStyleMenu || isSeekingRef.current) return;
     hideTimeoutRef.current = setTimeout(() => {
       const focused = document.activeElement;
       if (
@@ -575,7 +572,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
       setShowControls(false);
       setShowVolumeSlider(false);
     }, delay);
-  }, [showSpeedMenu, showSubtitleMenu]);
+  }, [showSpeedMenu, showSubStyleMenu]);
 
   const resetHideTimer = useCallback(() => {
     setShowControls(true);
@@ -622,6 +619,18 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
     };
   }, [lesson?.id, isFullscreen]);
 
+  // Cycle subtitle tracks: off -> first -> ... -> last -> off. With the usual
+  // one track per lesson this is a plain on/off toggle.
+  const cycleSubtitles = useCallback(() => {
+    if (subtitles.length === 0) return;
+    setActiveSubtitleIdx((prev) => {
+      const next = prev + 1 >= subtitles.length ? -1 : prev + 1;
+      preferredSubLangRef.current =
+        next >= 0 ? (subtitles[next].language ?? null) : null;
+      return next;
+    });
+  }, [subtitles]);
+
   useEffect(() => {
     function handleKeyDown(e: KeyboardEvent) {
       if (!videoRef.current) return;
@@ -634,7 +643,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
       switch (e.key) {
         case "Escape":
           setShowSpeedMenu(false);
-          setShowSubtitleMenu(false);
+          setShowSubStyleMenu(false);
           if (document.fullscreenElement) {
             e.preventDefault();
             safeDomPromise(
@@ -725,7 +734,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [playbackSpeed, hasEnded, skipSeconds, resetHideTimer]);
+  }, [playbackSpeed, hasEnded, skipSeconds, resetHideTimer, cycleSubtitles]);
 
   const togglePlay = useCallback(() => {
     if (!videoRef.current) return;
@@ -781,26 +790,6 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
     playbackSpeedRef.current = speed;
     setShowSpeedMenu(false);
   }, []);
-
-  const cycleSubtitles = useCallback(() => {
-    if (subtitles.length === 0) return;
-    setActiveSubtitleIdx((prev) => {
-      const next = prev + 1 >= subtitles.length ? -1 : prev + 1;
-      preferredSubLangRef.current =
-        next >= 0 ? (subtitles[next].language ?? null) : null;
-      return next;
-    });
-  }, [subtitles]);
-
-  const selectSubtitle = useCallback(
-    (idx: number) => {
-      setActiveSubtitleIdx(idx);
-      preferredSubLangRef.current =
-        idx >= 0 ? (subtitles[idx]?.language ?? null) : null;
-      setShowSubtitleMenu(false);
-    },
-    [subtitles],
-  );
 
   // Fullscreen via DOM Fullscreen API (enabled by macos-private-api on macOS)
   const toggleFullscreen = useCallback(() => {
@@ -1200,10 +1189,10 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
   }, []);
 
   useEffect(() => {
-    if (!showSpeedMenu && !showSubtitleMenu) return;
+    if (!showSpeedMenu && !showSubStyleMenu) return;
     const handleClick = () => {
       setShowSpeedMenu(false);
-      setShowSubtitleMenu(false);
+      setShowSubStyleMenu(false);
     };
     // Delay to avoid closing immediately
     const timer = setTimeout(
@@ -1214,11 +1203,11 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
       clearTimeout(timer);
       window.removeEventListener("click", handleClick);
     };
-  }, [showSpeedMenu, showSubtitleMenu]);
+  }, [showSpeedMenu, showSubStyleMenu]);
 
   const VolumeIcon = isMuted || volume === 0 ? SpeakerSlash : volume < 0.5 ? SpeakerLow : SpeakerHigh;
   const progress = videoDuration > 0 ? (videoTime / videoDuration) * 100 : 0;
-  const controlsVisible = showControls || isSeeking || showSpeedMenu || showSubtitleMenu;
+  const controlsVisible = showControls || isSeeking || showSpeedMenu || showSubStyleMenu;
 
   if (!lesson) {
     return (
@@ -1629,7 +1618,7 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
               onClick={(e) => {
                 e.stopPropagation();
                 setShowSpeedMenu((s) => !s);
-                setShowSubtitleMenu(false);
+                setShowSubStyleMenu(false);
               }}
               tooltip="Playback speed"
               active={playbackSpeed !== 1}
@@ -1678,164 +1667,103 @@ export const VideoPlayer = forwardRef<VideoPlayerHandle, VideoPlayerProps>(funct
                 testId="course-detail__VideoPlayer__subtitleMenuBtn"
                 onClick={(e) => {
                   e.stopPropagation();
-                  setShowSubtitleMenu((s) => {
-                    if (!s) setSubMenuView("tracks");
-                    return !s;
-                  });
-                  setShowSpeedMenu(false);
+                  // One click turns the lesson's subtitle on; click again to
+                  // turn it off. With several tracks it cycles through them.
+                  cycleSubtitles();
+                  setShowSubStyleMenu(false);
                 }}
                 tooltip="Subtitles (C)"
                 active={activeSubtitleIdx >= 0}
-                expanded={showSubtitleMenu}
+                ariaPressed={activeSubtitleIdx >= 0}
               >
                 <Subtitles className="size-4" />
               </ControlButton>
-              {showSubtitleMenu && (
-                <PopupMenu testId="course-detail__VideoPlayer__subtitleMenu" wide={subMenuView === "settings"}>
-                  {subMenuView === "tracks" ? (
-                    <>
-                      <div className="mb-1 flex items-center justify-between px-2">
-                        <p className="font-sans text-[10px] font-semibold uppercase tracking-wider text-white/60">
-                          Subtitles
-                        </p>
-                        <button
-                          data-testid="course-detail__VideoPlayer__subtitleStyleBtn"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            setSubMenuView("settings");
-                          }}
-                          aria-label="Subtitle style"
-                          title="Subtitle style"
-                          className="rounded p-0.5 text-white/70 transition-colors hover:bg-white/10 hover:text-white"
-                        >
-                          <GearSix className="size-3.5" />
-                        </button>
-                      </div>
-                      <button
-                        data-testid="course-detail__VideoPlayer__subtitlesOffBtn"
+              <ControlButton
+                testId="course-detail__VideoPlayer__subtitleStyleBtn"
+                onClick={(e) => {
+                  e.stopPropagation();
+                  setShowSubStyleMenu((s) => !s);
+                  setShowSpeedMenu(false);
+                }}
+                tooltip="Subtitle style"
+                active={showSubStyleMenu}
+                expanded={showSubStyleMenu}
+              >
+                <GearSix className="size-4" />
+              </ControlButton>
+              {showSubStyleMenu && (
+                <PopupMenu testId="course-detail__VideoPlayer__subtitleMenu" wide>
+                  <p className="mb-2 px-2 font-sans text-[10px] font-semibold uppercase tracking-wider text-white/60">
+                    Subtitle Style
+                  </p>
+
+                  <SubSettingRow label="Size">
+                    {SUB_SIZE_OPTIONS.map((opt) => (
+                      <SubSettingChip
+                        key={opt.value}
+                        testId={`course-detail__VideoPlayer__subtitleSizeOption__${opt.value}`}
+                        label={opt.label}
+                        active={subStyle.fontSize === opt.value}
                         onClick={(e) => {
                           e.stopPropagation();
-                          selectSubtitle(-1);
+                          setSubStyle((s) => ({ ...s, fontSize: opt.value }));
                         }}
-                        aria-pressed={activeSubtitleIdx === -1}
+                      />
+                    ))}
+                  </SubSettingRow>
+
+                  <SubSettingRow label="Color">
+                    {SUB_COLOR_OPTIONS.map((opt) => (
+                      <button
+                        key={opt.value}
+                        data-testid={`course-detail__VideoPlayer__subtitleColorOption__${opt.label.toLowerCase()}`}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSubStyle((s) => ({ ...s, color: opt.value }));
+                        }}
                         className={cn(
-                          "w-full rounded px-2 py-1 text-left font-sans text-xs transition-colors hover:bg-white/10",
-                          activeSubtitleIdx === -1
-                            ? "text-primary font-semibold"
-                            : "text-white/80",
+                          "size-5 rounded-full border-2 transition-all hover:scale-110",
+                          subStyle.color === opt.value
+                            ? "border-primary scale-110"
+                            : "border-white/30 hover:border-white/60",
                         )}
-                      >
-                        Off
-                      </button>
-                      {subtitles.map((sub, i) => (
-                        <button
-                          key={sub.id}
-                          data-testid={`course-detail__VideoPlayer__subtitleTrackOption__${sub.id}`}
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            selectSubtitle(i);
-                          }}
-                          aria-pressed={activeSubtitleIdx === i}
-                          className={cn(
-                            "w-full rounded px-2 py-1 text-left font-sans text-xs transition-colors hover:bg-white/10",
-                            activeSubtitleIdx === i
-                              ? "text-primary font-semibold"
-                              : "text-white/80",
-                          )}
-                        >
-                          {sub.language ?? "Subtitles"}
-                        </button>
-                      ))}
-                    </>
-                  ) : (
-                    <>
-                      <div className="mb-2 flex items-center gap-2 px-2">
-                        <button
-                          data-testid="course-detail__VideoPlayer__subtitleTracksBtn"
-                          onClick={(e) => {
-                            e.stopPropagation();
-                            setSubMenuView("tracks");
-                          }}
-                          aria-label="Back to subtitle tracks"
-                          title="Back"
-                          className="rounded px-1 font-sans text-xs text-white/70 transition-colors hover:bg-white/10 hover:text-white"
-                        >
-                          &larr;
-                        </button>
-                        <p className="font-sans text-[10px] font-semibold uppercase tracking-wider text-white/60">
-                          Subtitle Style
-                        </p>
-                      </div>
+                        style={{ backgroundColor: opt.value }}
+                        title={opt.label}
+                        aria-label={opt.label}
+                        aria-pressed={subStyle.color === opt.value}
+                      />
+                    ))}
+                  </SubSettingRow>
 
-                      <SubSettingRow label="Size">
-                        {SUB_SIZE_OPTIONS.map((opt) => (
-                          <SubSettingChip
-                            key={opt.value}
-                            testId={`course-detail__VideoPlayer__subtitleSizeOption__${opt.value}`}
-                            label={opt.label}
-                            active={subStyle.fontSize === opt.value}
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setSubStyle((s) => ({ ...s, fontSize: opt.value }));
-                            }}
-                          />
-                        ))}
-                      </SubSettingRow>
+                  <SubSettingRow label="Background">
+                    {SUB_BG_OPTIONS.map((opt) => (
+                      <SubSettingChip
+                        key={opt.value}
+                        testId={`course-detail__VideoPlayer__subtitleBackgroundOption__${opt.value}`}
+                        label={opt.label}
+                        active={subStyle.bgOpacity === opt.value}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSubStyle((s) => ({ ...s, bgOpacity: opt.value }));
+                        }}
+                      />
+                    ))}
+                  </SubSettingRow>
 
-                      <SubSettingRow label="Color">
-                        {SUB_COLOR_OPTIONS.map((opt) => (
-                          <button
-                            key={opt.value}
-                            data-testid={`course-detail__VideoPlayer__subtitleColorOption__${opt.label.toLowerCase()}`}
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setSubStyle((s) => ({ ...s, color: opt.value }));
-                            }}
-                            className={cn(
-                              "size-5 rounded-full border-2 transition-all hover:scale-110",
-                              subStyle.color === opt.value
-                                ? "border-primary scale-110"
-                                : "border-white/30 hover:border-white/60",
-                            )}
-                            style={{ backgroundColor: opt.value }}
-                            title={opt.label}
-                            aria-label={opt.label}
-                            aria-pressed={subStyle.color === opt.value}
-                          />
-                        ))}
-                      </SubSettingRow>
-
-                      <SubSettingRow label="Background">
-                        {SUB_BG_OPTIONS.map((opt) => (
-                          <SubSettingChip
-                            key={opt.value}
-                            testId={`course-detail__VideoPlayer__subtitleBackgroundOption__${opt.value}`}
-                            label={opt.label}
-                            active={subStyle.bgOpacity === opt.value}
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setSubStyle((s) => ({ ...s, bgOpacity: opt.value }));
-                            }}
-                          />
-                        ))}
-                      </SubSettingRow>
-
-                      <SubSettingRow label="Position" last>
-                        {SUB_BOTTOM_OPTIONS.map((opt) => (
-                          <SubSettingChip
-                            key={opt.value}
-                            testId={`course-detail__VideoPlayer__subtitlePositionOption__${opt.value}`}
-                            label={opt.label}
-                            active={subStyle.bottomPct === opt.value}
-                            onClick={(e) => {
-                              e.stopPropagation();
-                              setSubStyle((s) => ({ ...s, bottomPct: opt.value }));
-                            }}
-                          />
-                        ))}
-                      </SubSettingRow>
-                    </>
-                  )}
+                  <SubSettingRow label="Position" last>
+                    {SUB_BOTTOM_OPTIONS.map((opt) => (
+                      <SubSettingChip
+                        key={opt.value}
+                        testId={`course-detail__VideoPlayer__subtitlePositionOption__${opt.value}`}
+                        label={opt.label}
+                        active={subStyle.bottomPct === opt.value}
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSubStyle((s) => ({ ...s, bottomPct: opt.value }));
+                        }}
+                      />
+                    ))}
+                  </SubSettingRow>
                 </PopupMenu>
               )}
             </div>
@@ -1877,6 +1805,7 @@ function ControlButton({
   tooltip,
   active,
   expanded,
+  ariaPressed,
   children,
 }: {
   testId: string;
@@ -1884,6 +1813,7 @@ function ControlButton({
   tooltip?: string;
   active?: boolean;
   expanded?: boolean;
+  ariaPressed?: boolean;
   children: React.ReactNode;
 }) {
   return (
@@ -1893,6 +1823,7 @@ function ControlButton({
       title={tooltip}
       aria-label={tooltip}
       aria-expanded={expanded}
+      aria-pressed={ariaPressed}
       className={cn(
         "group/btn relative rounded-md p-1.5 transition-colors hover:bg-white/10",
         active ? "text-primary" : "text-white/90 hover:text-white",

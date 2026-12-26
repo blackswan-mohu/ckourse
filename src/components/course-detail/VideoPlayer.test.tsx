@@ -3,7 +3,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { act, cleanup, fireEvent, render, waitFor } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { VideoPlayer } from "./VideoPlayer";
-import type { Lesson, VideoPlayerHandle } from "@/types";
+import type { Lesson, Subtitle, VideoPlayerHandle } from "@/types";
+import { getSubtitleVtt } from "@/lib/store";
 const { invoke } = vi.hoisted(() => ({ invoke: vi.fn() }));
 vi.mock("@tauri-apps/api/core", () => ({ invoke, convertFileSrc: (path: string, scheme: string) => `${scheme}://localhost/${encodeURIComponent(path)}` }));
 vi.mock("@/lib/posthog", () => ({ reportError: vi.fn() }));
@@ -78,5 +79,59 @@ describe("local TS preparation", () => {
     fireEvent.click(view.getByText("Try again"));
     await waitFor(() => expect(view.container.querySelector("video")!.src).toContain("retried.mp4"));
     expect(invoke).toHaveBeenCalledTimes(2);
+  });
+});
+
+describe("subtitle button", () => {
+  const singleSub: Subtitle[] = [
+    { id: 1, lessonId: 1, path: "/tmp/lesson.srt", language: "中文（本地生成）" },
+  ];
+  const mp4Lesson: Lesson = { ...lesson(1), videoPath: "/Users/test/Desktop/lesson.mp4" };
+
+  beforeEach(() => {
+    vi.mocked(getSubtitleVtt).mockResolvedValue(
+      "WEBVTT\n\n00:00:00.000 --> 00:00:05.000\n字幕内容\n",
+    );
+  });
+
+  it("toggles the lesson subtitle in one click without opening a track list", async () => {
+    const view = render(
+      <MemoryRouter>
+        <VideoPlayer lesson={mp4Lesson} subtitles={singleSub} hasNext={false} />
+      </MemoryRouter>,
+    );
+    const toggle = view.getByTestId("course-detail__VideoPlayer__subtitleMenuBtn");
+
+    expect(toggle.getAttribute("aria-pressed")).toBe("false");
+    expect(view.queryByTestId("course-detail__VideoPlayer__subtitleMenu")).toBeNull();
+
+    fireEvent.click(toggle);
+
+    expect(toggle.getAttribute("aria-pressed")).toBe("true");
+    await waitFor(() =>
+      expect(view.getByTestId("course-detail__VideoPlayer__subtitle").textContent).toContain("字幕内容"),
+    );
+    // No "choose a track" step: the single track is applied directly.
+    expect(view.queryByTestId("course-detail__VideoPlayer__subtitlesOffBtn")).toBeNull();
+    expect(view.queryByText("中文（本地生成）")).toBeNull();
+
+    fireEvent.click(toggle);
+    expect(toggle.getAttribute("aria-pressed")).toBe("false");
+    await waitFor(() =>
+      expect(view.queryByTestId("course-detail__VideoPlayer__subtitle")).toBeNull(),
+    );
+  });
+
+  it("opens the style settings from the gear button", () => {
+    const view = render(
+      <MemoryRouter>
+        <VideoPlayer lesson={mp4Lesson} subtitles={singleSub} hasNext={false} />
+      </MemoryRouter>,
+    );
+    fireEvent.click(view.getByTestId("course-detail__VideoPlayer__subtitleStyleBtn"));
+    expect(view.getByTestId("course-detail__VideoPlayer__subtitleMenu")).toBeTruthy();
+    expect(
+      view.getByTestId("course-detail__VideoPlayer__subtitleSizeOption__14"),
+    ).toBeTruthy();
   });
 });
