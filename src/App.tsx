@@ -73,6 +73,13 @@ function KeepAliveRoutes() {
     });
   }, [location, key, isTransient]);
 
+  // Cached dashboards/notes must read the newly merged SQLite values on return.
+  useEffect(() => {
+    const refresh = () => setCache(previous => new Map([...previous].filter(([id]) => id === key)));
+    window.addEventListener('ckourse:progress-imported', refresh);
+    return () => window.removeEventListener('ckourse:progress-imported', refresh);
+  }, [key]);
+
   return (
     <ActivePathContext.Provider value={key}>
       {Array.from(cache.entries()).map(([cachedKey, cachedLocation]) => (

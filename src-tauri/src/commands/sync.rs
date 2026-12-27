@@ -3,6 +3,24 @@ use std::process::Command;
 
 use tauri::Manager;
 
+#[cfg(windows)]
+fn enriched_path() -> String { std::env::var("PATH").unwrap_or_default() }
+
+fn python_command() -> Command {
+    #[cfg(windows)]
+    {
+        use std::os::windows::process::CommandExt;
+        let local = PathBuf::from(r"D:\miniconda3\python.exe");
+        let mut cmd = Command::new(if local.is_file() { local } else { PathBuf::from("python.exe") });
+        cmd.creation_flags(0x08000000);
+        cmd.args(["-I", "-B", "-X", "utf8"]);
+        cmd
+    }
+    #[cfg(not(windows))]
+    { let mut cmd = Command::new("python3"); cmd.args(["-I", "-B", "-X", "utf8"]); cmd }
+}
+
+#[cfg(not(windows))]
 fn enriched_path() -> String {
     let extra_path = "/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin";
     let base_path = std::env::var("PATH").unwrap_or_default();
@@ -30,7 +48,7 @@ fn run_py(repo: &str, args: &[&str], db: &PathBuf) -> Result<String, String> {
     if !script.is_file() {
         return Err(format!("找不到同步脚本：{}", script.display()));
     }
-    let mut cmd = Command::new("python3");
+    let mut cmd = python_command();
     cmd.arg(&script).args(args).arg("--db").arg(db);
     let output = cmd
         .current_dir(repo)
@@ -56,6 +74,8 @@ fn run_py(repo: &str, args: &[&str], db: &PathBuf) -> Result<String, String> {
 #[tauri::command]
 pub fn sync_default_repo(app: tauri::AppHandle) -> Result<String, String> {
     let mut candidates: Vec<PathBuf> = Vec::new();
+    #[cfg(windows)]
+    candidates.push(PathBuf::from(r"D:\video_lesson\ckourse"));
 
     if let Ok(dir) = app.path().app_data_dir() {
         if let Ok(canon) = std::fs::canonicalize(&dir) {
@@ -133,41 +153,20 @@ pub fn sync_open_launcher(repo_path: String, action: String) -> Result<(), Strin
     Ok(())
 }
 
-/// Run the git wrapper directly (kept for advanced/terminal-less flows).
+/// Run the installed worker off the UI thread. It reads the selected repo only as Git data.
 #[tauri::command]
-pub fn sync_run(
-    app: tauri::AppHandle,
-    action: String,
-    repo_path: String,
-) -> Result<String, String> {
-    if action != "push" && action != "pull" {
-        return Err(format!("未知同步动作：{action}"));
-    }
+pub async fn sync_run(app: tauri::AppHandle, action: String, repo_path: String) -> Result<String, String> {
+    if !matches!(action.as_str(), "push" | "pull") { return Err("未知同步动作".into()); }
     let db = db_path(&app)?;
-    let script = PathBuf::from(&repo_path).join("scripts").join("sync-learning.sh");
-    if !script.is_file() {
-        return Err(format!("在仓库路径里找不到 scripts/sync-learning.sh：{}", script.display()));
-    }
-    let output = Command::new("/bin/bash")
-        .arg(&script)
-        .arg(&action)
-        .arg("--db")
-        .arg(&db)
-        .current_dir(&repo_path)
-        .env("PATH", enriched_path())
-        .output()
-        .map_err(|e| format!("无法启动同步脚本：{e}"))?;
-
-    let mut text = String::new();
-    text.push_str(&String::from_utf8_lossy(&output.stdout));
-    if !output.stderr.is_empty() {
-        if !text.is_empty() && !text.ends_with('\n') {
-            text.push('\n');
-        }
-        text.push_str(&String::from_utf8_lossy(&output.stderr));
-    }
-    if !output.status.success() {
-        return Err(format!("同步脚本退出码 {:?}\n{text}", output.status.code()));
-    }
-    Ok(text)
+    let script = app.path().resource_dir().map_err(|e| e.to_string())?.join("sync/app_progress_git.py");
+    tauri::async_runtime::spawn_blocking(move || {
+        static SYNC_LOCK: std::sync::Mutex<()> = std::sync::Mutex::new(());
+        let _guard = SYNC_LOCK.try_lock().map_err(|_| "已有同步进行中，请稍候。".to_string())?;
+        if !script.is_file() { return Err("安装包缺少进度同步组件，请重新安装。".into()); }
+        let output = python_command().arg(script).arg(action).arg("--repo").arg(&repo_path)
+            .arg("--db").arg(db).env("PATH", enriched_path()).output()
+            .map_err(|e| format!("无法启动同步组件，请检查 Python 安装：{e}"))?;
+        if !output.status.success() { return Err(String::from_utf8_lossy(&output.stderr).trim().to_string()); }
+        Ok(String::from_utf8_lossy(&output.stdout).trim().to_string())
+    }).await.map_err(|e| e.to_string())?
 }

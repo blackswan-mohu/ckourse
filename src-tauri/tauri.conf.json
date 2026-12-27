@@ -58,9 +58,11 @@
       "entitlements": null
     },
     "createUpdaterArtifacts": true,
-    "resources": [
-      "licenses/"
-    ]
+    "resources": {
+      "licenses/": "licenses/",
+      "../scripts/app_progress_git.py": "sync/app_progress_git.py",
+      "../scripts/learning_sync.py": "sync/learning_sync.py"
+    }
   },
   "plugins": {
     "updater": {

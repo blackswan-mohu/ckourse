@@ -1,186 +1,62 @@
-import { useEffect, useState } from "react";
-import {
-  GitBranchIcon,
-  CloudArrowUpIcon,
-  ArrowDownIcon,
-  FloppyDiskIcon,
-  ArrowsClockwiseIcon,
-  TerminalWindowIcon,
-} from "@phosphor-icons/react";
+import { useEffect, useRef, useState } from "react";
+import { ArrowDownIcon, CloudArrowUpIcon } from "@phosphor-icons/react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import {
-  getAllSettings,
-  setSetting,
-  syncDefaultRepo,
-  syncExport,
-  syncImport,
-  syncOpenLauncher,
-} from "@/lib/store";
+import { getAllSettings, setSetting, syncDefaultRepo, syncExport, syncImport, syncRun } from "@/lib/store";
 
-type Busy = "export" | "import" | "push" | "pull" | null;
-
-/**
- * Cross-device learning sync.
- * - Export/import run locally through learning_sync.py (no network/SSH).
- * - The actual git push/pull opens the Terminal .command launcher, where the
- *   user's normal SSH agent / keychain is available. The app itself does not
- *   perform git-over-SSH.
- */
+type Action = "push" | "pull" | "export" | "import";
+const runningText: Record<Action, string> = {
+  push: "正在核对远端并上传学习进度…", pull: "正在拉取进度、备份并合并到本机…",
+  export: "正在导出本地文件…", import: "正在从本地文件合并…",
+};
 export function SyncSection() {
-  const [repoPath, setRepoPath] = useState("");
-  const [loaded, setLoaded] = useState(false);
-  const [busy, setBusy] = useState<Busy>(null);
+  const [repo, setRepo] = useState("");
+  const [busy, setBusy] = useState<Action | null>(null);
   const [output, setOutput] = useState("");
   const [error, setError] = useState("");
-
+  const locked = useRef(false);
   useEffect(() => {
+    let live = true;
     (async () => {
-      try {
-        const settings = await getAllSettings();
-        const saved = settings?.sync_repo_path;
-        setRepoPath(saved || (await syncDefaultRepo().catch(() => "")));
-      } finally {
-        setLoaded(true);
-      }
+      try { const s = await getAllSettings(); const p = s?.sync_repo_path || await syncDefaultRepo(); if (live) setRepo(p); }
+      catch (e) { if (live) setError(`无法读取仓库位置：${String(e)}`); }
     })();
+    return () => { live = false; };
   }, []);
-
-  const persistPath = async (p: string) => {
-    setRepoPath(p);
-    try {
-      await setSetting("sync_repo_path", p.trim());
-    } catch {
-      /* non-fatal */
-    }
-  };
-
-  const runLocal = async (kind: "export" | "import") => {
-    const path = repoPath.trim();
-    if (!path || busy) return;
-    setBusy(kind);
-    setError("");
-    setOutput("");
+  async function run(action: Action) {
+    const path = repo.trim(); if (locked.current || !path) return;
+    locked.current = true; setBusy(action); setError(""); setOutput("");
     try {
       await setSetting("sync_repo_path", path);
-      const text = kind === "export" ? await syncExport(path) : await syncImport(path);
-      setOutput(text || "完成。");
-    } catch (e) {
-      setError(typeof e === "string" ? e : String(e));
-    } finally {
-      setBusy(null);
-    }
-  };
-
-  const openGit = async (action: "push" | "pull") => {
-    const path = repoPath.trim();
-    if (!path || busy) return;
-    setBusy(action);
-    setError("");
-    try {
-      await setSetting("sync_repo_path", path);
-      await syncOpenLauncher(action, path);
-      setOutput(
-        action === "push"
-          ? "已在「终端」打开推送脚本，按提示完成即可。"
-          : "已在「终端」打开拉取脚本；完成后回到 Ckourse。",
-      );
-    } catch (e) {
-      setError(typeof e === "string" ? e : String(e));
-    } finally {
-      setBusy(null);
-    }
-  };
-
-  return (
-    <div className="flex flex-col gap-6">
-      <section className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-6 shadow-card">
-        <div className="flex items-center gap-2.5">
-          <span className="flex size-8 items-center justify-center rounded-lg bg-secondary">
-            <GitBranchIcon className="size-4 text-foreground" />
-          </span>
-          <div>
-            <h2 className="font-heading text-[17px] font-semibold text-foreground">代码库位置</h2>
-            <p className="font-sans text-xs text-muted-foreground">
-              指向你 clone 的 ckourse 仓库（包含 scripts 与 learning 目录）。
-            </p>
-          </div>
-        </div>
-        <Input
-          value={repoPath}
-          onChange={(e) => void persistPath(e.target.value)}
-          placeholder="/path/to/ckourse"
-          spellCheck={false}
-          className="font-mono text-xs"
-        />
-      </section>
-
-      <section className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-6 shadow-card">
-        <div>
-          <h2 className="font-heading text-[17px] font-semibold text-foreground">学习数据（本机，不联网）</h2>
-          <p className="mt-1 font-sans text-xs leading-relaxed text-muted-foreground">
-            进度、完成状态、收藏、笔记与活跃天数按课程课时稳定 ID 导出到
-            <code className="mx-1 rounded bg-secondary px-1 py-0.5 font-mono">learning/progress.json</code>
-            ；导入时智能合并（取更远观看位置、完成态取或、并集去重），不会回退进度，并自动按 ID 重绑字幕。
-          </p>
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <Button size="sm" onClick={() => void runLocal("export")} disabled={!loaded || !repoPath.trim() || busy !== null}>
-            <FloppyDiskIcon className="size-4" weight="bold" />
-            {busy === "export" ? "导出中…" : "导出到仓库"}
-          </Button>
-          <Button
-            size="sm"
-            variant="outline"
-            onClick={() => void runLocal("import")}
-            disabled={!loaded || !repoPath.trim() || busy !== null}
-          >
-            <ArrowsClockwiseIcon className="size-4" weight="bold" />
-            {busy === "import" ? "合并中…" : "从仓库导入并合并"}
-          </Button>
-        </div>
-      </section>
-
-      <section className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-6 shadow-card">
-        <div className="flex items-start gap-2.5">
-          <span className="flex size-8 shrink-0 items-center justify-center rounded-lg bg-secondary">
-            <TerminalWindowIcon className="size-4 text-foreground" />
-          </span>
-          <div>
-            <h2 className="font-heading text-[17px] font-semibold text-foreground">用 Git 在电脑间同步</h2>
-            <p className="mt-1 font-sans text-xs leading-relaxed text-muted-foreground">
-              App 内不直接走 SSH；点击后会在「终端」打开仓库自带的一键脚本，使用你本机已配置的
-              SSH/钥匙串完成 commit &amp; push 或 pull。另一台电脑拉取后，再点上面的「从仓库导入并合并」。
-            </p>
-          </div>
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <Button size="sm" onClick={() => void openGit("push")} disabled={!loaded || !repoPath.trim() || busy !== null}>
-            <CloudArrowUpIcon className="size-4" weight="bold" />
-            {busy === "push" ? "打开中…" : "推送（终端）"}
-          </Button>
-          <Button
-            size="sm"
-            variant="outline"
-            onClick={() => void openGit("pull")}
-            disabled={!loaded || !repoPath.trim() || busy !== null}
-          >
-            <ArrowDownIcon className="size-4" weight="bold" />
-            {busy === "pull" ? "打开中…" : "拉取（终端）"}
-          </Button>
-        </div>
-      </section>
-
-      {error && (
-        <pre className="max-h-64 overflow-auto whitespace-pre-wrap rounded-xl bg-destructive/10 p-3 font-mono text-[11px] leading-relaxed text-destructive">
-          {error}
-        </pre>
-      )}
-      {output && !error && (
-        <pre className="max-h-64 overflow-auto whitespace-pre-wrap rounded-xl bg-secondary/60 p-3 font-mono text-[11px] leading-relaxed text-foreground">
-          {output}
-        </pre>
-      )}
-    </div>
-  );
+      const result = action === "push" || action === "pull" ? await syncRun(action, path)
+        : action === "export" ? await syncExport(path) : await syncImport(path);
+      if (!result.trim()) throw new Error("没有收到同步结果，请核对后再试。");
+      setOutput(result);
+      if (action === 'pull' || action === 'import') window.dispatchEvent(new Event('ckourse:progress-imported'));
+    } catch (e) { setError(String(e)); }
+    finally { setBusy(null); locked.current = false; }
+  }
+  const disabled = !!busy || !repo.trim();
+  return <div className="flex flex-col gap-5">
+    <section className="flex flex-col gap-4 rounded-3xl border border-border bg-card p-6 shadow-card" aria-busy={!!busy}>
+      <div><h2 className="font-heading text-lg font-semibold">GitHub 学习进度</h2>
+        <p className="mt-1 text-sm text-muted-foreground">学完后上传；换到这台电脑时，拉取并合并，再继续看课。不用退出播放器。</p></div>
+      <div className="flex flex-wrap gap-2">
+        <Button disabled={disabled} onClick={() => void run("push")}><CloudArrowUpIcon className="size-4" />上传到 GitHub</Button>
+        <Button variant="outline" disabled={disabled} onClick={() => void run("pull")}><ArrowDownIcon className="size-4" />从 GitHub 拉取并合并</Button>
+      </div>
+      <p className="text-xs text-muted-foreground">只同步学习进度包，包含播放位置、完成状态、收藏、笔记和活跃天数；不上传视频、数据库或代码。两端都看过时保留更远的播放位置。</p>
+      {(busy || output) && <p role="status" className="whitespace-pre-wrap rounded-xl bg-secondary/60 p-3 text-sm">{busy ? runningText[busy] : output}</p>}
+      {error && <p role="alert" className="whitespace-pre-wrap rounded-xl bg-destructive/10 p-3 text-sm text-destructive">同步未完成：{error}</p>}
+    </section>
+    <section className="rounded-3xl border border-border bg-card p-6">
+      <label htmlFor="progress-repo" className="text-sm font-semibold">本机仓库位置</label>
+      <Input id="progress-repo" className="mt-2 font-mono text-xs" value={repo} disabled={!!busy} spellCheck={false} onChange={e => setRepo(e.target.value)} />
+    </section>
+    <details className="rounded-2xl border border-border p-4"><summary className="cursor-pointer text-sm">高级：仅操作本地进度文件，不联网</summary>
+      <p className="my-3 text-xs text-muted-foreground">日常换电脑请使用上面的 GitHub 按钮，无需先在这里导出。</p>
+      <div className="flex flex-wrap gap-2"><Button size="sm" variant="outline" disabled={disabled} onClick={() => void run("export")}>导出到本地仓库</Button>
+      <Button size="sm" variant="outline" disabled={disabled} onClick={() => void run("import")}>从本地仓库导入</Button></div>
+    </details>
+  </div>;
 }
