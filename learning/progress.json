@@ -1,8 +1,8 @@
 {
   "format": "ckourse-learning",
   "version": 2,
-  "exportedAt": "2026-12-27T19:50:50",
-  "device": "K50Y90R2GK",
+  "exportedAt": "2026-12-27T21:40:06",
+  "device": "Windows",
   "lessons": [
     {
       "lessonKey": "dir:tia/交易基础#L000-第一课计划你的交易tiabtc",
@@ -26,7 +26,7 @@
       "title": "第三课：日本蜡烛图技术 TiaBtc1",
       "durationMin": 34,
       "completed": false,
-      "positionSec": 1150.32,
+      "positionSec": 1186.61,
       "favorite": false,
       "lastWatched": true
     },
