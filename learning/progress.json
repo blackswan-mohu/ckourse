@@ -1,7 +1,7 @@
 {
   "format": "ckourse-learning",
   "version": 2,
-  "exportedAt": "2026-12-24T17:12:45",
+  "exportedAt": "2026-12-27T19:50:32",
   "device": "K50Y90R2GK",
   "lessons": [
     {
@@ -26,7 +26,7 @@
       "title": "第三课：日本蜡烛图技术 TiaBtc1",
       "durationMin": 34,
       "completed": false,
-      "positionSec": 556.07,
+      "positionSec": 1150.32,
       "favorite": false,
       "lastWatched": true
     },
@@ -3627,7 +3627,7 @@
       "title": "第01课 全面认识尽职调查",
       "durationMin": 41,
       "completed": false,
-      "positionSec": 0.0,
+      "positionSec": 0.63,
       "favorite": false,
       "lastWatched": false
     },
@@ -3638,7 +3638,7 @@
       "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
       "courseTitle": "投融资尽职调查",
       "title": "第02课 商业尽职调查要点 (1)",
-      "durationMin": 36,
+      "durationMin": 37,
       "completed": false,
       "positionSec": 0.0,
       "favorite": false,
@@ -3651,7 +3651,7 @@
       "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
       "courseTitle": "投融资尽职调查",
       "title": "第03课 商业尽职调查要点 (2)",
-      "durationMin": 39,
+      "durationMin": 40,
       "completed": false,
       "positionSec": 0.0,
       "favorite": false,
@@ -3768,7 +3768,7 @@
       "courseKey": "dir:尽职调查入门到精通/03投融资尽职调查",
       "courseTitle": "投融资尽职调查",
       "title": "第12课 尽职调查要点总结",
-      "durationMin": 28,
+      "durationMin": 29,
       "completed": false,
       "positionSec": 0.0,
       "favorite": false,
@@ -3785,7 +3785,7 @@
       "completed": false,
       "positionSec": 0.0,
       "favorite": false,
-      "lastWatched": false
+      "lastWatched": true
     },
     {
       "lessonKey": "dir:尽职调查入门到精通/04尽职调查实务案例解析#L000-股权尽职调查概述",
@@ -4368,6 +4368,9 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-18"
+    "2026-12-18",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27"
   ]
 }
